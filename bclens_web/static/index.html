@@ -70,6 +70,11 @@
           placeholder="例如 BV1xx411c7mD" autocomplete="off">
         <p class="field-help">只抓取评论，不下载视频。遇到风控时请改用 JSONL。</p>
 
+        <div id="cloudBvNotice" class="inline-notice hidden" role="note">
+          <strong>云端不能直接抓取 B 站评论</strong>
+          <p>CloudBase 出口 IP 会被 B 站 412 风控。请在本机运行项目，用本地页面的「导出 JSONL」抓取后，再切到 JSONL 文件上传。</p>
+        </div>
+
         <div class="option-row">
           <label class="field-label" for="pagesSelect">抓取页数</label>
           <select id="pagesSelect" class="text-input select-input">
@@ -92,6 +97,15 @@
             <span>展开楼中楼</span>
           </label>
         </div>
+
+        <div class="export-row" id="exportRow">
+          <button type="button" id="exportJsonlBtn" class="ghost-btn">
+            导出 JSONL（本地抓取）
+          </button>
+          <span id="exportHint" class="export-hint">
+            用当前 BV、页数和楼中楼设置导出，生成的文件可直接上传云端。
+          </span>
+        </div>
       </div>
 
       <div id="jsonlPane" class="source-pane hidden">
@@ -105,7 +119,7 @@
           <span id="fileMeta" class="file-meta">尚未选择文件</span>
           <button type="button" id="sampleBtn" class="ghost-btn small">载入内置示例</button>
         </div>
-        <p class="field-help">建议先导出或用现有脚本抓取 JSONL；单次最多分析 10000 条。</p>
+        <p class="field-help">可直接拖入本地「导出 JSONL」生成的文件；单次最多分析 10000 条。</p>
       </div>
 
       <button type="button" id="auditBtn" class="primary-btn">

@@ -12,6 +12,16 @@
   };
   const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
 
+  // 云端出口 IP 会被 B 站 412 风控，BV 抓取与导出只在本机开放。
+  const IS_LOCAL = (() => {
+    const host = location.hostname;
+    return host === "localhost" || host === "127.0.0.1" || host === "::1"
+      || host === "[::1]"
+      || /^10\./.test(host)
+      || /^192\.168\./.test(host)
+      || /^172\.(1[6-9]|2\d|3[01])\./.test(host);
+  })();
+
   function toast(message) {
     const node = $("toast");
     if (!node) return;
@@ -83,6 +93,7 @@
     fileName: "",
     result: null,
     loading: false,
+    exporting: false,
   };
 
   const BUILTIN_SAMPLE = [
@@ -111,7 +122,13 @@
 
     $("auditBtn")?.addEventListener("click", startAudit);
     $("exportBtn")?.addEventListener("click", exportAudit);
+    $("exportJsonlBtn")?.addEventListener("click", exportBvJsonl);
     $("sampleBtn")?.addEventListener("click", loadBuiltinSample);
+
+    if (!IS_LOCAL) {
+      setHidden($("cloudBvNotice"), false);
+      setHidden($("exportRow"), true);
+    }
 
     const fileInput = $("jsonlInput");
     fileInput?.addEventListener("change", () => {
@@ -192,20 +209,114 @@
     button.innerHTML = "<span>开始体检</span><kbd>整片评论区</kbd>";
   }
 
+  function readBvNumber() {
+    const raw = ($("bvInput")?.value || "").trim();
+    const match = raw.match(/BV[0-9A-Za-z]{10}/);
+    return match ? match[0] : "";
+  }
+
+  async function exportBvJsonl() {
+    if (auditState.exporting) return;
+    if (!IS_LOCAL) {
+      toast("导出需要在本机运行项目后进行");
+      return;
+    }
+    const bv = readBvNumber();
+    if (!bv) {
+      toast("请输入有效的 BV 号");
+      $("bvInput")?.focus();
+      return;
+    }
+    const pages = Number($("pagesSelect")?.value || 20);
+    const includeReplies = Boolean($("includeReplies")?.checked);
+    const maxComments = Number($("maxCommentsSelect")?.value || 10000);
+    const button = $("exportJsonlBtn");
+    const hint = $("exportHint");
+    const original = button.textContent;
+
+    auditState.exporting = true;
+    button.disabled = true;
+    button.textContent = "正在抓取并导出…";
+    if (hint) {
+      hint.textContent = `正在抓取 ${pages} 页${includeReplies ? "（含楼中楼）" : ""}，20 页大评论区约 2–3 分钟。`;
+    }
+
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 300000);
+    try {
+      const response = await fetch("/api/export_bv", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          bv,
+          pages,
+          include_replies: includeReplies,
+          max_comments: maxComments,
+        }),
+        signal: controller.signal,
+      });
+      const rawText = await response.text();
+      let data = {};
+      try {
+        data = rawText ? JSON.parse(rawText) : {};
+      } catch (_) {
+        data = {};
+      }
+      if (!response.ok) throw new Error(data.error || "导出失败");
+      if (!data.content) throw new Error("没有抓到评论，无法导出");
+
+      const blob = new Blob([data.content], {
+        type: "application/x-ndjson;charset=utf-8",
+      });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = data.filename || `bclens-${bv}-${pages}p.jsonl`;
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      URL.revokeObjectURL(url);
+
+      const note = data.truncated ? "（已达上限）" : "";
+      toast(`已导出 ${nf.format(data.count)} 条评论${note}`);
+      if (hint) {
+        hint.textContent = `已导出 ${nf.format(data.count)} 条`
+          + `${data.title ? " · " + data.title : ""}，可在云端 JSONL 页上传。`;
+      }
+    } catch (error) {
+      const message = error.name === "AbortError"
+        ? "导出超时，请减少页数或关闭楼中楼。"
+        : error.message;
+      toast(message || "导出失败");
+      if (hint) {
+        hint.textContent = "用当前 BV、页数和楼中楼设置导出，生成的文件可直接上传云端。";
+      }
+    } finally {
+      clearTimeout(timer);
+      auditState.exporting = false;
+      button.disabled = false;
+      button.textContent = original;
+    }
+  }
+
   async function startAudit() {
     if (auditState.loading) return;
     let payload;
     if (auditState.source === "bv") {
-      const raw = ($("bvInput")?.value || "").trim();
-      const match = raw.match(/BV[0-9A-Za-z]{10}/);
-      if (!match) {
+      const bv = readBvNumber();
+      if (!bv) {
         toast("请输入有效的 BV 号");
         $("bvInput")?.focus();
         return;
       }
+      if (!IS_LOCAL) {
+        toast("云端不能直接抓取 B 站评论，请用本地导出的 JSONL 上传");
+        $("cloudBvNotice")?.scrollIntoView({ behavior: "smooth", block: "center" });
+        return;
+      }
       payload = {
         mode: "bv",
-        bv: match[0],
+        bv,
         pages: Number($("pagesSelect")?.value || 1),
         max_comments: Number($("maxCommentsSelect")?.value || 2000),
         include_replies: Boolean($("includeReplies")?.checked),

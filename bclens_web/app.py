@@ -1128,6 +1128,18 @@ def fetch_bv_comments(bv: str, pages: int, include_replies: bool,
     return out, title, info
 
 
+def comments_to_jsonl(comments: list[Comment], bv: str, title: str = "") -> str:
+    """把评论导出成云端可直接上传的 JSONL（每行一个扁平对象）。"""
+    lines: list[str] = []
+    for comment in comments:
+        data = comment.to_dict()
+        data["bvid"] = comment.bvid or bv
+        if title:
+            data["thread_title"] = title
+        lines.append(json.dumps(data, ensure_ascii=False))
+    return "\n".join(lines)
+
+
 class RadarHandler(BaseHTTPRequestHandler):
     server_version = "bclens-radar/0.1"
     protocol_version = "HTTP/1.1"
@@ -1195,6 +1207,7 @@ class RadarHandler(BaseHTTPRequestHandler):
                 "entries": len(ENTRIES),
                 "patterns": len(PATTERNS),
                 "audit": True,
+                "export_bv": True,
                 "max_audit_comments": MAX_AUDIT_COMMENTS,
                 "baseline": bool(BASELINE),
                 "stored": False,
@@ -1312,11 +1325,20 @@ class RadarHandler(BaseHTTPRequestHandler):
                     warnings.append(f"{stats['duplicates']} 条 rpid 重复，已去重。")
                 if stats["truncated"]:
                     warnings.append(f"评论数超过上限，只分析前 {MAX_AUDIT_COMMENTS} 条。")
+                title = str(payload.get("title") or "").strip()
+                if not bvid_hint:
+                    bvid_hint = next(
+                        (c.bvid for c in comments if c.bvid), ""
+                    )
+                if not title:
+                    title = next(
+                        (c.thread_title for c in comments if c.thread_title), ""
+                    )
                 meta = {
                     "source": "jsonl",
                     "name": name,
                     "bvid": bvid_hint,
-                    "title": str(payload.get("title") or "").strip(),
+                    "title": title,
                     "objects": stats["objects"],
                     "truncated": stats["truncated"],
                 }
@@ -1419,10 +1441,94 @@ class RadarHandler(BaseHTTPRequestHandler):
                          "如果持续出现，请改用 JSONL 上传。"
             })
 
+    def _handle_export_bv(self) -> None:
+        """本地抓取 BV 评论并返回可上传云端的 JSONL 文本。"""
+        payload = self._read_json_body(1024 * 1024)
+        if payload is None:
+            return
+        bv_text = str(payload.get("bv") or "").strip()
+        match = _BV_RE.search(bv_text)
+        if not match:
+            self._send_json(400, {
+                "error": f"无法识别 BV 号：{bv_text[:40]!r}，请检查格式"
+            })
+            return
+        bv = match.group(0)
+
+        try:
+            pages = int(payload.get("pages") or MAX_BV_PAGES)
+        except (TypeError, ValueError):
+            pages = MAX_BV_PAGES
+        try:
+            max_comments = int(payload.get("max_comments") or MAX_BV_COMMENTS)
+        except (TypeError, ValueError):
+            max_comments = MAX_BV_COMMENTS
+        pages = max(1, min(MAX_BV_PAGES, pages))
+        max_comments = max(50, min(MAX_BV_COMMENTS, max_comments))
+        include_replies = bool(payload.get("include_replies", True))
+
+        try:
+            comments, title, info = fetch_bv_comments(
+                bv, pages, include_replies, max_comments,
+            )
+        except RuntimeError as exc:
+            self._send_json(502, {"error": str(exc)})
+            return
+        except Exception:  # noqa: BLE001 - 导出失败给出可读提示
+            logging.error("export failed\n%s", traceback.format_exc())
+            self._send_json(500, {
+                "error": "导出失败（已记录日志），请稍后重试。"
+            })
+            return
+
+        if not comments:
+            detail = info.get("error") or (
+                "BV 号可能无效、评论区关闭，或接口被风控。"
+            )
+            body = {"error": f"没有抓到评论：{detail}"}
+            if info.get("error_detail"):
+                body["detail"] = info["error_detail"]
+            self._send_json(502, body)
+            return
+
+        warnings: list[str] = []
+        if info.get("timed_out"):
+            warnings.append(
+                f"抓取达到 {info['budget_seconds']} 秒上限，"
+                f"只导出了已抓到的 {len(comments)} 条。"
+            )
+        if info.get("sub_roots_skipped"):
+            warnings.append(
+                f"楼中楼只展开了回复最多的 {info['sub_roots_expanded']} 条根评论，"
+                f"另有 {info['sub_roots_skipped']} 条未展开。"
+            )
+        if info.get("error"):
+            warnings.append(
+                f"抓取过程中断：{info['error']}只导出已抓到的部分。"
+            )
+
+        filename = f"bclens-{bv}-{pages}p-{len(comments)}.jsonl"
+        self._send_json(200, {
+            "bvid": bv,
+            "title": title,
+            "count": len(comments),
+            "pages": pages,
+            "include_replies": include_replies,
+            "truncated": (
+                len(comments) >= max_comments or bool(info.get("timed_out"))
+            ),
+            "filename": filename,
+            "content": comments_to_jsonl(comments, bv, title),
+            "warnings": warnings,
+        })
+
     def do_POST(self) -> None:  # noqa: N802
         path = urlparse(self.path).path
         if path == "/api/audit":
             self._handle_audit()
+            return
+        if path == "/api/export_bv":
+            self._handle_export_bv()
             return
         self._send_json(404, {"error": "未找到"})
 

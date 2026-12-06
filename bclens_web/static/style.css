@@ -555,6 +555,49 @@ a { color: inherit; }
 
 .check-field input { width: 12px; height: 12px; accent-color: var(--ink); }
 
+.inline-notice {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-left: 3px solid var(--red);
+  background: rgba(195, 28, 28, 0.055);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.inline-notice strong {
+  display: block;
+  margin-bottom: 2px;
+  font-size: 11.5px;
+}
+
+.inline-notice p { margin: 0; color: var(--muted); }
+
+.export-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 12px;
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line-soft);
+}
+
+.export-hint {
+  flex: 1 1 220px;
+  font-size: 10px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.ghost-btn:disabled { opacity: 0.6; cursor: wait; }
+
+html:not([data-theme="industrial"]) .inline-notice {
+  border-left-color: var(--blue);
+  background: rgba(47, 91, 255, 0.07);
+}
+
+html:not([data-theme="industrial"]) .inline-notice strong { color: var(--blue); }
+
 .dropzone {
   position: relative;
   display: flex;
@@ -2020,6 +2063,8 @@ a { color: inherit; }
   .option-row { align-items: stretch; }
   .option-row .select-input { flex: 1 1 100%; }
   .check-field { justify-content: center; }
+  .export-row { align-items: stretch; }
+  .export-hint { flex-basis: 100%; }
 }
 
 @media (max-width: 360px) {
