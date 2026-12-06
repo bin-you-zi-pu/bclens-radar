@@ -207,7 +207,6 @@ USER_AGENT = (
 
 API_VIEW = "https://api.bilibili.com/x/web-interface/view"
 API_NAV = "https://api.bilibili.com/x/web-interface/nav"
-API_FINGER_SPI = "https://api.bilibili.com/x/frontend/finger/spi"
 API_REPLY_MAIN = "https://api.bilibili.com/x/v2/reply/main"
 API_REPLY_WBI_MAIN = "https://api.bilibili.com/x/v2/reply/wbi/main"
 API_REPLY_LIST = "https://api.bilibili.com/x/v2/reply"

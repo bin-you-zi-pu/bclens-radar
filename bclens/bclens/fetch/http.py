@@ -9,7 +9,6 @@ import gzip
 import io
 import json
 import random
-import re
 import ssl
 import threading
 import time
@@ -119,12 +118,6 @@ class HttpClient:
         self._limiter = _RateLimiter(delay, jitter, burst=burst)
         self._ssl_ctx = ssl.create_default_context()
         self._wbi = WbiKeyStore(nav_fetcher=self._fetch_nav)
-        self._buvid3 = ""
-        self._buvid4 = ""
-        self._buvid_fetched_at = 0.0
-        self._buvid_next_try = 0.0
-        self._buvid_ttl = 86400.0
-        self._buvid_lock = threading.Lock()
         self._refreshing_antibot = False
         self.last_error_detail: Dict[str, Any] = {}
         self.last_response_headers: Dict[str, str] = {}
@@ -134,21 +127,10 @@ class HttpClient:
     # ------------------------------------------------------------------
     # 基础请求
     # ------------------------------------------------------------------
-    def _cookie_has(self, name: str) -> bool:
-        return bool(re.search(rf"(?:^|;\s*){re.escape(name)}=", self.cookie or ""))
-
     def _cookie_header(self) -> str:
-        parts = []
-        if self.cookie:
-            parts.append(self.cookie.strip().rstrip(";"))
-        if self._buvid3 and not self._cookie_has("buvid3"):
-            parts.append(f"buvid3={self._buvid3}")
-        if self._buvid4 and not self._cookie_has("buvid4"):
-            parts.append(f"buvid4={self._buvid4}")
-        return "; ".join(part for part in parts if part)
+        return (self.cookie or "").strip().rstrip(";")
 
-    def _headers(self, extra: Optional[Mapping[str, str]] = None,
-                 include_buvid: bool = True) -> Dict[str, str]:
+    def _headers(self, extra: Optional[Mapping[str, str]] = None) -> Dict[str, str]:
         headers = {
             "User-Agent": self.user_agent,
             "Referer": "https://www.bilibili.com/",
@@ -165,68 +147,19 @@ class HttpClient:
             "Sec-Ch-Ua-Platform": '"Windows"',
             "DNT": "1",
         }
-        cookie = self._cookie_header() if include_buvid else self.cookie
+        cookie = self._cookie_header()
         if cookie:
             headers["Cookie"] = cookie
         if extra:
             headers.update(extra)
         return headers
 
-    def _ensure_buvid(self, force: bool = False) -> None:
-        """获取并缓存 buvid3 / buvid4 指纹。
-
-        B 站对无指纹的游客请求越来越敏感；``finger/spi`` 是公开接口，
-        不需要登录。失败时做 5 分钟负缓存，避免每个请求都重试。
-        """
-        if not force:
-            if self._cookie_has("buvid3") and self._cookie_has("buvid4"):
-                return
-            if (self._buvid3 and self._buvid4
-                    and time.time() - self._buvid_fetched_at < self._buvid_ttl):
-                return
-            if time.time() < self._buvid_next_try:
-                return
-        with self._buvid_lock:
-            if not force:
-                if self._cookie_has("buvid3") and self._cookie_has("buvid4"):
-                    return
-                if (self._buvid3 and self._buvid4
-                        and time.time() - self._buvid_fetched_at < self._buvid_ttl):
-                    return
-                if time.time() < self._buvid_next_try:
-                    return
-            try:
-                self._limiter.wait()
-                req = urllib.request.Request(
-                    config.API_FINGER_SPI,
-                    headers=self._headers(include_buvid=False),
-                )
-                with urllib.request.urlopen(req, timeout=min(self.timeout, 10),
-                                            context=self._ssl_ctx) as resp:
-                    self.request_count += 1
-                    raw = self._decode(resp)
-                data = json.loads(raw.decode("utf-8", "replace")).get("data") or {}
-                buvid3 = str(data.get("b_3") or "")
-                buvid4 = str(data.get("b_4") or "")
-                if buvid3:
-                    self._buvid3 = buvid3
-                if buvid4:
-                    self._buvid4 = buvid4
-                if buvid3 or buvid4:
-                    self._buvid_fetched_at = time.time()
-                    self._buvid_next_try = 0.0
-                else:
-                    self._buvid_next_try = time.time() + 300.0
-            except Exception:
-                self._buvid_next_try = time.time() + 300.0
-
     def _refresh_antibot(self) -> None:
-        """412 后刷新指纹与 wbi key，只允许一个线程执行。"""
+        """412 后刷新 wbi key，只允许一个线程执行。"""
         if self._refreshing_antibot:
             return
         self._refreshing_antibot = True
         try:
-            self._ensure_buvid(force=True)
             try:
                 self._wbi.get_keys(force=True)
             except Exception:
@@ -280,7 +213,6 @@ class HttpClient:
 
         while attempt < max_attempts:
             attempt += 1
-            self._ensure_buvid()
             query = ""
             if signed:
                 query = self._wbi.sign(params, force_refresh=(attempt > 1))

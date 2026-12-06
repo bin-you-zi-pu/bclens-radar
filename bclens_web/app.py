@@ -1198,7 +1198,7 @@ class RadarHandler(BaseHTTPRequestHandler):
                 "max_audit_comments": MAX_AUDIT_COMMENTS,
                 "baseline": bool(BASELINE),
                 "stored": False,
-                "bili_antibot": "buvid3+buvid4+wbi",
+                "bili_antibot": "wbi",
             })
             return
         if path == "/api/baseline":
