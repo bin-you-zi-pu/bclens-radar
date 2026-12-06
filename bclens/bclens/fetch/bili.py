@@ -189,11 +189,22 @@ class BiliClient:
         """根据 BV 号 / av 号 / 链接获取视频元信息。"""
         bvid, aid = parse_bvid(video)
         params: Dict[str, Any] = {"bvid": bvid} if bvid else {"aid": aid}
-        try:
-            data = self.http.get_api(config.API_VIEW, params)
-        except BiliApiError as exc:
-            raise RuntimeError(f"获取视频信息失败：{exc}") from exc
+        data = self._get_view(params)
         return VideoMeta.from_api(data)
+
+    def _get_view(self, params: Dict[str, Any]) -> Dict[str, Any]:
+        """读取视频信息。
+
+        ``x/web-interface/view`` 在部分网络/风控策略下也要求 wbi 签名；
+        先带签名请求，遇到 -403/-352（签名不被接受）再回退到免签名。
+        -412 属于风控，不重试免签名，直接交给上层快速失败。
+        """
+        try:
+            return self.http.get_api(config.API_VIEW, params, signed=True)
+        except BiliApiError as exc:
+            if exc.code in (-403, -352):
+                return self.http.get_api(config.API_VIEW, params)
+            raise
 
     def get_aid(self, video: str) -> Tuple[str, int]:
         """返回 ``(bvid, aid)``，aid 一律以 view 接口返回为准。
@@ -207,7 +218,7 @@ class BiliClient:
             return av2bv(aid), aid
 
         params: Dict[str, Any] = {"bvid": bvid} if bvid else {"aid": aid}
-        data = self.http.get_api(config.API_VIEW, params)
+        data = self._get_view(params)
         real_bvid = str(data.get("bvid") or bvid)
         real_aid = int(data.get("aid") or 0)
         if real_aid <= 0 and real_bvid:
@@ -303,6 +314,10 @@ class BiliClient:
             except BiliApiError as exc:
                 if exc.is_risk_control:
                     self._log(f"    · 第 {page_no} 页被风控拦截（{exc.code}），停止翻页")
+                    if yielded == 0:
+                        # 一条都没抓到时必须把 412 抛给上层，否则会退化成
+                        # “抓取成功但 0 条”，线上无法判断是风控还是空评论区。
+                        raise
                     break
                 raise
 

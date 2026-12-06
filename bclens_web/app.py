@@ -39,9 +39,16 @@ MAX_AUDIT_BODY_BYTES = 64 * 1024 * 1024
 MAX_AUDIT_COMMENTS = 10000
 MAX_BV_PAGES = 20
 MAX_BV_COMMENTS = MAX_AUDIT_COMMENTS
-# 抓取总时长上限。20 页一级评论 + 楼中楼在默认限速下约需 2–4 分钟，
-# 超过这个预算就带着“已抓到的部分”返回，避免前端 300s 超时后整单失败。
-BV_FETCH_BUDGET_SECONDS = 210.0
+# 抓取总时长上限。CloudBase 云托管的网关只给 60 秒，默认预算必须低于它，
+# 否则成功抓取也会被网关截成 504。本地/轻量服务器可用环境变量
+# BCLENS_BV_BUDGET_SECONDS 调大（例如 210）。
+try:
+    BV_FETCH_BUDGET_SECONDS = float(
+        os.environ.get("BCLENS_BV_BUDGET_SECONDS", "50")
+    )
+except ValueError:
+    BV_FETCH_BUDGET_SECONDS = 50.0
+BV_FETCH_BUDGET_SECONDS = max(5.0, min(600.0, BV_FETCH_BUDGET_SECONDS))
 # 楼中楼按回复数从多到少展开，最多展开这么多条根评论。
 # 20 页通常有数百条根评论，全展开会让请求数翻数倍且极易触发风控。
 MAX_BV_SUB_ROOTS = 240
@@ -977,8 +984,8 @@ def fetch_bv_comments(bv: str, pages: int, include_replies: bool,
         include_replies=include_replies,
         delay=0.55,
         jitter=0.15,
-        timeout=12,
-        retries=2,
+        timeout=10,
+        retries=1,
         sub_workers=5,
         min_sub_rcount=1,
         max_replies_per_root=20,
@@ -988,6 +995,7 @@ def fetch_bv_comments(bv: str, pages: int, include_replies: bool,
     info = {
         "timed_out": False,
         "error": "",
+        "error_detail": {},
         "budget_seconds": int(budget_seconds),
         "sub_roots_total": 0,
         "sub_roots_expanded": 0,
@@ -1002,13 +1010,31 @@ def fetch_bv_comments(bv: str, pages: int, include_replies: bool,
         title = str(meta.title or "").strip()
         bvid = str(meta.bvid or bv)
         aid = int(meta.aid or 0)
+    except BiliApiError as exc:
+        if exc.is_risk_control:
+            # 视频信息接口就被风控时，不再调用同一个 view 接口重试，
+            # 直接把 412 和响应头证据返回给上层，避免拖到网关超时。
+            info["error"] = _fetch_error_text(exc)
+            info["error_detail"] = getattr(exc, "detail", {})
+            return [], title, info
+        title = ""
     except Exception:  # noqa: BLE001 - 标题只是上下文，失败不影响体检
         title = ""
     if aid <= 0:
         # 标题接口失败时，仍尝试用 view 接口拿 aid；再失败就给出可读错误。
         try:
             bvid, aid = client.get_aid(bv)
-        except (BiliApiError, RuntimeError) as exc:
+        except BiliApiError as exc:
+            if exc.is_risk_control:
+                info["error"] = _fetch_error_text(exc)
+                info["error_detail"] = getattr(exc, "detail", {})
+                return [], title, info
+            info["error_detail"] = getattr(exc, "detail", {})
+            raise RuntimeError(
+                f"无法读取视频信息：{_fetch_error_text(exc)}"
+            ) from exc
+        except RuntimeError as exc:
+            info["error_detail"] = getattr(exc, "detail", {})
             raise RuntimeError(
                 f"无法读取视频信息：{_fetch_error_text(exc)}"
             ) from exc
@@ -1034,6 +1060,7 @@ def fetch_bv_comments(bv: str, pages: int, include_replies: bool,
     except (BiliApiError, RuntimeError) as exc:
         # 一级评论阶段失败：已抓到的照样返回；一条都没有时交给上层报错。
         info["error"] = _fetch_error_text(exc)
+        info["error_detail"] = getattr(exc, "detail", {})
         if not out:
             return out, title, info
 
@@ -1171,6 +1198,7 @@ class RadarHandler(BaseHTTPRequestHandler):
                 "max_audit_comments": MAX_AUDIT_COMMENTS,
                 "baseline": bool(BASELINE),
                 "stored": False,
+                "bili_antibot": "buvid3+buvid4+wbi",
             })
             return
         if path == "/api/baseline":
@@ -1327,7 +1355,10 @@ class RadarHandler(BaseHTTPRequestHandler):
                     message = f"没有抓到评论：{detail}"
                     if "JSONL" not in detail:
                         message += " 可改用 JSONL 上传。"
-                    self._send_json(502, {"error": message})
+                    body = {"error": message}
+                    if fetch_info.get("error_detail"):
+                        body["detail"] = fetch_info["error_detail"]
+                    self._send_json(502, body)
                     return
                 meta = {
                     "source": "bilibili",

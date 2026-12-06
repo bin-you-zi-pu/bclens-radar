@@ -9,6 +9,7 @@ import gzip
 import io
 import json
 import random
+import re
 import ssl
 import threading
 import time
@@ -25,11 +26,13 @@ from .wbi import WbiKeyStore
 class BiliApiError(RuntimeError):
     """B 站接口返回了非 0 的 code。"""
 
-    def __init__(self, code: int, message: str, url: str = "") -> None:
+    def __init__(self, code: int, message: str, url: str = "",
+                 detail: Optional[Dict[str, Any]] = None) -> None:
         super().__init__(f"[{code}] {message} ({url})")
         self.code = code
         self.message = message
         self.url = url
+        self.detail = detail or {}
 
     @property
     def is_risk_control(self) -> bool:
@@ -116,13 +119,36 @@ class HttpClient:
         self._limiter = _RateLimiter(delay, jitter, burst=burst)
         self._ssl_ctx = ssl.create_default_context()
         self._wbi = WbiKeyStore(nav_fetcher=self._fetch_nav)
+        self._buvid3 = ""
+        self._buvid4 = ""
+        self._buvid_fetched_at = 0.0
+        self._buvid_next_try = 0.0
+        self._buvid_ttl = 86400.0
+        self._buvid_lock = threading.Lock()
+        self._refreshing_antibot = False
+        self.last_error_detail: Dict[str, Any] = {}
+        self.last_response_headers: Dict[str, str] = {}
         self.request_count = 0
         self.error_count = 0
 
     # ------------------------------------------------------------------
     # 基础请求
     # ------------------------------------------------------------------
-    def _headers(self, extra: Optional[Mapping[str, str]] = None) -> Dict[str, str]:
+    def _cookie_has(self, name: str) -> bool:
+        return bool(re.search(rf"(?:^|;\s*){re.escape(name)}=", self.cookie or ""))
+
+    def _cookie_header(self) -> str:
+        parts = []
+        if self.cookie:
+            parts.append(self.cookie.strip().rstrip(";"))
+        if self._buvid3 and not self._cookie_has("buvid3"):
+            parts.append(f"buvid3={self._buvid3}")
+        if self._buvid4 and not self._cookie_has("buvid4"):
+            parts.append(f"buvid4={self._buvid4}")
+        return "; ".join(part for part in parts if part)
+
+    def _headers(self, extra: Optional[Mapping[str, str]] = None,
+                 include_buvid: bool = True) -> Dict[str, str]:
         headers = {
             "User-Agent": self.user_agent,
             "Referer": "https://www.bilibili.com/",
@@ -131,12 +157,99 @@ class HttpClient:
             "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
             "Accept-Encoding": "gzip, deflate",
             "Connection": "keep-alive",
+            "Sec-Fetch-Dest": "empty",
+            "Sec-Fetch-Mode": "cors",
+            "Sec-Fetch-Site": "same-site",
+            "Sec-Ch-Ua": '"Chromium";v="124", "Google Chrome";v="124", "Not-A.Brand";v="99"',
+            "Sec-Ch-Ua-Mobile": "?0",
+            "Sec-Ch-Ua-Platform": '"Windows"',
+            "DNT": "1",
         }
-        if self.cookie:
-            headers["Cookie"] = self.cookie
+        cookie = self._cookie_header() if include_buvid else self.cookie
+        if cookie:
+            headers["Cookie"] = cookie
         if extra:
             headers.update(extra)
         return headers
+
+    def _ensure_buvid(self, force: bool = False) -> None:
+        """获取并缓存 buvid3 / buvid4 指纹。
+
+        B 站对无指纹的游客请求越来越敏感；``finger/spi`` 是公开接口，
+        不需要登录。失败时做 5 分钟负缓存，避免每个请求都重试。
+        """
+        if not force:
+            if self._cookie_has("buvid3") and self._cookie_has("buvid4"):
+                return
+            if (self._buvid3 and self._buvid4
+                    and time.time() - self._buvid_fetched_at < self._buvid_ttl):
+                return
+            if time.time() < self._buvid_next_try:
+                return
+        with self._buvid_lock:
+            if not force:
+                if self._cookie_has("buvid3") and self._cookie_has("buvid4"):
+                    return
+                if (self._buvid3 and self._buvid4
+                        and time.time() - self._buvid_fetched_at < self._buvid_ttl):
+                    return
+                if time.time() < self._buvid_next_try:
+                    return
+            try:
+                self._limiter.wait()
+                req = urllib.request.Request(
+                    config.API_FINGER_SPI,
+                    headers=self._headers(include_buvid=False),
+                )
+                with urllib.request.urlopen(req, timeout=min(self.timeout, 10),
+                                            context=self._ssl_ctx) as resp:
+                    self.request_count += 1
+                    raw = self._decode(resp)
+                data = json.loads(raw.decode("utf-8", "replace")).get("data") or {}
+                buvid3 = str(data.get("b_3") or "")
+                buvid4 = str(data.get("b_4") or "")
+                if buvid3:
+                    self._buvid3 = buvid3
+                if buvid4:
+                    self._buvid4 = buvid4
+                if buvid3 or buvid4:
+                    self._buvid_fetched_at = time.time()
+                    self._buvid_next_try = 0.0
+                else:
+                    self._buvid_next_try = time.time() + 300.0
+            except Exception:
+                self._buvid_next_try = time.time() + 300.0
+
+    def _refresh_antibot(self) -> None:
+        """412 后刷新指纹与 wbi key，只允许一个线程执行。"""
+        if self._refreshing_antibot:
+            return
+        self._refreshing_antibot = True
+        try:
+            self._ensure_buvid(force=True)
+            try:
+                self._wbi.get_keys(force=True)
+            except Exception:
+                pass
+        finally:
+            self._refreshing_antibot = False
+
+    def _record_detail(self, url: str, status: int,
+                       headers: Mapping[str, str], body: bytes = b"") -> None:
+        keep: Dict[str, str] = {}
+        for key, value in (headers or {}).items():
+            lowered = key.lower()
+            if lowered in ("set-cookie", "cookie"):
+                continue
+            if len(keep) < 20:
+                keep[lowered] = value
+        self.last_error_detail = {
+            "url": url,
+            "status": status,
+            "headers": keep,
+            "body": body[:500].decode("utf-8", "replace") if body else "",
+            "at": int(time.time()),
+        }
 
     def _decode(self, resp) -> bytes:
         raw = resp.read()
@@ -163,9 +276,11 @@ class HttpClient:
         attempt = 0
         max_attempts = (self.retries if retries is None else retries) + 1
         last_error: Optional[Exception] = None
+        risk_attempts = 0
 
         while attempt < max_attempts:
             attempt += 1
+            self._ensure_buvid()
             query = ""
             if signed:
                 query = self._wbi.sign(params, force_refresh=(attempt > 1))
@@ -180,24 +295,60 @@ class HttpClient:
                 with urllib.request.urlopen(req, timeout=self.timeout,
                                             context=self._ssl_ctx) as resp:
                     self.request_count += 1
+                    self.last_response_headers = {
+                        key.lower(): value
+                        for key, value in resp.headers.items()
+                        if key.lower() not in ("set-cookie", "cookie")
+                    }
                     return self._decode(resp)
             except urllib.error.HTTPError as exc:
                 self.error_count += 1
                 last_error = exc
-                # 412 是 B 站风控的典型响应
-                if exc.code in (412, 429, 503):
-                    self._backoff(attempt, f"HTTP {exc.code}")
-                    continue
-                if 500 <= exc.code < 600 and attempt < max_attempts:
-                    self._backoff(attempt, f"HTTP {exc.code}")
-                    continue
                 body = b""
                 try:
                     body = exc.read()
                 except Exception:
                     pass
-                raise BiliApiError(-exc.code, f"HTTP {exc.code}: {body[:200]!r}",
-                                   full_url) from exc
+                self._record_detail(full_url, exc.code, exc.headers, body)
+
+                # 412 是 B 站风控的典型响应：先刷新 buvid/wbi，再短退避重试一次。
+                # 若仍是 412，立即抛出，避免把请求拖到网关 60 秒超时。
+                if exc.code == 412:
+                    risk_attempts += 1
+                    self._refresh_antibot()
+                    if risk_attempts >= 2 or attempt >= max_attempts:
+                        raise BiliApiError(
+                            -412, f"HTTP 412: {body[:200]!r}",
+                            full_url, self.last_error_detail,
+                        ) from exc
+                    self._backoff(attempt, "HTTP 412", base=1.5, cap=4.0)
+                    continue
+
+                if exc.code in (429, 503):
+                    if attempt < max_attempts:
+                        retry_after = None
+                        try:
+                            retry_after = float(exc.headers.get("Retry-After") or "")
+                        except (TypeError, ValueError):
+                            retry_after = None
+                        self._backoff(attempt, f"HTTP {exc.code}",
+                                      base=3.0, cap=15.0,
+                                      retry_after=retry_after)
+                        continue
+                    raise BiliApiError(
+                        -exc.code, f"HTTP {exc.code}: {body[:200]!r}",
+                        full_url, self.last_error_detail,
+                    ) from exc
+
+                if 500 <= exc.code < 600 and attempt < max_attempts:
+                    self._backoff(attempt, f"HTTP {exc.code}",
+                                  base=2.0, cap=10.0)
+                    continue
+
+                raise BiliApiError(
+                    -exc.code, f"HTTP {exc.code}: {body[:200]!r}",
+                    full_url, self.last_error_detail,
+                ) from exc
             except (urllib.error.URLError, TimeoutError, OSError) as exc:
                 self.error_count += 1
                 last_error = exc
@@ -206,20 +357,27 @@ class HttpClient:
                     continue
                 raise RuntimeError(f"网络请求失败：{exc} ({full_url})") from exc
 
+        if isinstance(last_error, urllib.error.HTTPError):
+            raise BiliApiError(
+                -last_error.code, f"HTTP {last_error.code}",
+                url, self.last_error_detail,
+            )
         raise RuntimeError(f"请求重试 {max_attempts} 次后仍失败：{last_error}")
 
-    def _backoff(self, attempt: int, reason: str) -> None:
-        """指数退避，并且是**全局**的。
-
-        旧版按 ``attempt * BASE`` 线性增长、只让当前线程 sleep——并发下
-        其他线程仍在猛发，风控会一轮接一轮。现在改成指数增长 + 上限，
-        并通过 ``penalize`` 让所有线程一起停下来。
-        """
-        base = float(getattr(config, "BACKOFF_BASE", 1.0) or 1.0)
-        sleep_for = min(30.0, base * (2 ** max(0, attempt - 1)))
+    def _backoff(self, attempt: int, reason: str,
+                 base: Optional[float] = None, cap: float = 30.0,
+                 retry_after: Optional[float] = None) -> None:
+        """指数退避；412 用短退避，429/503 尊重 Retry-After。"""
+        if retry_after is not None:
+            sleep_for = min(cap, max(0.0, retry_after))
+        else:
+            effective_base = float(
+                getattr(config, "BACKOFF_BASE", 1.0) if base is None else base
+            )
+            sleep_for = min(cap, effective_base * (2 ** max(0, attempt - 1)))
         sleep_for += random.uniform(0.0, min(1.0, sleep_for * 0.3))
         if self.verbose:
-            print(f"    · 触发限流/异常（{reason}），全局退避 {sleep_for:.1f}s…",
+            print(f"    · 触发限流/异常（{reason}），退避 {sleep_for:.1f}s…",
                   flush=True)
         # 只让当前线程后退，不改全局限速器状态。
         # 尝试过「全局惩罚（penalize）」，结果是 10 个线程互相把 _last
@@ -252,16 +410,23 @@ class HttpClient:
             return data.get("data") or {}
 
         if code in (-352, -403, -412, -509, -799):
-            # 风控或签名失效：刷新 wbi key 再试一次。
+            # 风控或签名失效：刷新 buvid/wbi 后再试一次。
             # 注意 -403「访问权限不足」正是签名缺失/算错时返回的码（并非 -352），
             # 因此必须包含在这里，否则一次签名失误就会直接失败。
-            if signed:
-                raw = self.get_raw(url, params=params, signed=True, retries=1)
-                data = json.loads(raw.decode("utf-8", "replace"))
-                code = int(data.get("code", -1))
-                if code == 0:
-                    return data.get("data") or {}
-        raise BiliApiError(code, str(data.get("message") or ""), url)
+            self._refresh_antibot()
+            raw = self.get_raw(url, params=params, signed=signed, retries=0)
+            data = json.loads(raw.decode("utf-8", "replace"))
+            code = int(data.get("code", -1))
+            if code == 0:
+                return data.get("data") or {}
+        detail = {
+            "url": url,
+            "status": 200,
+            "headers": self.last_response_headers,
+            "body": json.dumps(data, ensure_ascii=False)[:500],
+            "at": int(time.time()),
+        }
+        raise BiliApiError(code, str(data.get("message") or ""), url, detail)
 
     # ------------------------------------------------------------------
     # wbi
