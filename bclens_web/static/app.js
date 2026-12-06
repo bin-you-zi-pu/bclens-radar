@@ -235,8 +235,29 @@
         body: JSON.stringify(payload),
         signal: controller.signal,
       });
-      const data = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(data.error || "体检失败");
+      const rawText = await response.text();
+      let data = {};
+      try {
+        data = rawText ? JSON.parse(rawText) : {};
+      } catch (_) {
+        data = {};
+      }
+      if (!response.ok) {
+        let message = data.error;
+        if (!message) {
+          if (response.status === 504) {
+            message = "请求超时：云端网关 60 秒内没有返回结果。请减少页数、关闭楼中楼，或改用 JSONL。";
+          } else if (response.status === 502) {
+            message = "服务端返回 502：上游抓取失败。BV 模式可能被 B 站风控，请改用 JSONL。";
+          } else if (response.status === 413) {
+            message = "上传内容过大，请减少评论数量。";
+          } else {
+            const text = rawText.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+            message = `请求失败（HTTP ${response.status}）${text ? "：" + text.slice(0, 120) : ""}`;
+          }
+        }
+        throw new Error(message);
+      }
       auditState.result = data;
       renderAudit(data);
       auditIdle();

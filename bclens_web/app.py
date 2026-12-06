@@ -799,12 +799,22 @@ def _coerce_comment(obj: dict, bvid_hint: str = "", index: int = 0) -> Comment |
         return None
 
     raw_content = obj.get("content")
-    if isinstance(raw_content, dict) or isinstance(obj.get("member"), dict):
-        comment = Comment.from_api(obj, bvid=bvid_hint)
+    member = obj.get("member") if isinstance(obj.get("member"), dict) else {}
+    # 只有 content 是 B 站原始对象时才走 from_api。
+    # 扁平格式里 content 是字符串；即使同时带了 member，也不能按原始结构解析。
+    if isinstance(raw_content, dict):
+        api_obj = dict(obj)
+        if not isinstance(api_obj.get("member"), dict):
+            api_obj["member"] = {}
+        if not isinstance(api_obj.get("reply_control"), dict):
+            api_obj["reply_control"] = {}
+        comment = Comment.from_api(api_obj, bvid=bvid_hint)
     else:
         data = dict(obj)
-        if "content" not in data:
+        if not isinstance(raw_content, str):
             data["content"] = data.get("text") or data.get("message") or ""
+        if not isinstance(data.get("content"), str):
+            return None
         aliases = {
             "uname": ("user", "nickname", "name"),
             "mid": ("uid",),
@@ -821,6 +831,12 @@ def _coerce_comment(obj: dict, bvid_hint: str = "", index: int = 0) -> Comment |
                 if obj.get(source) not in (None, ""):
                     data[target] = obj[source]
                     break
+        # 混合格式：content 是字符串、同时带 member 对象时，仍取 member 里的用户信息。
+        if member:
+            if data.get("uname") in (None, ""):
+                data["uname"] = member.get("uname") or ""
+            if data.get("mid") in (None, ""):
+                data["mid"] = member.get("mid") or 0
         if data.get("ctime") not in (None, ""):
             data["ctime"] = _parse_ctime(data["ctime"])
         comment = Comment.from_dict(data)
@@ -842,39 +858,61 @@ def parse_jsonl_comments(text: str, bvid_hint: str = "") -> tuple[list[Comment],
     if not raw:
         raise ValueError("JSONL 内容为空")
 
-    objects: list[dict] = []
+    objects: list[tuple[int, dict]] = []
     skipped = 0
+    reasons: list[str] = []
+
+    def note(message: str) -> None:
+        if len(reasons) < 10:
+            reasons.append(message)
     if raw.startswith("["):
         try:
             parsed = json.loads(raw)
         except json.JSONDecodeError as exc:
-            raise ValueError(f"JSON 解析失败：{exc}") from exc
-        if isinstance(parsed, list):
-            objects = [item for item in parsed if isinstance(item, dict)]
-            skipped += len(parsed) - len(objects)
+            raise ValueError(
+                f"JSON 解析失败：第 {exc.lineno} 行第 {exc.colno} 列，{exc.msg}"
+            ) from exc
+        if not isinstance(parsed, list):
+            raise ValueError("JSON 顶层必须是数组，或改为每行一个 JSON 对象")
+        for item_index, item in enumerate(parsed, 1):
+            if isinstance(item, dict):
+                objects.append((item_index, item))
+            else:
+                skipped += 1
+                note(f"第 {item_index} 项不是 JSON 对象")
     else:
-        for line in raw.splitlines():
+        for line_no, line in enumerate(raw.splitlines(), 1):
             line = line.strip()
             if not line:
                 continue
             try:
                 item = json.loads(line)
-            except json.JSONDecodeError:
+            except json.JSONDecodeError as exc:
                 skipped += 1
+                note(f"第 {line_no} 行不是合法 JSON：{exc.msg}")
                 continue
             if isinstance(item, dict):
-                objects.append(item)
+                objects.append((line_no, item))
             else:
                 skipped += 1
+                note(f"第 {line_no} 行不是 JSON 对象")
 
     comments: list[Comment] = []
     seen: set[int] = set()
     duplicates = 0
     truncated = False
-    for index, obj in enumerate(objects):
-        comment = _coerce_comment(obj, bvid_hint=bvid_hint, index=index)
+    for index, (line_no, obj) in enumerate(objects):
+        try:
+            comment = _coerce_comment(obj, bvid_hint=bvid_hint, index=index)
+        except Exception as exc:  # noqa: BLE001 - 单行异常不应拖垮整份文件
+            skipped += 1
+            note(f"第 {line_no} 行解析失败：{type(exc).__name__}")
+            continue
         if comment is None:
             skipped += 1
+            note(
+                f"第 {line_no} 行缺少可识别正文（需要 content/text/message 字符串）"
+            )
             continue
         if comment.rpid in seen:
             duplicates += 1
@@ -885,12 +923,24 @@ def parse_jsonl_comments(text: str, bvid_hint: str = "") -> tuple[list[Comment],
             truncated = index < len(objects) - 1
             break
 
+    if not comments:
+        shown = reasons[:5]
+        detail = "；".join(shown) if shown else "没有可识别正文"
+        remaining = skipped - len(shown)
+        if remaining > 0:
+            detail += f"；另有 {remaining} 行类似问题"
+        raise ValueError(
+            f"JSONL 中没有可用的评论：{detail}。"
+            "需要每行一个 JSON 对象，并包含 content/text/message 字符串。"
+        )
+
     return comments, {
         "objects": len(objects),
         "skipped": skipped,
         "duplicates": duplicates,
         "truncated": truncated,
         "limit": MAX_AUDIT_COMMENTS,
+        "reasons": reasons[:5],
     }
 
 
@@ -898,13 +948,13 @@ def _fetch_error_text(exc: BaseException) -> str:
     """把抓取异常翻译成用户能看懂的一句话。"""
     if isinstance(exc, BiliApiError):
         if exc.is_risk_control:
-            return (f"B 站接口触发风控（{exc.code}），已停止翻页；"
-                    "稍后重试，或通过环境变量 BCLENS_SESSDATA 提供登录 Cookie。")
+            return (f"云端 IP 被 B 站风控（{exc.code}），"
+                    "请改用 JSONL 上传，或在本地运行版本。")
         return f"B 站接口返回错误（{exc.code}）：{exc.message}"
     text = str(exc) or exc.__class__.__name__
     lowered = text.lower()
     if "timed out" in lowered or "timeout" in lowered:
-        return "请求 B 站接口超时。"
+        return "请求 B 站接口超时，请减少页数或改用 JSONL。"
     return text
 
 
@@ -982,10 +1032,10 @@ def fetch_bv_comments(bv: str, pages: int, include_replies: bool,
             if len(out) >= max_comments:
                 break
     except (BiliApiError, RuntimeError) as exc:
-        # 一级评论阶段失败：已抓到的照样返回；一条都没有才交给上层报错。
+        # 一级评论阶段失败：已抓到的照样返回；一条都没有时交给上层报错。
         info["error"] = _fetch_error_text(exc)
         if not out:
-            raise
+            return out, title, info
 
     if not include_replies or len(out) >= max_comments:
         return out, title, info
@@ -1155,19 +1205,27 @@ class RadarHandler(BaseHTTPRequestHandler):
         except ValueError:
             length = 0
         if length <= 0:
-            self._send_json(411, {"error": "缺少请求内容"})
+            self._send_json(400, {
+                "error": "请求体为空，请提交 JSON 对象（mode=jsonl 或 mode=bv）"
+            })
             return None
         if length > limit:
-            self._send_json(413, {"error": "请求体过大"})
+            self._send_json(413, {
+                "error": f"请求体过大，上限 {limit // (1024 * 1024)} MB"
+            })
             return None
         raw = self.rfile.read(length)
         try:
             payload = json.loads(raw.decode("utf-8"))
-        except (UnicodeDecodeError, json.JSONDecodeError):
-            self._send_json(400, {"error": "请求不是有效的 UTF-8 JSON"})
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            self._send_json(400, {
+                "error": f"请求不是有效的 UTF-8 JSON：{getattr(exc, 'msg', '解码失败')}"
+            })
             return None
         if not isinstance(payload, dict):
-            self._send_json(400, {"error": "请求 JSON 必须是对象"})
+            self._send_json(400, {
+                "error": "请求 JSON 必须是对象，例如 {\"mode\":\"jsonl\",...}"
+            })
             return None
         return payload
 
@@ -1177,12 +1235,32 @@ class RadarHandler(BaseHTTPRequestHandler):
             return
         mode = str(payload.get("mode") or "").strip().lower()
         warnings: list[str] = []
+        if not mode:
+            self._send_json(400, {"error": "缺少 mode 字段，必须是 jsonl 或 bv"})
+            return
+        if mode not in ("jsonl", "bv"):
+            self._send_json(400, {
+                "error": f"不支持的 mode：{mode!r}，必须是 jsonl 或 bv"
+            })
+            return
 
         try:
             if mode == "jsonl":
+                if "content" not in payload:
+                    self._send_json(400, {
+                        "error": "mode=jsonl 时缺少 content 字段，请提供 JSONL 文本"
+                    })
+                    return
                 content = payload.get("content")
-                if not isinstance(content, str) or not content.strip():
-                    self._send_json(400, {"error": "content 必须是非空 JSONL 字符串"})
+                if not isinstance(content, str):
+                    self._send_json(400, {
+                        "error": "mode=jsonl 时 content 必须是字符串"
+                    })
+                    return
+                if not content.strip():
+                    self._send_json(400, {
+                        "error": "mode=jsonl 时 content 不能为空，请提供 JSONL 文本"
+                    })
                     return
                 if len(content.encode("utf-8")) > MAX_AUDIT_BODY_BYTES:
                     self._send_json(413, {"error": "JSONL 内容过大"})
@@ -1192,10 +1270,16 @@ class RadarHandler(BaseHTTPRequestHandler):
                 bvid_hint = hint_match.group(0) if hint_match else ""
                 comments, stats = parse_jsonl_comments(content, bvid_hint=bvid_hint)
                 if not comments:
-                    self._send_json(400, {"error": "JSONL 中没有可用的评论（需要 content/text 字段）"})
+                    self._send_json(400, {"error": "JSONL 中没有可用的评论"})
                     return
                 if stats["skipped"]:
-                    warnings.append(f"{stats['skipped']} 行无法解析或正文为空，已跳过。")
+                    reason = (
+                        f"（例如：{stats['reasons'][0]}）"
+                        if stats.get("reasons") else ""
+                    )
+                    warnings.append(
+                        f"{stats['skipped']} 行无法解析或正文为空，已跳过{reason}。"
+                    )
                 if stats["duplicates"]:
                     warnings.append(f"{stats['duplicates']} 条 rpid 重复，已去重。")
                 if stats["truncated"]:
@@ -1210,9 +1294,16 @@ class RadarHandler(BaseHTTPRequestHandler):
                 }
             elif mode == "bv":
                 bv_text = str(payload.get("bv") or "").strip()
+                if not bv_text:
+                    self._send_json(400, {
+                        "error": "mode=bv 时 bv 不能为空，请输入 BV 号，例如 BV1xx411c7mD"
+                    })
+                    return
                 match = _BV_RE.search(bv_text)
                 if not match:
-                    self._send_json(400, {"error": "请输入有效的 BV 号，例如 BV1xx411c7mD"})
+                    self._send_json(400, {
+                        "error": f"无法识别 BV 号：{bv_text[:40]!r}，请检查格式"
+                    })
                     return
                 bv = match.group(0)
                 try:
@@ -1233,9 +1324,10 @@ class RadarHandler(BaseHTTPRequestHandler):
                     detail = fetch_info.get("error") or (
                         "BV 号可能无效、评论区关闭，或接口被风控。"
                     )
-                    self._send_json(502, {
-                        "error": f"没有抓到评论：{detail} 可改用 JSONL 上传。"
-                    })
+                    message = f"没有抓到评论：{detail}"
+                    if "JSONL" not in detail:
+                        message += " 可改用 JSONL 上传。"
+                    self._send_json(502, {"error": message})
                     return
                 meta = {
                     "source": "bilibili",
@@ -1274,7 +1366,9 @@ class RadarHandler(BaseHTTPRequestHandler):
                 if len(comments) >= max_comments:
                     warnings.append(f"达到抓取上限 {max_comments} 条，结果只覆盖这部分评论。")
             else:
-                self._send_json(400, {"error": "mode 必须是 jsonl 或 bv"})
+                self._send_json(400, {
+                    "error": f"不支持的 mode：{mode!r}，必须是 jsonl 或 bv"
+                })
                 return
 
             result = audit_comments(
@@ -1289,7 +1383,10 @@ class RadarHandler(BaseHTTPRequestHandler):
             self._send_json(502, {"error": str(exc)})
         except Exception:
             logging.error("audit failed\n%s", traceback.format_exc())
-            self._send_json(500, {"error": "体检失败，请稍后再试"})
+            self._send_json(500, {
+                "error": "服务端内部错误（已记录日志），请稍后重试；"
+                         "如果持续出现，请改用 JSONL 上传。"
+            })
 
     def do_POST(self) -> None:  # noqa: N802
         path = urlparse(self.path).path
