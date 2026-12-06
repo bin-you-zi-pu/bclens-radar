@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  bclens:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: bclens-radar:latest
+    container_name: bclens-radar
+    restart: unless-stopped
+    ports:
+      - "8765:8765"
+    environment:
+      HOST: "0.0.0.0"
+      PORT: "8765"
+      # Optional: Bilibili login cookie for BV fetching.
+      # Set it in a local .env file on the server, never commit it.
+      BCLENS_SESSDATA: "${BCLENS_SESSDATA:-}"

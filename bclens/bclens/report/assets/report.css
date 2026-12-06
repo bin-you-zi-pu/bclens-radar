@@ -1,0 +1,1073 @@
+/* ==========================================================================
+   bclens 舆情分析报告 · 样式表
+   --------------------------------------------------------------------------
+   设计约定
+   1. 浅色主题：浅灰底 + 白色圆角卡片 + 轻阴影，深色正文保证可读性。
+   2. 语义配色固定，全站统一：
+        正面 pos  → 绿  #2e9e5b
+        负面 neg  → 红  #d9534f
+        中性 neu  → 灰  #8a8f98
+        阴阳怪气   → 紫  #8b5cf6
+   3. 完全自包含：不引用任何外部字体、图片、CDN；所有图标用 CSS 图形或内联 SVG。
+   4. 数字统一 tabular-nums（等宽数字），避免刷新/动画时宽度跳动。
+   5. 该文件会被 Python 模板原样内联进 <style> 标签，因此正文中不可出现
+      样式闭合标签的字面量。
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   0. 设计变量
+   -------------------------------------------------------------------------- */
+:root {
+  /* 语义色 */
+  --bc-pos: #2e9e5b;
+  --bc-pos-bg: #eaf6ef;
+  --bc-pos-bd: #c2e4d0;
+  --bc-neg: #d9534f;
+  --bc-neg-bg: #fdeeed;
+  --bc-neg-bd: #f4cbc9;
+  --bc-neu: #8a8f98;
+  --bc-neu-bg: #f1f2f4;
+  --bc-neu-bd: #dcdfe3;
+  --bc-irony: #8b5cf6;
+  --bc-irony-bg: #f2edfe;
+  --bc-irony-bd: #d9cbfb;
+  /* 强度维度（极端情感）与褒贬并存，各自一个识别色 */
+  --bc-warn: #d97706;
+  --bc-warn-bg: #fef3c7;
+  --bc-mixed: #0891b2;
+  --bc-mixed-bg: #e0f2fe;
+
+  /* 中性色阶 */
+  --bc-ink: #1f2329;
+  --bc-ink-2: #565d66;
+  --bc-ink-3: #8a8f98;
+  --bc-ink-4: #aeb3ba;
+  --bc-bg: #eef0f4;            /* 平面分格：底色略深，白色卡片才立得起来 */
+  --bc-card: #ffffff;
+  --bc-line: #e7e9ec;
+  --bc-line-soft: #f1f2f4;
+  --bc-accent: #3f6fa8;
+
+  /* 形状与阴影：**平面圆润** —— 去掉投影，靠圆角与底色分格 */
+  --bc-r: 18px;
+  --bc-r-sm: 12px;
+  --bc-r-pill: 999px;
+  --bc-sh: none;
+  --bc-sh-2: 0 4px 14px rgba(16, 24, 40, .08);   /* 悬停/浮层仍需一点层次感 */
+
+  /* 字体 */
+  --bc-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+             "Hiragino Sans GB", "Microsoft YaHei", "Source Han Sans SC",
+             "Noto Sans CJK SC", sans-serif;
+  --bc-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+             "Liberation Mono", "Courier New", monospace;
+}
+
+/* --------------------------------------------------------------------------
+   1. 基础重置
+   -------------------------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bc-bg);
+  color: var(--bc-ink);
+  font-family: var(--bc-font);
+  font-size: 14px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { color: var(--bc-accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* 所有数字统一使用等宽字形 */
+.bc-num,
+.bc-stat-value,
+.bc-tbl td.bc-td-num,
+.bc-tbl th.bc-th-num,
+.bc-legend-val,
+.bc-gauge-val,
+.bc-meta-val {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* --------------------------------------------------------------------------
+   2. 页面骨架
+   -------------------------------------------------------------------------- */
+.bc-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 20px 16px 56px;
+}
+
+/* 版块之间的间距由 section 卡片自带 */
+.bc-section { margin-bottom: 16px; }
+
+/* 卡片 */
+.bc-card {
+  background: var(--bc-card);
+  border: 1px solid var(--bc-line);
+  border-radius: var(--bc-r);
+  box-shadow: var(--bc-sh);
+  padding: 16px 18px;
+}
+
+.bc-card-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.bc-card-title {
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: .01em;
+  color: var(--bc-ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+/* 标题前的小竖条（纯 CSS 图形，不用 emoji） */
+.bc-card-title::before {
+  content: "";
+  width: 3px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--bc-ink-4);
+  flex: none;
+}
+.bc-card-title.bc-t-pos::before { background: var(--bc-pos); }
+.bc-card-title.bc-t-neg::before { background: var(--bc-neg); }
+.bc-card-title.bc-t-neu::before { background: var(--bc-neu); }
+.bc-card-title.bc-t-irony::before { background: var(--bc-irony); }
+
+.bc-card-sub {
+  font-size: 12px;
+  color: var(--bc-ink-3);
+}
+
+/* 空状态占位文案 */
+.bc-empty {
+  padding: 26px 12px;
+  text-align: center;
+  color: var(--bc-ink-3);
+  font-size: 13px;
+  background: repeating-linear-gradient(
+    45deg, #fafbfc, #fafbfc 8px, #f5f6f8 8px, #f5f6f8 16px);
+  border: 1px dashed var(--bc-line);
+  border-radius: var(--bc-r-sm);
+}
+
+/* 全页兜底提示（数据缺失时使用） */
+.bc-fatal {
+  max-width: 640px;
+  margin: 64px auto;
+  text-align: center;
+}
+.bc-fatal h1 { font-size: 19px; margin: 0 0 8px; }
+.bc-fatal p { color: var(--bc-ink-2); margin: 0; font-size: 13px; }
+
+/* --------------------------------------------------------------------------
+   3. 页头
+   -------------------------------------------------------------------------- */
+.bc-header {
+  background: var(--bc-card);
+  border: 1px solid var(--bc-line);
+  border-radius: var(--bc-r);
+  box-shadow: var(--bc-sh);
+  padding: 20px 22px;
+  margin-bottom: 16px;
+}
+
+.bc-header-top {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.bc-title {
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0;
+  color: var(--bc-ink);
+  word-break: break-word;
+}
+
+.bc-title a { color: inherit; }
+.bc-title a:hover { color: var(--bc-accent); }
+
+/* 来源徽标 */
+.bc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  padding: 0 9px;
+  border-radius: var(--bc-r-pill);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  border: 1px solid transparent;
+  flex: none;
+}
+.bc-badge-bili { background: #fdeef1; color: #c2417a; border-color: #f7cfdb; }
+.bc-badge-tieba { background: #eaf1fb; color: #2f6bbf; border-color: #cbdffa; }
+.bc-badge-plain { background: var(--bc-neu-bg); color: var(--bc-ink-2); border-color: var(--bc-neu-bd); }
+
+/* 徽标内的小圆点，替代 emoji 图标 */
+.bc-badge::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: .75;
+  flex: none;
+}
+.bc-badge-plain::before { display: none; }
+
+.bc-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 10px;
+  padding-top: 12px;
+  border-top: 1px solid var(--bc-line-soft);
+  font-size: 12.5px;
+  color: var(--bc-ink-2);
+}
+
+.bc-meta-item { display: inline-flex; align-items: baseline; gap: 6px; }
+.bc-meta-key { color: var(--bc-ink-3); }
+.bc-meta-val { font-weight: 600; color: var(--bc-ink); }
+
+/* --------------------------------------------------------------------------
+   4. 概览卡片行
+   -------------------------------------------------------------------------- */
+.bc-stats {
+  display: grid;
+  /* 固定 4 列：概览共 8 张卡，正好排成整齐的 2×4；
+     若用 auto-fit，1180px 宽下会算成 7 列，出现 7+1 的难看断行 */
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.bc-stat {
+  background: var(--bc-card);
+  border: 1px solid var(--bc-line);
+  border-radius: var(--bc-r);
+  box-shadow: var(--bc-sh);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 顶部 3px 语义色条：让卡片颜色语义一眼可辨 */
+.bc-stat::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: var(--bc-ink-4);
+}
+.bc-stat.is-pos::before { background: var(--bc-pos); }
+.bc-stat.is-neg::before { background: var(--bc-neg); }
+.bc-stat.is-neu::before { background: var(--bc-neu); }
+.bc-stat.is-irony::before { background: var(--bc-irony); }
+
+.bc-stat-label {
+  font-size: 12.5px;
+  color: var(--bc-ink-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bc-stat-value {
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.24;
+  color: var(--bc-ink);
+  letter-spacing: -.01em;
+  white-space: nowrap;
+}
+.bc-stat-value .bc-unit {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--bc-ink-3);
+  margin-left: 1px;
+}
+.bc-stat.is-pos .bc-stat-value { color: var(--bc-pos); }
+.bc-stat.is-neg .bc-stat-value { color: var(--bc-neg); }
+.bc-stat.is-neu .bc-stat-value { color: var(--bc-ink); }
+.bc-stat.is-irony .bc-stat-value { color: var(--bc-irony); }
+
+.bc-stat-foot {
+  font-size: 12px;
+  color: var(--bc-ink-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* --------------------------------------------------------------------------
+   5. 图表容器与 tooltip
+   -------------------------------------------------------------------------- */
+.bc-chart-wrap { position: relative; }
+
+/* 画布本体：宽度撑满容器，高度由 JS 按内容设置 */
+canvas.bc-canvas {
+  display: block;
+  width: 100%;
+  touch-action: manipulation;
+}
+
+/* 图表 tooltip：fixed 定位跟随鼠标，始终在图层最上方 */
+.bc-tip {
+  position: fixed;
+  z-index: 99;
+  pointer-events: none;
+  background: rgba(31, 35, 41, .94);
+  color: #fff;
+  font-size: 12.5px;
+  line-height: 1.5;
+  padding: 7px 10px;
+  border-radius: var(--bc-r-sm);
+  box-shadow: var(--bc-sh-2);
+  max-width: 280px;
+  opacity: 0;
+  transform: translateY(2px);
+  transition: opacity .1s ease, transform .1s ease;
+  white-space: nowrap;
+}
+.bc-tip.is-on { opacity: 1; transform: translateY(0); }
+.bc-tip b { font-weight: 700; }
+.bc-tip .bc-tip-dim { color: #c9ccd2; }
+
+/* 图例 */
+.bc-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 10px;
+  font-size: 12.5px;
+  color: var(--bc-ink-2);
+}
+
+.bc-legend-item { display: inline-flex; align-items: center; gap: 6px; }
+
+.bc-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex: none;
+  background: var(--bc-ink-4);
+}
+.bc-dot.d-pos { background: var(--bc-pos); }
+.bc-dot.d-neg { background: var(--bc-neg); }
+.bc-dot.d-neu { background: var(--bc-neu); }
+.bc-dot.d-irony { background: var(--bc-irony); }
+.bc-dot.d-bar { border-radius: 2px; width: 12px; height: 4px; }
+
+.bc-legend-val { font-weight: 650; color: var(--bc-ink); }
+
+/* --------------------------------------------------------------------------
+   6. 双栏网格（主题词对比 / 实体分组等）
+   -------------------------------------------------------------------------- */
+.bc-cols {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.bc-col-title {
+  font-size: 13px;
+  font-weight: 650;
+  margin: 0 0 10px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--bc-ink-2);
+}
+
+/* --------------------------------------------------------------------------
+   7. 横向条形（主题词对比、高频词表内的小条）
+   -------------------------------------------------------------------------- */
+.bc-bars { display: flex; flex-direction: column; gap: 7px; }
+
+.bc-bar-row {
+  display: grid;
+  grid-template-columns: minmax(56px, 5.6em) 1fr auto;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+}
+
+.bc-bar-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--bc-ink);
+}
+
+.bc-bar-track {
+  height: 9px;
+  background: var(--bc-line-soft);
+  border-radius: var(--bc-r-pill);
+  overflow: hidden;
+  min-width: 30px;
+}
+
+.bc-bar-fill {
+  /* <i> 默认是 inline，必须显式块化，否则 width/height 全部失效、
+     条形根本不会显示 */
+  display: block;
+  height: 100%;
+  border-radius: var(--bc-r-pill);
+  background: var(--bc-neu);
+  /* 宽度由内联样式给出（相对当前数据最大值归一化） */
+  transition: width .25s ease;
+}
+.bc-bar-fill.f-pos { background: linear-gradient(90deg, #57b97d, var(--bc-pos)); }
+.bc-bar-fill.f-neg { background: linear-gradient(90deg, #e5796f, var(--bc-neg)); }
+.bc-bar-fill.f-neu { background: linear-gradient(90deg, #a8adb5, var(--bc-neu)); }
+
+.bc-bar-count {
+  color: var(--bc-ink-3);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  min-width: 3.2em;
+  text-align: right;
+}
+
+/* --------------------------------------------------------------------------
+   8. 表格
+   -------------------------------------------------------------------------- */
+.bc-tbl-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+.bc-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.bc-tbl th,
+.bc-tbl td {
+  padding: 8px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--bc-line-soft);
+  white-space: nowrap;
+}
+
+.bc-tbl thead th {
+  font-weight: 600;
+  color: var(--bc-ink-3);
+  font-size: 12px;
+  border-bottom: 1px solid var(--bc-line);
+  position: sticky;
+  top: 0;
+  background: var(--bc-card);
+  z-index: 1;
+}
+
+.bc-tbl tbody tr:hover { background: #fafbfc; }
+.bc-tbl tbody tr:last-child td { border-bottom: 0; }
+
+.bc-tbl .bc-td-num { text-align: right; }
+.bc-tbl .bc-td-main { font-weight: 600; color: var(--bc-ink); }
+.bc-tbl .bc-c-pos { color: var(--bc-pos); }
+.bc-tbl .bc-c-neg { color: var(--bc-neg); }
+.bc-tbl .bc-c-muted { color: var(--bc-ink-3); }
+
+/* 表格里的迷你纵横色条（表示 -1~+1 的倾向） */
+.bc-tilt {
+  position: relative;
+  width: 72px;
+  height: 8px;
+  border-radius: var(--bc-r-pill);
+  background: linear-gradient(90deg, #f0c9c6, #eceef1 50%, #c2e4d0);
+  display: inline-block;
+  vertical-align: middle;
+}
+.bc-tilt-mark {
+  position: absolute;
+  top: -2px;
+  width: 3px;
+  height: 12px;
+  border-radius: 2px;
+  background: var(--bc-ink-2);
+  transform: translateX(-50%);
+}
+
+/* 迷你横向占比条（表格里用） */
+.bc-mini {
+  display: inline-flex;
+  height: 8px;
+  width: 84px;
+  border-radius: var(--bc-r-pill);
+  overflow: hidden;
+  background: var(--bc-line-soft);
+  vertical-align: middle;
+}
+.bc-mini > i { display: block; height: 100%; }
+.bc-mini > i.m-pos { background: var(--bc-pos); }
+.bc-mini > i.m-neg { background: var(--bc-neg); }
+.bc-mini > i.m-neu { background: var(--bc-neu); }
+/* 「强度」列专用：用蓝色深浅表示强弱。
+   这里刻意不用红/绿——那两色在本报告里固定代表情感极性，
+   拿来表示「强度高低」会让读者误读成情绪方向。 */
+.bc-mini > i.m-s1 { background: #a8c4e0; }
+.bc-mini > i.m-s2 { background: #5b8cc4; }
+.bc-mini > i.m-s3 { background: #2f5f96; }
+
+/* --------------------------------------------------------------------------
+   9. 标签（黑话词、命中词）
+   -------------------------------------------------------------------------- */
+.bc-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: var(--bc-r-pill);
+  background: var(--bc-neu-bg);
+  border: 1px solid var(--bc-neu-bd);
+  color: var(--bc-ink-2);
+  font-size: 12px;
+  line-height: 1.55;
+  white-space: nowrap;
+}
+.bc-tag.t-pos { background: var(--bc-pos-bg); border-color: var(--bc-pos-bd); color: #1f7a45; }
+.bc-tag.t-neg { background: var(--bc-neg-bg); border-color: var(--bc-neg-bd); color: #b23c38; }
+.bc-tag.t-neu { background: var(--bc-neu-bg); border-color: var(--bc-neu-bd); color: var(--bc-ink-2); }
+.bc-tag.t-irony { background: var(--bc-irony-bg); border-color: var(--bc-irony-bd); color: #6d3fd4; }
+
+/* 反讽标记：紫色描边 + 小星形（CSS 画，不用 emoji） */
+.bc-tag.t-irony::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  flex: none;
+  background: currentColor;
+  /* 四角星：用 clip-path 把正方形切成八角星形状 */
+  clip-path: polygon(50% 0%, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0% 50%, 39% 39%);
+}
+
+.bc-tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
+
+/* 分类筛选 chip */
+.bc-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
+
+.bc-chip {
+  appearance: none;
+  border: 1px solid var(--bc-line);
+  background: var(--bc-card);
+  color: var(--bc-ink-2);
+  font-family: inherit;
+  font-size: 12.5px;
+  line-height: 1;
+  padding: 6px 11px;
+  border-radius: var(--bc-r-pill);
+  cursor: pointer;
+  transition: background .15s ease, color .15s ease, border-color .15s ease;
+}
+.bc-chip:hover { background: var(--bc-line-soft); }
+.bc-chip.is-active {
+  background: var(--bc-ink);
+  border-color: var(--bc-ink);
+  color: #fff;
+  font-weight: 600;
+}
+.bc-chip .bc-chip-n { color: var(--bc-ink-3); margin-left: 5px; }
+.bc-chip.is-active .bc-chip-n { color: rgba(255, 255, 255, .72); }
+
+/* --------------------------------------------------------------------------
+   10. 实体（游戏 / 角色 / 厂商）
+   -------------------------------------------------------------------------- */
+.bc-entity {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--bc-line-soft);
+}
+.bc-entity:last-child { border-bottom: 0; padding-bottom: 0; }
+.bc-entity:first-child { padding-top: 0; }
+
+.bc-entity-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.bc-entity-name {
+  font-weight: 650;
+  font-size: 13.5px;
+  color: var(--bc-ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bc-entity-count {
+  font-size: 12px;
+  color: var(--bc-ink-3);
+  font-variant-numeric: tabular-nums;
+  flex: none;
+}
+
+/* 红→灰→绿的横向情绪量尺 */
+.bc-gauge {
+  position: relative;
+  height: 10px;
+  border-radius: var(--bc-r-pill);
+  background: linear-gradient(90deg, #f0c9c6 0%, #eceef1 50%, #c2e4d0 100%);
+  overflow: visible;
+}
+.bc-gauge-mark {
+  position: absolute;
+  top: -3px;
+  width: 4px;
+  height: 16px;
+  border-radius: 2px;
+  background: var(--bc-ink);
+  box-shadow: 0 0 0 2px #fff;
+  transform: translateX(-50%);
+  transition: left .25s ease;
+}
+.bc-gauge-mark.g-pos { background: var(--bc-pos); }
+.bc-gauge-mark.g-neg { background: var(--bc-neg); }
+.bc-gauge-mark.g-neu { background: var(--bc-neu); }
+
+.bc-entity-foot {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--bc-ink-3);
+  font-variant-numeric: tabular-nums;
+}
+.bc-gauge-val { font-weight: 650; }
+
+/* --------------------------------------------------------------------------
+   11. 标签页（代表性评论）
+   -------------------------------------------------------------------------- */
+.bc-tabs {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid var(--bc-line);
+  margin-bottom: 14px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.bc-tab {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  font-size: 13.5px;
+  color: var(--bc-ink-3);
+  padding: 9px 13px;
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color .15s ease, border-color .15s ease;
+}
+.bc-tab:hover { color: var(--bc-ink); }
+.bc-tab.is-active { color: var(--bc-ink); font-weight: 650; border-bottom-color: var(--bc-ink); }
+.bc-tab.is-active.tab-pos { border-bottom-color: var(--bc-pos); color: var(--bc-pos); }
+.bc-tab.is-active.tab-neg { border-bottom-color: var(--bc-neg); color: var(--bc-neg); }
+.bc-tab.is-active.tab-neu { border-bottom-color: var(--bc-neu); color: var(--bc-neu); }
+.bc-tab.is-active.tab-irony { border-bottom-color: var(--bc-irony); color: var(--bc-irony); }
+.bc-tab.is-active.tab-extreme { border-bottom-color: var(--bc-warn); color: var(--bc-warn); }
+.bc-tab.is-active.tab-mixed { border-bottom-color: var(--bc-mixed); color: var(--bc-mixed); }
+.bc-tab-n {
+  font-size: 11.5px;
+  color: var(--bc-ink-3);
+  background: var(--bc-line-soft);
+  border-radius: var(--bc-r-pill);
+  padding: 1px 7px;
+  font-variant-numeric: tabular-nums;
+}
+
+.bc-tab-panel { display: none; }
+.bc-tab-panel.is-active { display: block; }
+
+/* --------------------------------------------------------------------------
+   12. 评论条目
+   -------------------------------------------------------------------------- */
+.bc-cmt {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--bc-line-soft);
+}
+.bc-cmt:last-child { border-bottom: 0; padding-bottom: 0; }
+.bc-cmt:first-child { padding-top: 0; }
+
+.bc-cmt-body {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: var(--bc-ink);
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+a.bc-cmt-body { display: block; }
+a.bc-cmt-body:hover { color: var(--bc-accent); text-decoration: none; }
+
+/* 可跳转提示：正文右侧的小箭头（CSS 画） */
+a.bc-cmt-body::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-left: 5px;
+  border-top: 1.5px solid currentColor;
+  border-right: 1.5px solid currentColor;
+  transform: rotate(45deg) translateY(-1px);
+  opacity: .55;
+  vertical-align: 1px;
+}
+
+.bc-cmt-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 8px;
+  font-size: 12px;
+  color: var(--bc-ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.bc-cmt-user { color: var(--bc-ink-2); font-weight: 600; }
+
+.bc-cmt-like {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--bc-ink-2);
+  font-weight: 600;
+}
+/* 点赞图标：CSS 画的实心三角（朝上） */
+.bc-cmt-like::before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-bottom: 6px solid currentColor;
+  opacity: .55;
+}
+
+.bc-cmt-score { font-weight: 600; }
+
+.bc-explain {
+  margin-top: 8px;
+  padding: 7px 10px;
+  border-left: 2px solid var(--bc-line);
+  background: #fafbfc;
+  border-radius: 0 var(--bc-r-sm) var(--bc-r-sm) 0;
+  font-size: 12px;
+  color: var(--bc-ink-2);
+  word-break: break-word;
+}
+.bc-explain .bc-explain-key { color: var(--bc-ink-3); }
+
+/* 高赞榜列表 */
+.bc-rank {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--bc-line-soft);
+}
+.bc-rank:last-child { border-bottom: 0; padding-bottom: 0; }
+.bc-rank:first-child { padding-top: 0; }
+
+.bc-rank-no {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: var(--bc-neu-bg);
+  color: var(--bc-ink-2);
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-variant-numeric: tabular-nums;
+  margin-top: 1px;
+}
+.bc-rank-no.r1 { background: #fdf0dc; color: #a9711a; }
+.bc-rank-no.r2 { background: #eef0f3; color: #5c636e; }
+.bc-rank-no.r3 { background: #fbece2; color: #a26239; }
+
+.bc-rank-main { min-width: 0; flex: 1; }
+
+.bc-rank-text {
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--bc-ink);
+  word-break: break-word;
+  white-space: pre-wrap;
+}
+
+.bc-rank-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 10px;
+  margin-top: 5px;
+  font-size: 12px;
+  color: var(--bc-ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* 左侧语义色边条：列表项情绪一眼可辨 */
+.bc-edge { border-left: 3px solid var(--bc-neu); padding-left: 11px; }
+.bc-edge.e-pos { border-left-color: var(--bc-pos); }
+.bc-edge.e-neg { border-left-color: var(--bc-neg); }
+.bc-edge.e-neu { border-left-color: var(--bc-neu); }
+.bc-edge.e-irony { border-left-color: var(--bc-irony); }
+.bc-edge.e-extreme { border-left-color: var(--bc-warn); }
+.bc-edge.e-mixed { border-left-color: var(--bc-mixed); }
+
+/* --------------------------------------------------------------------------
+   话题情绪（方面级分析）
+   -------------------------------------------------------------------------- */
+.bc-aspect-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media (max-width: 720px) { .bc-aspect-cols { grid-template-columns: 1fr; } }
+.bc-aspect-col { min-width: 0; }
+.bc-aspect-h {
+  font-size: 12.5px; font-weight: 650; margin: 0 0 10px;
+  padding-bottom: 6px; border-bottom: 1px solid var(--bc-line-soft);
+}
+.bc-h-neg { color: var(--bc-neg); }
+.bc-h-pos { color: var(--bc-pos); }
+.bc-aspect {
+  padding: 9px 11px; margin-bottom: 8px;
+  background: var(--bc-bg-soft, #fafbfc);
+  border: 1px solid var(--bc-line-soft);
+  border-radius: var(--bc-r-sm, 6px);
+}
+.bc-aspect-head { display: flex; align-items: baseline; gap: 6px; }
+.bc-aspect-name { font-size: 13.5px; font-weight: 650; color: var(--bc-ink); }
+.bc-aspect-kind {
+  font-size: 10.5px; color: var(--bc-ink-3);
+  background: var(--bc-line-soft); border-radius: 999px; padding: 0 6px;
+}
+.bc-aspect-score {
+  font-size: 17px; font-weight: 700; margin: 2px 0;
+  font-variant-numeric: tabular-nums;
+}
+.bc-aspect-meta { font-size: 11.5px; color: var(--bc-ink-3); margin-bottom: 6px; }
+.bc-aspect-bar { height: 5px; }
+
+/* --------------------------------------------------------------------------
+   13. 来源分布
+   -------------------------------------------------------------------------- */
+.bc-src {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--bc-line-soft);
+}
+.bc-src:last-child { border-bottom: 0; padding-bottom: 0; }
+.bc-src:first-child { padding-top: 0; }
+
+.bc-src-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 7px;
+}
+
+.bc-src-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--bc-ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.bc-src-total {
+  font-size: 12px;
+  color: var(--bc-ink-3);
+  font-variant-numeric: tabular-nums;
+  flex: none;
+}
+
+/* 三段堆叠占比条 */
+.bc-stack {
+  display: flex;
+  height: 10px;
+  border-radius: var(--bc-r-pill);
+  overflow: hidden;
+  background: var(--bc-line-soft);
+}
+.bc-stack > i { display: block; height: 100%; transition: width .25s ease; }
+.bc-stack > i.s-pos { background: var(--bc-pos); }
+.bc-stack > i.s-neg { background: var(--bc-neg); }
+.bc-stack > i.s-neu { background: var(--bc-neu); }
+
+.bc-src-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--bc-ink-3);
+  font-variant-numeric: tabular-nums;
+}
+
+/* --------------------------------------------------------------------------
+   14. 页脚
+   -------------------------------------------------------------------------- */
+.bc-footer {
+  margin-top: 20px;
+  padding: 18px 20px;
+  background: var(--bc-card);
+  border: 1px solid var(--bc-line);
+  border-radius: var(--bc-r);
+  box-shadow: var(--bc-sh);
+  font-size: 12.5px;
+  color: var(--bc-ink-3);
+}
+
+.bc-foot-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 22px;
+  margin-bottom: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.bc-foot-stats b { color: var(--bc-ink); font-weight: 650; }
+
+.bc-disclaimer {
+  padding-top: 12px;
+  border-top: 1px solid var(--bc-line-soft);
+  line-height: 1.7;
+  color: var(--bc-ink-3);
+}
+.bc-disclaimer strong { color: var(--bc-ink-2); font-weight: 650; }
+
+/* --------------------------------------------------------------------------
+   15. 响应式：宽屏多列，窄屏（< 720px）单列
+   -------------------------------------------------------------------------- */
+@media (max-width: 1000px) {
+  /* 中等宽度放不下 4 列，退到 3 列 */
+  .bc-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 720px) {
+  .bc-wrap { padding: 12px 10px 40px; }
+  .bc-card { padding: 14px; border-radius: 10px; }
+  .bc-header { padding: 16px; }
+  .bc-title { font-size: 18px; }
+  .bc-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .bc-stat { padding: 11px 12px; }
+  .bc-stat-value { font-size: 21px; }
+  .bc-stat-label { font-size: 12px; }
+  .bc-cols { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .bc-bar-row { grid-template-columns: minmax(48px, 4.6em) 1fr auto; gap: 7px; font-size: 12.5px; }
+  .bc-tbl { font-size: 12.5px; }
+  .bc-tbl th, .bc-tbl td { padding: 7px 8px; }
+  .bc-tilt { width: 54px; }
+  .bc-mini { width: 62px; }
+  .bc-tip { max-width: min(76vw, 260px); }
+}
+
+@media (max-width: 420px) {
+  .bc-stats { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* 深色偏好下仍保持浅色主题（报告用于打印/转发，配色需稳定） */
+@media print {
+  body { background: #fff; }
+  .bc-card, .bc-header, .bc-stat, .bc-footer { box-shadow: none; }
+  .bc-section { break-inside: avoid; }
+}
+
+/* ==========================================================================
+   进阶洞察：话题聚类 / 争议楼 / 情绪突变点
+   --------------------------------------------------------------------------
+   三个版块共用一套「条目」结构（.bc-topic），内部复用 .bc-bars / .bc-chip，
+   只在没有现成样式时补充 .bc-quote 系列的引文块。
+   ========================================================================== */
+.bc-topic {
+  padding: 14px 0;
+  border-top: 1px solid #eceef1;
+}
+.bc-topic:first-of-type {
+  border-top: 0;
+  padding-top: 4px;
+}
+.bc-topic-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+}
+.bc-topic-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1f2329;
+  line-height: 1.5;
+}
+.bc-topic-meta {
+  font-size: 12.5px;
+  color: #8a8f98;
+  line-height: 1.7;
+}
+.bc-quote {
+  margin: 6px 0;
+  padding: 8px 10px;
+  background: #f7f8fa;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #565d66;
+  word-break: break-word;
+}
+.bc-quote-tag {
+  display: inline-block;
+  margin-right: 6px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: #e8eaed;
+  color: #565d66;
+  font-size: 11.5px;
+  vertical-align: 1px;
+  white-space: nowrap;
+}
+.bc-quote-like {
+  float: right;
+  margin-left: 8px;
+  color: #aeb3ba;
+  font-size: 12px;
+  white-space: nowrap;
+}

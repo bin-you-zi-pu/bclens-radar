@@ -1,0 +1,72 @@
+# ---------------------------------------------------------------------------
+# Secrets and local environment
+# ---------------------------------------------------------------------------
+.env
+.env.*
+**/.env
+**/.env.*
+**/cookie.txt
+*.pem
+*.key
+*.p12
+
+# ---------------------------------------------------------------------------
+# Python / IDE / OS caches
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.trae/
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Generated deployment packages
+# ---------------------------------------------------------------------------
+bclens-deploy.tar.gz
+*.tar.gz
+*.tgz
+*.zip
+
+# ---------------------------------------------------------------------------
+# Large local build/runtime artifacts
+# ---------------------------------------------------------------------------
+bclens/dist/
+bclens/portable/
+bclens/build/
+bclens/models/
+bclens/data/
+bclens/_archive/
+bclens/_logs/
+bclens/输出/
+bclens/torchinductor_*/
+bclens/jieba.cache
+bclens/packaging/dist/
+bclens/*.spec
+bclens/_*
+
+# Model weights and dictionary backups (hundreds of MB)
+bclens/bclens/ml/
+bclens/bclens/nlp/data/_backup/
+
+# Local experiment outputs at the bclens root
+bclens/*.jsonl
+bclens/*.log
+bclens/*.html
+bclens/*.tsv
+
+# ---------------------------------------------------------------------------
+# Web app raw cache and generated caches
+# ---------------------------------------------------------------------------
+bclens_web/data/cnmeme_sync/
+bclens_web/__pycache__/

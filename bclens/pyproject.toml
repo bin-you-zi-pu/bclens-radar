@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bclens"
+version = "0.2.0"
+description = "B站评论区（二次元手游社区）网络黑话情绪分析与词云统计组件"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "bclens" }]
+keywords = ["bilibili", "sentiment", "wordcloud", "slang", "gacha-game"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+]
+# 核心零依赖：爬取、词典判定、聚合、HTML 报告全部只用标准库。
+# 其余能力都是**可选增强**，任何一项缺失都会优雅降级而不是报错：
+#   * jieba      -> 分词走内置双向最大匹配
+#   * Pillow     -> 不出图形界面（CLI 仍可用）
+#   * opencc     -> 繁体评论不转简体（占比实测约 0.3%）
+#   * sklearn    -> 话题聚类回退到纯 Python K-Means
+#   * torch      -> 融合引擎退化为纯规则
+dependencies = []
+
+[project.optional-dependencies]
+# 更高质量的中文分词（含自定义词典支持）
+jieba = ["jieba>=0.42.1"]
+# 图形界面：渐变、阴影、抗锯齿环形图都靠 Pillow 绘制
+gui = ["Pillow>=9.0.0"]
+# 导出 PNG 词云图
+png = ["Pillow>=9.0.0"]
+# 繁体转简体
+opencc = ["opencc-python-reimplemented>=0.1.6"]
+# 话题聚类加速（缺失会自动回退纯 Python 实现）
+cluster = ["scikit-learn>=1.0"]
+# BERT 融合判定（需要先按 README 训练/放入模型）
+ml = ["torch>=2.0", "transformers>=4.30", "safetensors>=0.4"]
+# 日常使用：界面 + 分词 + 繁简
+recommended = ["jieba>=0.42.1", "Pillow>=9.0.0",
+               "opencc-python-reimplemented>=0.1.6", "scikit-learn>=1.0"]
+# 全量（不含 torch 模型本身）
+all = ["jieba>=0.42.1", "Pillow>=9.0.0", "opencc-python-reimplemented>=0.1.6",
+       "scikit-learn>=1.0", "torch>=2.0", "transformers>=4.30", "safetensors>=0.4"]
+dev = ["pytest>=7.0.0"]
+
+[project.scripts]
+bclens = "bclens.cli:main"
+bclens-gui = "bclens.gui:main"
+
+[tool.setuptools.packages.find]
+include = ["bclens*"]
+
+[tool.setuptools.package-data]
+bclens = ["nlp/data/*.json", "nlp/data/*.txt", "report/assets/*"]

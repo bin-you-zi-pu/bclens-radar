@@ -1,0 +1,4391 @@
+[
+  {
+    "term": "yyds",
+    "variants": [
+      "永远的神",
+      "永远滴神"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.9,
+    "meaning": "永远的神，最高级称赞",
+    "irony": true,
+    "note": "本义为极度称赞；夸明显翻车的表现时属阴阳怪气，需看上下文"
+  },
+  {
+    "term": "永远的神",
+    "variants": [
+      "永远滴神",
+      "yyds"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.9,
+    "meaning": "最高级称赞，无人能及",
+    "irony": false,
+    "note": "yyds 的中文原形，褒义为主"
+  },
+  {
+    "term": "awsl",
+    "variants": [
+      "阿伟死了",
+      "啊我死了",
+      "阿伟死了啦"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.95,
+    "meaning": "被萌到或帅到极致，夸张表示“我死了”",
+    "irony": false,
+    "note": "强度极高，多用于角色外形、声线、眼神杀"
+  },
+  {
+    "term": "阿伟死了",
+    "variants": [
+      "awsl",
+      "啊我死了"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.9,
+    "meaning": "awsl 的中文写法，被萌到不行",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "好可爱",
+    "variants": [
+      "可爱",
+      "可爱死了",
+      "可爱爆了"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "夸角色外形或言行讨喜",
+    "irony": false,
+    "note": "以真心夸奖为主，极少数语境可反讽"
+  },
+  {
+    "term": "太可爱了",
+    "variants": [
+      "好可爱",
+      "太萌了"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "程度更强的可爱称赞",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "爱了",
+    "variants": [
+      "爱了爱了",
+      "爱了爱了爱了"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "喜欢上了，表达喜爱",
+    "irony": false,
+    "note": "叠用次数越多情感越强"
+  },
+  {
+    "term": "爱死",
+    "variants": [
+      "爱死了",
+      "爱死我了",
+      "爱死这个了"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.9,
+    "meaning": "喜欢到极点",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "喜欢",
+    "variants": [
+      "好喜欢",
+      "我喜欢"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "表达喜爱，通用词",
+    "irony": false,
+    "note": "通用情感词，权重低于网络黑话"
+  },
+  {
+    "term": "老婆",
+    "variants": [
+      "我老婆",
+      "老婆老婆",
+      "老婆们"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "对喜爱角色的爱称，即“我老婆”式表白",
+    "irony": false,
+    "note": "二游圈角色结婚梗；对真人 UP 主使用可能构成冒犯"
+  },
+  {
+    "term": "老公",
+    "variants": [
+      "我老公",
+      "老公老公"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "对喜爱角色（多为男性角色）的爱称",
+    "irony": false,
+    "note": "乙女向游戏评论区高频，如恋与深空"
+  },
+  {
+    "term": "女儿",
+    "variants": [
+      "我女儿",
+      "女儿！"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "对可爱或幼态角色的爱称，含保护欲",
+    "irony": false,
+    "note": "“我女儿”表达强烈的保护型喜爱"
+  },
+  {
+    "term": "儿子",
+    "variants": [
+      "我儿子"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "对男性角色的爱称或玩梗式称呼",
+    "irony": true,
+    "note": "褒贬两可，也可能是贬低性调侃，需看上下文"
+  },
+  {
+    "term": "我可以",
+    "variants": [
+      "我可以！",
+      "我完全可以"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "表示被角色吸引、愿意接受",
+    "irony": false,
+    "note": "常含轻微性暗示色彩"
+  },
+  {
+    "term": "冲了",
+    "variants": [
+      "我先冲为敬",
+      "冲爆",
+      "直接冲"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "被角色吸引而冲动，或表示愿意为之付费抽卡",
+    "irony": false,
+    "note": "“冲”有消费与性暗示双重含义，属口语化正面表达"
+  },
+  {
+    "term": "厨",
+    "variants": [
+      "厨子",
+      "XX厨",
+      "单推"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "某角色或作品的死忠粉",
+    "irony": false,
+    "note": "作为身份标签中性偏正；粉圈对立时“XX厨”可能带贬义"
+  },
+  {
+    "term": "厨力",
+    "variants": [
+      "厨力放出",
+      "厨力惊人"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "对角色的投入程度与热爱强度",
+    "irony": false,
+    "note": "常见于晒练度、二创、周边收藏场景"
+  },
+  {
+    "term": "单推",
+    "variants": [
+      "单推人",
+      "只推一个"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "只专注喜欢某一个角色",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "好耶",
+    "variants": [
+      "好耶！"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "表达兴奋、赞同、开心",
+    "irony": true,
+    "note": "有时用于反讽式欢呼，如宣布坏消息时刷“好耶”"
+  },
+  {
+    "term": "prpr",
+    "variants": [
+      "舔屏",
+      "prprpr"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "拟声词，表示对着角色舔屏",
+    "irony": false,
+    "note": "强度高，多用于角色美图与立绘场景"
+  },
+  {
+    "term": "血槽已空",
+    "variants": [
+      "血槽空了",
+      "血条空了",
+      "血槽清空"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "被萌到或帅到失去抵抗能力",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "我死了",
+    "variants": [
+      "我死了我死了",
+      "死了"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "被震撼或萌到的夸张说法，非真实负面",
+    "irony": false,
+    "note": "情感分析中须与真实的消极表达区分"
+  },
+  {
+    "term": "心动",
+    "variants": [
+      "心动了",
+      "心动值拉满"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "被角色或内容打动",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "真香",
+    "variants": [
+      "真香定律",
+      "真香警告",
+      "太香了"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "先前否定、后来喜爱，含自嘲",
+    "irony": true,
+    "note": "源自打脸梗，核心情感是正面，但自带调侃意味"
+  },
+  {
+    "term": "香",
+    "variants": [
+      "太香了",
+      "香爆了",
+      "真香"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "形容内容、福利或角色很值得、很吸引人",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "上头",
+    "variants": [
+      "太上头了",
+      "上头了"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "沉迷、停不下来",
+    "irony": false,
+    "note": "可指游戏好玩，也可指抽卡上瘾，整体偏正"
+  },
+  {
+    "term": "沉迷",
+    "variants": [
+      "沉迷其中",
+      "已经沉迷"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "深度投入、上瘾",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "萌",
+    "variants": [
+      "好萌",
+      "萌化了",
+      "萌萌哒"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "可爱，讨人喜欢",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "好涩",
+    "variants": [
+      "涩涩",
+      "太涩了",
+      "好色"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "夸角色外形性感、有吸引力",
+    "irony": false,
+    "note": "含擦边意味，正式情感词典建议降权"
+  },
+  {
+    "term": "我永远喜欢",
+    "variants": [
+      "永远喜欢",
+      "我永远喜欢XX"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "经典表白句式，后接角色名",
+    "irony": false,
+    "note": "二游圈标志性表白模板，句式固定便于规则匹配"
+  },
+  {
+    "term": "我的超人",
+    "variants": [
+      "超人",
+      "XX我的超人"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "对某人表示感谢与崇拜，即“你是我的超人”",
+    "irony": false,
+    "note": "多用于感谢考据、攻略、搬运 UP 主"
+  },
+  {
+    "term": "我又可以了",
+    "variants": [
+      "我又行了",
+      "可以了"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "重新被点燃热情、恢复喜爱",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "绝了",
+    "variants": [
+      "绝绝子",
+      "太绝了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "极度赞叹，无话可说",
+    "irony": true,
+    "note": "真心夸赞与阴阳怪气都极常见，是最需要上下文判别的词之一"
+  },
+  {
+    "term": "太强了",
+    "variants": [
+      "太强",
+      "强无敌",
+      "太强了吧"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "夸能力强、表现优秀",
+    "irony": true,
+    "note": "用户点名的高反讽词：队友翻车时刷“太强了”几乎全是阴阳"
+  },
+  {
+    "term": "牛逼",
+    "variants": [
+      "nb",
+      "牛b",
+      "牛批",
+      "niupi"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "非常厉害",
+    "irony": false,
+    "note": "粗口系夸奖，语义为褒义"
+  },
+  {
+    "term": "无敌",
+    "variants": [
+      "无敌了",
+      "无敌了属于是",
+      "无敌了兄弟"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "强到没有对手",
+    "irony": true,
+    "note": "“无敌了属于是”常为反讽"
+  },
+  {
+    "term": "天花板",
+    "variants": [
+      "业界天花板",
+      "天花板级别",
+      "天花板了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "同领域最高水平",
+    "irony": false,
+    "note": "如“美术天花板”“音乐天花板”"
+  },
+  {
+    "term": "封神",
+    "variants": [
+      "封神了",
+      "封神之作"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "达到神级水平",
+    "irony": true,
+    "note": "也可用于夸张反讽"
+  },
+  {
+    "term": "神作",
+    "variants": [
+      "神作预定",
+      "神作级别"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.9,
+    "meaning": "极高评价的作品",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "神了",
+    "variants": [
+      "太神了",
+      "神中神",
+      "真的神"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "夸表现或内容达到神级",
+    "irony": true,
+    "note": "在离谱操作语境下可反讽"
+  },
+  {
+    "term": "神中神",
+    "variants": [
+      "神中神中神"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "在“神”之上再加一个“神”，表示顶级",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "顶",
+    "variants": [
+      "顶顶",
+      "顶上去",
+      "顶一个"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.55,
+    "meaning": "支持、顶帖",
+    "irony": false,
+    "note": "多数场景是顶帖功能词，情感强度低"
+  },
+  {
+    "term": "顶配",
+    "variants": [
+      "顶配阵容"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "最高配置、最好的",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "好玩",
+    "variants": [
+      "太好玩了",
+      "好玩到爆"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "游戏体验好",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "好评",
+    "variants": [
+      "好评+1",
+      "给好评"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "正面评价",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "好评如潮",
+    "variants": [
+      "口碑爆棚"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "好评非常多",
+    "irony": true,
+    "note": "偶被反用，例如差评刷屏时说“好评如潮”"
+  },
+  {
+    "term": "良心",
+    "variants": [
+      "良心游戏",
+      "良心运营",
+      "良心福利",
+      "太良心了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "夸厂商大方、替玩家考虑",
+    "irony": true,
+    "note": "反讽用法极常见，骂运营抠门时也写“太良心了”"
+  },
+  {
+    "term": "用心",
+    "variants": [
+      "用心了",
+      "很用心",
+      "用心做"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "夸制作组认真投入",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "细节",
+    "variants": [
+      "细节满满",
+      "细节到位",
+      "细节控"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "夸细节处理讲究",
+    "irony": false,
+    "note": "单独出现时也可能只是中性描述，靠修饰语定极性"
+  },
+  {
+    "term": "走心",
+    "variants": [
+      "很走心",
+      "走心了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "用心、真诚",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "震撼",
+    "variants": [
+      "太震撼了",
+      "震撼到我了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "被强烈冲击",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "鸡皮疙瘩",
+    "variants": [
+      "鸡皮疙瘩起来了",
+      "起了一身鸡皮疙瘩"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "被震撼或感动到产生生理反应",
+    "irony": false,
+    "note": "二游圈多用于夸演出与音乐"
+  },
+  {
+    "term": "起立",
+    "variants": [
+      "全体起立",
+      "起立鼓掌"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "极度认可，值得起立致敬",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "鼓掌",
+    "variants": [
+      "鼓掌鼓掌",
+      "啪啪啪啪"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "表示赞赏",
+    "irony": true,
+    "note": "冷场或翻车时刷“鼓掌”属阴阳"
+  },
+  {
+    "term": "膜拜",
+    "variants": [
+      "膜拜大佬"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "对高手表达敬佩",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "跪了",
+    "variants": [
+      "给跪了",
+      "跪了跪了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "佩服到跪下",
+    "irony": false,
+    "note": "与“屈膝投降”无关，是强烈褒义"
+  },
+  {
+    "term": "大神",
+    "variants": [
+      "大佬",
+      "巨佬"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "对高手的称呼",
+    "irony": false,
+    "note": "有时只是客套称呼"
+  },
+  {
+    "term": "dalao",
+    "variants": [
+      "大佬",
+      "dalao带带我"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "大佬的拼音写法，称赞高手",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "666",
+    "variants": [
+      "六六六",
+      "66"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "称赞操作或内容厉害",
+    "irony": true,
+    "note": "单字“6”常为反讽（“你这操作6”），连写 666 多为真心"
+  },
+  {
+    "term": "好活",
+    "variants": [
+      "好活当赏",
+      "活挺好"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "内容做得漂亮",
+    "irony": true,
+    "note": "反讽用法常见，看到离谱操作时也刷“好活”"
+  },
+  {
+    "term": "绝活",
+    "variants": [
+      "真绝活"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "了不起的技艺",
+    "irony": true,
+    "note": "同“好活”，可正可反"
+  },
+  {
+    "term": "稳",
+    "variants": [
+      "稳了",
+      "很稳",
+      "稳如老狗"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "可靠、没问题",
+    "irony": false,
+    "note": "“稳了”也用于抽卡预测与版本预测"
+  },
+  {
+    "term": "起飞",
+    "variants": [
+      "芜湖起飞",
+      "直接起飞",
+      "起飞了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "状态大好、势头猛",
+    "irony": true,
+    "note": "也可反讽“这下起飞了”，指彻底翻车"
+  },
+  {
+    "term": "赢",
+    "variants": [
+      "赢了",
+      "血赢",
+      "又赢了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "占了上风、赢了",
+    "irony": true,
+    "note": "用户点名的高反讽词，“赢麻了”在二游圈常为讽刺"
+  },
+  {
+    "term": "赚了",
+    "variants": [
+      "血赚",
+      "赚麻了",
+      "大赚"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "感觉划算、占了便宜",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "值了",
+    "variants": [
+      "太值了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "花费值得",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "血赚",
+    "variants": [
+      "血赚不亏"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "极其划算",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "不亏",
+    "variants": [
+      "不亏不亏",
+      "不亏是"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "划算、没白花",
+    "irony": false,
+    "note": "注意与反讽词“不愧是你”区分，仅一字之差"
+  },
+  {
+    "term": "回本",
+    "variants": [
+      "回本了",
+      "已经回本"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "投入已收回",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "真不错",
+    "variants": [
+      "不错",
+      "挺不错",
+      "还不错"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "温和的正面评价",
+    "irony": true,
+    "note": "弱夸奖，也可能是敷衍式回应"
+  },
+  {
+    "term": "可以可以",
+    "variants": [
+      "可以",
+      "可以啊"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.5,
+    "meaning": "认可、还行",
+    "irony": true,
+    "note": "单独一个“可以”在争论语境中常为敷衍或阴阳"
+  },
+  {
+    "term": "入股不亏",
+    "variants": [
+      "入股",
+      "入股了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "加入粉丝或玩家行列不会后悔",
+    "irony": false,
+    "note": "源自“入股”投资梗"
+  },
+  {
+    "term": "无脑吹",
+    "variants": [
+      "吹就完了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.5,
+    "meaning": "无条件吹捧",
+    "irony": true,
+    "note": "自嘲式力挺（“我就是无脑吹”）与批评他人（“别无脑吹”）都常见"
+  },
+  {
+    "term": "吹爆",
+    "variants": [
+      "吹爆了",
+      "直接吹爆",
+      "我要吹爆"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "极力推荐、大加赞赏",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "安利",
+    "variants": [
+      "吃我安利",
+      "安利一下",
+      "被安利"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "推荐他人入坑",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "泰裤辣",
+    "variants": [
+      "太酷啦",
+      "泰酷辣"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.4,
+    "meaning": "“太酷啦”的谐音写法",
+    "irony": true,
+    "note": "网络语境中反讽比例较高，建议降权"
+  },
+  {
+    "term": "遥遥领先",
+    "variants": [
+      "领先"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.4,
+    "meaning": "远远超过对手",
+    "irony": true,
+    "note": "源自手机发布会梗，二游圈多用于阴阳"
+  },
+  {
+    "term": "顶级",
+    "variants": [
+      "顶级理解",
+      "顶级操作"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "最高档次的",
+    "irony": true,
+    "note": "“顶级理解”“顶级操作”在二游圈几乎全是反讽"
+  },
+  {
+    "term": "厉害",
+    "variants": [
+      "厉害了",
+      "太厉害了",
+      "好厉害"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "能力强",
+    "irony": true,
+    "note": "“你可真厉害”常为阴阳"
+  },
+  {
+    "term": "高质量",
+    "variants": [
+      "质量高",
+      "高质"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "制作水准高",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "惊艳",
+    "variants": [
+      "惊艳到我了",
+      "很惊艳"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "超出预期地好看",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "诚意满满",
+    "variants": [
+      "有诚意",
+      "诚意"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "能感受到厂商或作者的用心",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "量大管饱",
+    "variants": [
+      "量足",
+      "内容多"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "内容量充足",
+    "irony": false,
+    "note": "二游圈夸版本内容多的常用表达"
+  },
+  {
+    "term": "力荐",
+    "variants": [
+      "强烈推荐",
+      "强推"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "强烈推荐",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "完美",
+    "variants": [
+      "很完美",
+      "完美无缺"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "挑不出缺点",
+    "irony": true,
+    "note": "也可用于反讽，如“完美，又歪了”"
+  },
+  {
+    "term": "丝滑",
+    "variants": [
+      "很丝滑",
+      "丝滑流畅"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "形容手感、过场或操作顺畅",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "手感好",
+    "variants": [
+      "手感不错",
+      "手感很好"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "操作体验好",
+    "irony": false,
+    "note": "动作类与开放世界类高频"
+  },
+  {
+    "term": "美术在线",
+    "variants": [
+      "美术水平在线",
+      "美术顶"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "夸美术质量高",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "演出炸裂",
+    "variants": [
+      "演出拉满",
+      "演出无敌"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "夸剧情演出表现力强",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "立绘精美",
+    "variants": [
+      "立绘好看",
+      "立绘顶"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "夸角色立绘好看",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "上大分",
+    "variants": [
+      "上分"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "表现优异，加分",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "满分",
+    "variants": [
+      "10分",
+      "一百分",
+      "100分"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "给满分评价",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "世界第一",
+    "variants": [
+      "天下第一",
+      "宇宙第一"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "最强、最好的",
+    "irony": true,
+    "note": "用户点名的高反讽词，二游圈大量用于阴阳与玩梗式夸张"
+  },
+  {
+    "term": "不愧是你",
+    "variants": [
+      "不愧是你啊"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.5,
+    "meaning": "果然厉害，名不虚传",
+    "irony": true,
+    "note": "用户点名的高反讽词，现主要用于讽刺对方又做出离谱的事"
+  },
+  {
+    "term": "懂玩家",
+    "variants": [
+      "太懂了",
+      "懂哥"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "夸策划懂玩家需求",
+    "irony": true,
+    "note": "“懂哥”是反讽，指自以为懂的人"
+  },
+  {
+    "term": "太懂了",
+    "variants": [
+      "太懂我们了",
+      "策划太懂了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "表示内容正中玩家需求",
+    "irony": true,
+    "note": "也可反讽策划自以为是"
+  },
+  {
+    "term": "为爱发电",
+    "variants": [
+      "用爱发电"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "无回报地投入热爱",
+    "irony": false,
+    "note": "多用于夸二创作者与攻略作者"
+  },
+  {
+    "term": "真爱粉",
+    "variants": [
+      "真爱",
+      "真粉"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "真诚投入的粉丝",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "支持",
+    "variants": [
+      "支持一下",
+      "字词"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "表示赞成与支持",
+    "irony": false,
+    "note": "“字词”是“支持”的谐音写法"
+  },
+  {
+    "term": "加油",
+    "variants": [
+      "加油啊",
+      "冲鸭"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "鼓励、打气",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "挺你",
+    "variants": [
+      "支持你"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "站在你这边",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "信你",
+    "variants": [
+      "相信你",
+      "我信你"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "表达信任",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "相信",
+    "variants": [
+      "请相信",
+      "相信你"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "信任与期待",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "等得起",
+    "variants": [
+      "我们等得起",
+      "等得起！"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "愿意耐心等待更新或修复",
+    "irony": false,
+    "note": "常见于版本延期、维护补偿场景"
+  },
+  {
+    "term": "慢慢来",
+    "variants": [
+      "不着急",
+      "慢慢做"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "安抚、体谅",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "别急",
+    "variants": [
+      "别急啊",
+      "不要急"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.5,
+    "meaning": "安抚对方情绪",
+    "irony": true,
+    "note": "也常被用来嘲讽对方情绪激动（“别急”）"
+  },
+  {
+    "term": "理解",
+    "variants": [
+      "能理解",
+      "我理解"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "表示体谅",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "辛苦了",
+    "variants": [
+      "辛苦",
+      "辛苦了！"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "对创作者付出的认可",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "感谢",
+    "variants": [
+      "谢谢",
+      "感谢UP",
+      "感谢UP主",
+      "谢谢UP"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "表达谢意",
+    "irony": true,
+    "note": "争论语境中的“谢谢”常为阴阳怪气"
+  },
+  {
+    "term": "UP主加油",
+    "variants": [
+      "加油UP",
+      "UP加油"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "鼓励视频作者",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "一键三连",
+    "variants": [
+      "三连",
+      "已三连",
+      "三连了"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.9,
+    "meaning": "点赞、投币、收藏全套支持",
+    "irony": false,
+    "note": "B 站最高强度的行动型支持"
+  },
+  {
+    "term": "投币",
+    "variants": [
+      "已投币",
+      "币给你",
+      "投币了"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "用硬币表达认可",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "充电",
+    "variants": [
+      "已充电",
+      "给你充电"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "付费式直接支持作者",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "收藏了",
+    "variants": [
+      "已收藏",
+      "收藏夹见"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "收藏内容以示认可",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "关注了",
+    "variants": [
+      "已关注",
+      "关注一波"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "成为粉丝",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "点赞",
+    "variants": [
+      "已赞",
+      "给个赞"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "表示赞同",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "帮顶",
+    "variants": [
+      "顶帖",
+      "帮顶一下"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.5,
+    "meaning": "把帖子顶上去",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "抱抱",
+    "variants": [
+      "抱抱你",
+      "抱抱UP"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "安慰对方",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "别哭",
+    "variants": [
+      "不哭",
+      "别难过"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "安慰受触动的观众",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "挺住",
+    "variants": [
+      "坚持住",
+      "要挺住"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "鼓励坚持下去",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "保护",
+    "variants": [
+      "已保护",
+      "保护UP"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.5,
+    "meaning": "表示站在创作者一边、对抗攻击",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "理智",
+    "variants": [
+      "理智讨论",
+      "理智粉",
+      "冷静"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.5,
+    "meaning": "呼吁理性、不情绪化",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "别带节奏",
+    "variants": [
+      "别引战",
+      "不要带节奏"
+    ],
+    "category": "声援支持",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "呼吁不要引战",
+    "irony": false,
+    "note": "用于维护秩序，但也可能被用来压制合理批评"
+  },
+  {
+    "term": "双厨狂喜",
+    "variants": [
+      "双厨",
+      "三厨狂喜"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "同时喜欢两个作品的人感到开心",
+    "irony": false,
+    "note": "联动与联动预告评论区高频"
+  },
+  {
+    "term": "一直支持",
+    "variants": [
+      "永远支持",
+      "无条件支持"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "长期坚定的支持",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "等你回来",
+    "variants": [
+      "等你",
+      "我等你"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "期待作者或游戏回归",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "打call",
+    "variants": [
+      "为你打call",
+      "应援"
+    ],
+    "category": "声援支持",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "应援、加油",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "催更",
+    "variants": [
+      "催更！",
+      "催更啊"
+    ],
+    "category": "期待催更",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "催促作者更新",
+    "irony": false,
+    "note": "表面是催促，情感上属正面期待与认可"
+  },
+  {
+    "term": "gkd",
+    "variants": [
+      "搞快点",
+      "gkdgkd"
+    ],
+    "category": "期待催更",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "搞快点，催更",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "快更",
+    "variants": [
+      "快点更新",
+      "赶紧更新"
+    ],
+    "category": "期待催更",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "催促尽快更新",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "蹲",
+    "variants": [
+      "蹲一个",
+      "蹲后续",
+      "蹲更新",
+      "蹲一手"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "等待、守候某个内容",
+    "irony": false,
+    "note": "中性偏期待，不宜计为强正面"
+  },
+  {
+    "term": "等更新",
+    "variants": [
+      "等更新了",
+      "等更新中"
+    ],
+    "category": "期待催更",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "等待新内容",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "期待",
+    "variants": [
+      "好期待",
+      "期待ing",
+      "期待已久"
+    ],
+    "category": "期待催更",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "对未来的内容抱有期望",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "什么时候",
+    "variants": [
+      "什么时候出",
+      "什么时候更新",
+      "啥时候"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "询问时间，常含催促",
+    "irony": false,
+    "note": "纯疑问语境为中性，需看是否伴随催促语气"
+  },
+  {
+    "term": "前排",
+    "variants": [
+      "前排！",
+      "抢占前排"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "抢占靠前的评论位置",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "来了",
+    "variants": [
+      "来了来了",
+      "我来了"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "表示到场观看",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "签到",
+    "variants": [
+      "打卡",
+      "签到打卡"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "留言表示来看过",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "mark",
+    "variants": [
+      "码住",
+      "马住",
+      "mark一下"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "标记、留待以后再看",
+    "irony": false,
+    "note": "弱正面的认可信号"
+  },
+  {
+    "term": "收藏夹吃灰",
+    "variants": [
+      "吃灰",
+      "收藏夹里吃灰"
+    ],
+    "category": "期待催更",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "自嘲收藏了却不会再看",
+    "irony": false,
+    "note": "表达对内容的认可，但行动上不会跟进，属自嘲式中性"
+  },
+  {
+    "term": "求更新",
+    "variants": [
+      "求更",
+      "求求更新"
+    ],
+    "category": "期待催更",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "请求继续更新",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "等一个",
+    "variants": [
+      "等一个大佬",
+      "等一个解释"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "等待某人或某事出现",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "求求了",
+    "variants": [
+      "求求你了",
+      "拜托了"
+    ],
+    "category": "期待催更",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "恳求",
+    "irony": false,
+    "note": "既可用于催更，也可用于求角色加强"
+  },
+  {
+    "term": "插眼",
+    "variants": [
+      "插个眼"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "标记位置以便回看",
+    "irony": false,
+    "note": "源自贴吧与 NGA"
+  },
+  {
+    "term": "火钳刘明",
+    "variants": [
+      "火前留名"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.3,
+    "meaning": "预感内容会火，先留名",
+    "irony": false,
+    "note": "老梗，现多用于玩梗"
+  },
+  {
+    "term": "沙发",
+    "variants": [
+      "沙发！",
+      "抢沙发"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "抢到第一个评论",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "第一",
+    "variants": [
+      "第一个",
+      "一楼",
+      "第一名"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.35,
+    "meaning": "强调自己是第一个评论",
+    "irony": false,
+    "note": "与内容情感无关，属占位型发言"
+  },
+  {
+    "term": "首评",
+    "variants": [
+      "首评！"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "第一条评论",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "考古",
+    "variants": [
+      "考古队",
+      "考古现场",
+      "来考古"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "翻看旧视频或旧帖",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "有生之年",
+    "variants": [
+      "有生之年系列",
+      "活久见"
+    ],
+    "category": "期待催更",
+    "polarity": 0.5,
+    "weight": 0.6,
+    "meaning": "终于等到这一天",
+    "irony": false,
+    "note": "情感偏正，含“等了太久”的感慨"
+  },
+  {
+    "term": "终于等到",
+    "variants": [
+      "终于等到了",
+      "总算等到了"
+    ],
+    "category": "期待催更",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "长久等待后如愿",
+    "irony": false,
+    "note": "复刻、联动、续作公布场景高频"
+  },
+  {
+    "term": "破防",
+    "variants": [
+      "破防了",
+      "被破防",
+      "破防ing"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.7,
+    "meaning": "情绪防线被击穿",
+    "irony": false,
+    "note": "二游语境多指被剧情或角色打动（正面），也可能指被激怒（负面），必须看上下文"
+  },
+  {
+    "term": "破大防",
+    "variants": [
+      "破大防了",
+      "大破防"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.8,
+    "meaning": "程度更重的破防",
+    "irony": false,
+    "note": "同“破防”，多为被内容深深触动"
+  },
+  {
+    "term": "泪目",
+    "variants": [
+      "泪目了",
+      "泪目.jpg"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.75,
+    "meaning": "感动到眼眶湿润",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "绷不住了",
+    "variants": [
+      "绷不住",
+      "难绷"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.6,
+    "meaning": "情绪失控、忍不住",
+    "irony": true,
+    "note": "可能是笑哭，也可能是崩溃，需看语境"
+  },
+  {
+    "term": "哭了",
+    "variants": [
+      "哭死",
+      "我哭了",
+      "直接哭了"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.7,
+    "meaning": "被感动或触动到哭",
+    "irony": false,
+    "note": "在二游评论区多为正面触动，而非真实的痛苦"
+  },
+  {
+    "term": "我哭死",
+    "variants": [
+      "哭死我了",
+      "我直接哭死"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.75,
+    "meaning": "被感动到极点",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "感动",
+    "variants": [
+      "太感动了",
+      "感动哭了",
+      "好感动"
+    ],
+    "category": "共情破防",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "被内容打动",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "爷青回",
+    "variants": [
+      "爷的青春回来了"
+    ],
+    "category": "共情破防",
+    "polarity": 1,
+    "weight": 0.85,
+    "meaning": "怀旧式喜悦，仿佛青春回来了",
+    "irony": false,
+    "note": "老游戏回归、经典复刻场景高频"
+  },
+  {
+    "term": "爷青结",
+    "variants": [
+      "爷的青春结束了"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.7,
+    "meaning": "一个时代结束的感慨",
+    "irony": false,
+    "note": "多为惋惜与不舍，情感复杂"
+  },
+  {
+    "term": "青春",
+    "variants": [
+      "我的青春",
+      "青春啊"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.6,
+    "meaning": "感慨青春与岁月",
+    "irony": false,
+    "note": "多为怀旧，偏正面"
+  },
+  {
+    "term": "怀念",
+    "variants": [
+      "好怀念",
+      "怀念当年"
+    ],
+    "category": "共情破防",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "怀念过去的美好",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "回忆",
+    "variants": [
+      "满满的回忆",
+      "回忆杀"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.6,
+    "meaning": "唤起过往记忆",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "意难平",
+    "variants": [
+      "心里意难平",
+      "真的意难平"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.75,
+    "meaning": "结局或剧情让人久久不能释怀",
+    "irony": false,
+    "note": "情感强烈但复杂，不是单纯负面，词典中应作为“高强度情感”标记"
+  },
+  {
+    "term": "后劲大",
+    "variants": [
+      "后劲太大了",
+      "后劲好大"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.7,
+    "meaning": "剧情影响持续发酵",
+    "irony": false,
+    "note": "偏正面评价，指内容耐回味"
+  },
+  {
+    "term": "真香警告",
+    "variants": [
+      "真香预警"
+    ],
+    "category": "共情破防",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "提前预告自己会被打脸式圈粉",
+    "irony": true,
+    "note": "自带调侃语气"
+  },
+  {
+    "term": "emo",
+    "variants": [
+      "emo了",
+      "又emo了"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.6,
+    "meaning": "情绪低落",
+    "irony": false,
+    "note": "承接剧情后的情绪波动，语气偏轻"
+  },
+  {
+    "term": "泪崩",
+    "variants": [
+      "泪奔",
+      "直接泪崩"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.8,
+    "meaning": "眼泪止不住",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "眼泪不值钱",
+    "variants": [
+      "我的眼泪不值钱",
+      "眼泪不要钱"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.75,
+    "meaning": "自嘲被感动得一塌糊涂",
+    "irony": false,
+    "note": "强正面触动的信号"
+  },
+  {
+    "term": "共情",
+    "variants": [
+      "狠狠共情",
+      "共情了"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.6,
+    "meaning": "与角色或作者产生情感共鸣",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "戳心",
+    "variants": [
+      "戳中我了",
+      "戳到我了",
+      "戳心窝"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.7,
+    "meaning": "被说中或被触动",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "心疼",
+    "variants": [
+      "好心疼",
+      "心疼死了"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.7,
+    "meaning": "对角色遭遇感到心痛",
+    "irony": false,
+    "note": "表面消极，实为对角色的深度投入，属正面情感投入信号"
+  },
+  {
+    "term": "好哭",
+    "variants": [
+      "太好哭了",
+      "很好哭"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.7,
+    "meaning": "容易让人哭，指内容感人",
+    "irony": false,
+    "note": "表面像抱怨，实为夸奖"
+  },
+  {
+    "term": "感人",
+    "variants": [
+      "很感人",
+      "太感人了"
+    ],
+    "category": "共情破防",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "令人感动",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "代入感",
+    "variants": [
+      "代入感很强",
+      "代入感拉满"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.6,
+    "meaning": "玩家能代入角色或剧情",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "沉浸感",
+    "variants": [
+      "沉浸感强",
+      "沉浸进去"
+    ],
+    "category": "共情破防",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "完全沉浸于游戏体验",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "治愈",
+    "variants": [
+      "好治愈",
+      "治愈系",
+      "被治愈了"
+    ],
+    "category": "共情破防",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "让人感到温暖放松",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "说到心坎里",
+    "variants": [
+      "说到心里去了",
+      "说到点子上了"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.65,
+    "meaning": "说出了自己想说的话",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "时代的眼泪",
+    "variants": [
+      "老游戏的眼泪"
+    ],
+    "category": "共情破防",
+    "polarity": 0.5,
+    "weight": 0.6,
+    "meaning": "感慨某个时代与作品的远去",
+    "irony": false,
+    "note": "怀旧向，情感复杂"
+  },
+  {
+    "term": "乐",
+    "variants": [
+      "乐了",
+      "乐死",
+      "乐呵"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "觉得好笑",
+    "irony": true,
+    "note": "单字“乐”常含嘲讽与看笑话意味"
+  },
+  {
+    "term": "草",
+    "variants": [
+      "草草草",
+      "草（一种植物）"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "表示好笑、无语、惊讶",
+    "irony": false,
+    "note": "源自日语网络用法，不代表真实脏话，语气是笑而非骂"
+  },
+  {
+    "term": "我超",
+    "variants": [
+      "我焯",
+      "我艹"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "感叹词，脏话的软化写法",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "卧槽",
+    "variants": [
+      "woc",
+      "卧焯",
+      "我操"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.45,
+    "meaning": "惊叹或震惊",
+    "irony": false,
+    "note": "惊叹与愤怒共用，需看后文"
+  },
+  {
+    "term": "wc",
+    "variants": [
+      "我超"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "同上，拼音缩写形式",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "麻了",
+    "variants": [
+      "人麻了",
+      "麻中麻"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "无奈、无话可说",
+    "irony": false,
+    "note": "语义偏消极但语气轻松，多为吐槽"
+  },
+  {
+    "term": "蚌埠住了",
+    "variants": [
+      "蚌埠",
+      "蚌埠住了家人"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.6,
+    "meaning": "“绷不住了”的谐音写法",
+    "irony": false,
+    "note": "地名为谐音，与地域无关"
+  },
+  {
+    "term": "绷",
+    "variants": [
+      "绷不住了",
+      "难绷"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "忍不住笑或情绪失控",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "笑死",
+    "variants": [
+      "笑死了",
+      "xs"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.6,
+    "meaning": "非常好笑",
+    "irony": false,
+    "note": "语气强正面但归为语气类，不计入情感得分"
+  },
+  {
+    "term": "哈哈哈哈",
+    "variants": [
+      "哈哈哈哈哈"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "笑声",
+    "irony": true,
+    "note": "“哈哈”单发常为敷衍式冷笑"
+  },
+  {
+    "term": "hhhh",
+    "variants": [
+      "hhh",
+      "hh"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "笑声的字母写法",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "笑不活了",
+    "variants": [
+      "笑不活了家人"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.6,
+    "meaning": "笑到不行",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "233",
+    "variants": [
+      "2333",
+      "23333"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "表示大笑",
+    "irony": false,
+    "note": "源自猫扑表情编号，属老网民用语"
+  },
+  {
+    "term": "狗头",
+    "variants": [
+      "手动狗头",
+      "doge"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "反讽与免责标记",
+    "irony": false,
+    "note": "出现“狗头”通常表示上一句是玩笑或反话，是情感分析的重要反讽信号"
+  },
+  {
+    "term": "doge",
+    "variants": [
+      "狗头",
+      "神烦狗"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "同上，表情包名称形式",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "滑稽",
+    "variants": [
+      "滑稽脸",
+      "贴吧滑稽"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "调侃、看戏的表情",
+    "irony": false,
+    "note": "同样是反讽信号"
+  },
+  {
+    "term": "吃瓜",
+    "variants": [
+      "吃瓜群众",
+      "吃个瓜"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "旁观热闹",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "围观",
+    "variants": [
+      "围观群众",
+      "前排围观"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "看热闹",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "路过",
+    "variants": [
+      "路过看看",
+      "打酱油"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.25,
+    "meaning": "只是经过看看",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "+1",
+    "variants": [
+      "加一",
+      "+1+1"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "表示同感",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "附议",
+    "variants": [
+      "复议",
+      "附议+1"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "同意他人观点",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "同感",
+    "variants": [
+      "同感+1",
+      "深有同感"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "有相同感受",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "确实",
+    "variants": [
+      "确实确实",
+      "雀食",
+      "确实是这样"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "表示认同",
+    "irony": true,
+    "note": "有时是敷衍或阴阳式附和"
+  },
+  {
+    "term": "有一说一",
+    "variants": [
+      "yysy",
+      "u1s1",
+      "1说1"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "平心而论",
+    "irony": false,
+    "note": "后接内容才是情感主体，本身为中性引导语"
+  },
+  {
+    "term": "yysy",
+    "variants": [
+      "有一说一",
+      "u1s1"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "有一说一的拼音缩写",
+    "irony": false,
+    "note": "同上"
+  },
+  {
+    "term": "客观来说",
+    "variants": [
+      "客观讲",
+      "客观地说"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "声明立场的引导语",
+    "irony": false,
+    "note": "常后接批评，需结合后文"
+  },
+  {
+    "term": "理性讨论",
+    "variants": [
+      "理性分析",
+      "理智讨论"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "呼吁不带情绪地讨论",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "就事论事",
+    "variants": [
+      "对事不对人"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "只讨论事情本身",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "不懂就问",
+    "variants": [
+      "不懂就問",
+      "问一下"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "以提问方式引出观点",
+    "irony": true,
+    "note": "常被用来包装带节奏的质疑"
+  },
+  {
+    "term": "纯路人",
+    "variants": [
+      "路人",
+      "纯路人视角"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "声明自己是中立第三方",
+    "irony": true,
+    "note": "常被用来给带节奏的言论披中立外衣"
+  },
+  {
+    "term": "萌新",
+    "variants": [
+      "萌新一枚",
+      "小萌新"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "自称新玩家",
+    "irony": true,
+    "note": "也常见老玩家装萌新玩梗"
+  },
+  {
+    "term": "新入坑",
+    "variants": [
+      "刚入坑",
+      "新手"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "刚开始玩",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "老玩家",
+    "variants": [
+      "老咸鱼",
+      "老兵"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "资深玩家身份声明",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "考据",
+    "variants": [
+      "考据党",
+      "考据向"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "对设定与史料做详尽查证",
+    "irony": false,
+    "note": "内容型正向标签"
+  },
+  {
+    "term": "科普",
+    "variants": [
+      "科普一下",
+      "科普向"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "解释说明背景知识",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "干货",
+    "variants": [
+      "干货满满",
+      "全是干货"
+    ],
+    "category": "中性梗",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "内容实用、信息密度高",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "离谱",
+    "variants": [
+      "离谱他妈给离谱开门",
+      "离大谱"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.6,
+    "meaning": "表示难以置信",
+    "irony": false,
+    "note": "语气轻松，多为吐槽而非真实负面"
+  },
+  {
+    "term": "逆天",
+    "variants": [
+      "太逆天了",
+      "逆天操作"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.6,
+    "meaning": "超出常理",
+    "irony": true,
+    "note": "现多用于嘲讽，但语气常是笑骂"
+  },
+  {
+    "term": "抽象",
+    "variants": [
+      "太抽象了",
+      "抽象艺术"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "难以理解、离谱",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "好家伙",
+    "variants": [
+      "好家伙直呼好家伙"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "表示惊讶",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "呃呃",
+    "variants": [
+      "额额"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "无语、敷衍",
+    "irony": false,
+    "note": "常表示不认同但懒得争论"
+  },
+  {
+    "term": "啊这",
+    "variants": [
+      "这…",
+      "啊这…"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "表示尴尬与无语",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "典",
+    "variants": [
+      "太典了",
+      "典中典",
+      "经典"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "嘲讽对方言论是“经典言论”",
+    "irony": true,
+    "note": "几乎全为反讽，是强负面嘲讽信号"
+  },
+  {
+    "term": "笑嘻了",
+    "variants": [],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "笑到了",
+    "irony": true,
+    "note": "常含嘲讽意味"
+  },
+  {
+    "term": "xswl",
+    "variants": [],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "笑死我了的拼音缩写",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "芜湖",
+    "variants": [
+      "芜湖起飞",
+      "呜呼"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "表示兴奋",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "摸鱼",
+    "variants": [
+      "摸鱼中",
+      "在摸鱼"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "偷懒、随便玩玩",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "摆烂",
+    "variants": [
+      "直接摆烂",
+      "摆烂了"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "放弃努力",
+    "irony": false,
+    "note": "游戏语境常指不打活动、不追强度"
+  },
+  {
+    "term": "躺平",
+    "variants": [
+      "躺平了"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "不再竞争",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "潜水",
+    "variants": [
+      "潜水党",
+      "潜水中"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "长期只看不发言",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "冒泡",
+    "variants": [
+      "冒个泡"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "偶尔发言露面",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "水贴",
+    "variants": [
+      "水一水"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.25,
+    "meaning": "发无实质内容的帖子",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "沉了",
+    "variants": [
+      "帖子沉了"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "帖子没人看，掉下去了",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "无语",
+    "variants": [
+      "无语了",
+      "大无语"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "无话可说",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "服了",
+    "variants": [
+      "我服了",
+      "服气"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "无奈或佩服",
+    "irony": true,
+    "note": "褒贬两可，需看上下文"
+  },
+  {
+    "term": "牛",
+    "variants": [
+      "牛啊",
+      "牛哇",
+      "牛牛牛"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "表示厉害",
+    "irony": true,
+    "note": "单字“牛”在阴阳语境中非常常见"
+  },
+  {
+    "term": "嘿嘿嘿",
+    "variants": [
+      "嘿嘿"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "傻笑或心照不宣的笑",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "呜呜呜",
+    "variants": [
+      "呜呜",
+      "555"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.45,
+    "meaning": "拟声哭泣",
+    "irony": false,
+    "note": "多为撒娇式或夸张式难过，非真实痛苦"
+  },
+  {
+    "term": "喵",
+    "variants": [
+      "喵喵",
+      "喵呜"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "卖萌语气词",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "诶嘿",
+    "variants": [
+      "诶嘿"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "俏皮、心虚的笑",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "开香槟",
+    "variants": [
+      "提前开香槟",
+      "开香槟咯"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "提前庆祝",
+    "irony": true,
+    "note": "多用于讽刺提前庆祝后翻车"
+  },
+  {
+    "term": "薄纱",
+    "variants": [
+      "薄纱了",
+      "爆杀"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "“爆杀”的谐音，表示碾压",
+    "irony": false,
+    "note": "常见于对比拉踩场景，攻击性较强，谨慎计为正面"
+  },
+  {
+    "term": "打起来",
+    "variants": [
+      "打起来打起来",
+      "撕起来"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "看热闹起哄",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "乐子人",
+    "variants": [
+      "乐子",
+      "看乐子"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "只为看热闹而来的人",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "阴阳怪气",
+    "variants": [
+      "阴阳",
+      "yygq"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "讽刺性的表达方式",
+    "irony": false,
+    "note": "作为标签用于描述他人，本身是反讽识别的重要线索词"
+  },
+  {
+    "term": "不吹不黑",
+    "variants": [
+      "客观评价"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "声明公正评价",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "说句公道话",
+    "variants": [
+      "公道话"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "以中立姿态发言",
+    "irony": false,
+    "note": "后接内容常是某一方的辩护"
+  },
+  {
+    "term": "救命",
+    "variants": [
+      "救命啊"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "夸张式吐槽",
+    "irony": false,
+    "note": "多为好笑或无奈，非真实求助"
+  },
+  {
+    "term": "好起来了",
+    "variants": [
+      "终于好起来了"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.55,
+    "meaning": "情况开始变好",
+    "irony": true,
+    "note": "也常用于讽刺式反话"
+  },
+  {
+    "term": "对味了",
+    "variants": [
+      "味对了",
+      "有那味了"
+    ],
+    "category": "中性梗",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "风格对了，符合期待",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "得劲",
+    "variants": [
+      "太得劲了"
+    ],
+    "category": "中性梗",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "爽、舒服",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "扣1",
+    "variants": [
+      "扣1送",
+      "打字1"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "互动梗，让观众打“1”响应",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "梦回",
+    "variants": [
+      "梦回当年",
+      "梦回XX"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.55,
+    "meaning": "仿佛回到过去",
+    "irony": false,
+    "note": "怀旧式正面表达"
+  },
+  {
+    "term": "嗯",
+    "variants": [
+      "嗯嗯",
+      "嗯呢"
+    ],
+    "category": "语气助词",
+    "polarity": 0,
+    "weight": 0.25,
+    "meaning": "应答语气词",
+    "irony": false,
+    "note": "情感信息量极低"
+  },
+  {
+    "term": "哦",
+    "variants": [
+      "哦哦"
+    ],
+    "category": "语气助词",
+    "polarity": 0,
+    "weight": 0.25,
+    "meaning": "应答语气词",
+    "irony": true,
+    "note": "单字“哦”常表示冷淡或不以为然"
+  },
+  {
+    "term": "啊",
+    "variants": [
+      "啊啊啊",
+      "啊？"
+    ],
+    "category": "语气助词",
+    "polarity": 0,
+    "weight": 0.25,
+    "meaning": "感叹语气词",
+    "irony": false,
+    "note": "“啊啊啊”连用表示激动"
+  },
+  {
+    "term": "呃",
+    "variants": [
+      "呃呃"
+    ],
+    "category": "语气助词",
+    "polarity": 0,
+    "weight": 0.25,
+    "meaning": "迟疑、无语",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "诶",
+    "variants": [
+      "诶？"
+    ],
+    "category": "语气助词",
+    "polarity": 0,
+    "weight": 0.25,
+    "meaning": "惊讶或招呼",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "嘤嘤嘤",
+    "variants": [
+      "嘤嘤"
+    ],
+    "category": "语气助词",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "卖萌式哭泣",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "嗷",
+    "variants": [
+      "嗷嗷",
+      "嗷呜"
+    ],
+    "category": "语气助词",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "拟声感叹",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "嘻嘻",
+    "variants": [
+      "嘻嘻嘻"
+    ],
+    "category": "语气助词",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "轻笑",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "啊啊啊",
+    "variants": [
+      "啊啊啊啊"
+    ],
+    "category": "语气助词",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "激动尖叫",
+    "irony": false,
+    "note": "强度靠重复次数，常见于角色公布与新版本 PV 评论区"
+  },
+  {
+    "term": "求问",
+    "variants": [
+      "问一下",
+      "请问"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "提问求助",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "求教",
+    "variants": [
+      "请教",
+      "求指点"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "请求指教",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "求解",
+    "variants": [
+      "求解答",
+      "在线求解"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "请求解答",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "在线等",
+    "variants": [
+      "在线等急",
+      "挺急的"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "等答复",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "急",
+    "variants": [
+      "急急急",
+      "很急"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "表示着急",
+    "irony": true,
+    "note": "也常被用来嘲讽对方“急了”"
+  },
+  {
+    "term": "有人吗",
+    "variants": [
+      "有人在吗",
+      "有人么"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "询问是否有人回应",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "求科普",
+    "variants": [
+      "求科普一下"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "请求解释",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "值得吗",
+    "variants": [
+      "值不值得",
+      "值得抽吗"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "询问是否值得投入",
+    "irony": false,
+    "note": "后接结论才定极性"
+  },
+  {
+    "term": "要不要抽",
+    "variants": [
+      "该不该抽",
+      "抽不抽"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "询问抽卡建议",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "怎么打",
+    "variants": [
+      "怎么过",
+      "打不过"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "求关卡攻略",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "攻略",
+    "variants": [
+      "求攻略",
+      "攻略向"
+    ],
+    "category": "疑问求助",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "游戏打法说明",
+    "irony": false,
+    "note": "内容型标签，偏正面"
+  },
+  {
+    "term": "求出处",
+    "variants": [
+      "求链接",
+      "求来源"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "询问图片来源或信息出处",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "什么梗",
+    "variants": [
+      "这是什么梗",
+      "什么梗啊"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "询问梗的来源与含义",
+    "irony": false,
+    "note": "二游评论区高频求助类型"
+  },
+  {
+    "term": "萌新求带",
+    "variants": [
+      "大佬带带",
+      "带带萌新"
+    ],
+    "category": "疑问求助",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "新手请求帮助",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "求推荐",
+    "variants": [
+      "推荐一下",
+      "求个推荐"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "请求推荐",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "云玩家",
+    "variants": [
+      "云一下"
+    ],
+    "category": "疑问求助",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "没玩过只靠看视频评论的人",
+    "irony": false,
+    "note": "多为贬义标签，用于质疑对方发言资格"
+  },
+  {
+    "term": "打卡",
+    "variants": [
+      "打卡！",
+      "打卡签到"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0.5,
+    "weight": 0.35,
+    "meaning": "留言表示来过",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "报到",
+    "variants": [
+      "报个到",
+      "新人报到"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0.5,
+    "weight": 0.3,
+    "meaning": "新人自我介绍",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "混个脸熟",
+    "variants": [
+      "脸熟"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "希望被记住",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "第一次评论",
+    "variants": [
+      "第一次发评论"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "首次留言",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "长评",
+    "variants": [
+      "写长评"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "认真写长篇评论",
+    "irony": false,
+    "note": "内容投入信号，偏正面"
+  },
+  {
+    "term": "板凳",
+    "variants": [
+      "板凳！"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "占第二楼",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "地板",
+    "variants": [
+      "地板！"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "占第三楼",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "占楼",
+    "variants": [
+      "占个楼"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "先占位置",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "来啦",
+    "variants": [
+      "我来啦"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "到场打招呼",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "收到",
+    "variants": [
+      "了解",
+      "明白"
+    ],
+    "category": "中性闲聊",
+    "polarity": 0.5,
+    "weight": 0.35,
+    "meaning": "表示已知悉",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "抽卡",
+    "variants": [
+      "抽卡！",
+      "抽卡直播"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "进行抽卡行为",
+    "irony": false,
+    "note": "机制类词，本身中性，极性由上下文情绪词决定"
+  },
+  {
+    "term": "十连",
+    "variants": [
+      "单抽",
+      "十连抽",
+      "一发十连"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "一次十连抽卡",
+    "irony": false,
+    "note": "机制类词，本身中性"
+  },
+  {
+    "term": "保底",
+    "variants": [
+      "吃保底",
+      "保底了",
+      "保底出"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "抽卡累计次数后的必出机制",
+    "irony": false,
+    "note": "机制词，本身中性；“吃保底”多含沮丧，“保底出货”中性偏正，不可直接计负面"
+  },
+  {
+    "term": "小保底",
+    "variants": [
+      "小保底歪了"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "第一次保底判定（可能歪）",
+    "irony": false,
+    "note": "原神、星穹铁道、鸣潮等通用说法"
+  },
+  {
+    "term": "大保底",
+    "variants": [
+      "吃大保底",
+      "大保底出"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "必然获得当期角色的保底",
+    "irony": false,
+    "note": "“吃大保底”常含沮丧与自嘲"
+  },
+  {
+    "term": "歪了",
+    "variants": [
+      "歪到",
+      "歪了歪了"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "抽卡没抽到目标角色，出了其他角色",
+    "irony": false,
+    "note": "用户点名：本身是机制中性的，评论语境中多表达沮丧与自嘲，不应直接计为负面词"
+  },
+  {
+    "term": "沉船",
+    "variants": [
+      "沉了",
+      "全沉"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.5,
+    "meaning": "抽卡全部失败",
+    "irony": false,
+    "note": "机制描述词，语境明显负面，建议仅在情绪聚合时降权计入"
+  },
+  {
+    "term": "非酋",
+    "variants": [
+      "脸黑",
+      "非洲人"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.45,
+    "meaning": "抽卡运气差的玩家",
+    "irony": false,
+    "note": "用户点名：本身中性，常为自嘲，语境含沮丧但非攻击"
+  },
+  {
+    "term": "欧皇",
+    "variants": [
+      "欧气",
+      "欧皇附体",
+      "欧洲人"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "抽卡运气极好的玩家",
+    "irony": true,
+    "note": "有时也用于反讽式自嘲（“我就是欧皇”后晒出歪卡）"
+  },
+  {
+    "term": "一发入魂",
+    "variants": [
+      "单抽入魂"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "单抽就抽到目标角色",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "双黄",
+    "variants": [
+      "三黄",
+      "双黄蛋",
+      "十连双黄"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "一次十连出两个及以上最高稀有度",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "出金",
+    "variants": [
+      "金光",
+      "出货",
+      "出金了"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "抽到高稀有度物品",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "白嫖",
+    "variants": [
+      "白嫖党",
+      "白嫖到",
+      "白嫖成功"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "不付费获取内容或角色",
+    "irony": false,
+    "note": "二游语境中性偏正，如“白嫖十连”；在创作语境指免费获取他人劳动成果"
+  },
+  {
+    "term": "零氪",
+    "variants": [
+      "0氪",
+      "零氪党"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "完全不付费游玩",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "微氪",
+    "variants": [
+      "小氪"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "少量付费",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "氪金",
+    "variants": [
+      "重氪",
+      "氪佬"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "为游戏付费",
+    "irony": false,
+    "note": "机制词，本身中性"
+  },
+  {
+    "term": "肝",
+    "variants": [
+      "肝帝",
+      "太肝了",
+      "肝爆"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "投入大量时间游玩",
+    "irony": false,
+    "note": "既可以是夸内容多，也可以是抱怨太累，需看修饰语"
+  },
+  {
+    "term": "福利",
+    "variants": [
+      "福利好",
+      "福利多"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "游戏赠送的奖励",
+    "irony": false,
+    "note": "本身中性偏正：“福利好”是夸，“没福利”是抱怨"
+  },
+  {
+    "term": "抽到了",
+    "variants": [
+      "出了",
+      "到手",
+      "抽到手"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "成功获得目标角色或道具",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "满命",
+    "variants": [
+      "满宝",
+      "满潜",
+      "满破",
+      "毕业",
+      "满级"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "角色培养到最高阶段",
+    "irony": false,
+    "note": "各游戏叫法不同：原神满命、明日方舟满潜、FGO 满宝满破"
+  },
+  {
+    "term": "人权卡",
+    "variants": [
+      "人权"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "强度高到几乎必备的角色",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "幻神",
+    "variants": [
+      "真神",
+      "幻神级"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "强度超模的顶级角色",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "T0",
+    "variants": [
+      "t0",
+      "T1",
+      "强度T0"
+    ],
+    "category": "夸奖赞美",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "强度榜最顶层",
+    "irony": false,
+    "note": "强度评级术语，正面语境"
+  },
+  {
+    "term": "强度",
+    "variants": [
+      "强度高",
+      "强度在线"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "角色数值能力",
+    "irony": false,
+    "note": "由修饰语定极性"
+  },
+  {
+    "term": "up池",
+    "variants": [
+      "up",
+      "卡池",
+      "池子",
+      "限定池"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "当期概率提升的卡池",
+    "irony": false,
+    "note": "机制词"
+  },
+  {
+    "term": "限定",
+    "variants": [
+      "限定角色",
+      "大限定"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "限时获取的角色或皮肤",
+    "irony": false,
+    "note": "机制词"
+  },
+  {
+    "term": "复刻",
+    "variants": [
+      "复刻了",
+      "复刻池"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "旧卡池或活动再次开放",
+    "irony": false,
+    "note": "对等待者偏正面"
+  },
+  {
+    "term": "开服",
+    "variants": [
+      "开服玩家",
+      "从开服玩到现在"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "游戏上线运营起始",
+    "irony": false,
+    "note": "“开服玩家”含资历与情怀意味，偏正面"
+  },
+  {
+    "term": "运营",
+    "variants": [
+      "运营方",
+      "运营组"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "游戏运营方",
+    "irony": false,
+    "note": "中性指代，“运营良心”或“运营司马”由修饰语决定"
+  },
+  {
+    "term": "策划",
+    "variants": [
+      "策划组",
+      "狗策划"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "游戏策划",
+    "irony": false,
+    "note": "中性指代，二游圈多为抱怨对象"
+  },
+  {
+    "term": "美术",
+    "variants": [
+      "美术组",
+      "美术水平"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "游戏的视觉设计水平",
+    "irony": false,
+    "note": "常见正面搭配“美术在线”"
+  },
+  {
+    "term": "音乐",
+    "variants": [
+      "BGM",
+      "配乐"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "游戏的音乐与配乐",
+    "irony": false,
+    "note": "二游评论常见夸奖对象"
+  },
+  {
+    "term": "配音",
+    "variants": [
+      "中配",
+      "配音演员"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "角色语音演绎",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "CV",
+    "variants": [
+      "声优",
+      "CV阵容"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.35,
+    "meaning": "声优",
+    "irony": false,
+    "note": "中性指代"
+  },
+  {
+    "term": "国配",
+    "variants": [
+      "中配",
+      "国配崛起"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "中文配音",
+    "irony": false,
+    "note": "“国配崛起”为明显正面评价"
+  },
+  {
+    "term": "日配",
+    "variants": [
+      "日文配音",
+      "日配党"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "日语配音",
+    "irony": false,
+    "note": "常与国配比较，可能引发争议"
+  },
+  {
+    "term": "立绘",
+    "variants": [
+      "角色立绘"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "角色静态美术图",
+    "irony": false,
+    "note": "中性名词，正面来自“立绘好看”等修饰"
+  },
+  {
+    "term": "建模",
+    "variants": [
+      "模型",
+      "建模质量"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "角色三维模型",
+    "irony": false,
+    "note": "中性名词，“建模精致”为夸、“建模拉胯”为骂"
+  },
+  {
+    "term": "演出",
+    "variants": [
+      "剧情演出"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "剧情的镜头与表现形式",
+    "irony": false,
+    "note": "“演出炸裂”为夸"
+  },
+  {
+    "term": "剧情",
+    "variants": [
+      "主线剧情"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "游戏故事内容",
+    "irony": false,
+    "note": "最常被讨论的维度，褒贬由修饰语决定"
+  },
+  {
+    "term": "质量",
+    "variants": [
+      "质量高",
+      "质量差"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "内容品质",
+    "irony": false,
+    "note": "中性名词"
+  },
+  {
+    "term": "产能",
+    "variants": [
+      "产能高",
+      "产能低"
+    ],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.4,
+    "meaning": "内容产出速度",
+    "irony": false,
+    "note": "中性名词：“产能高”是夸、“产能低”是骂，常出现在版本节奏争论中"
+  },
+  {
+    "term": "玩法",
+    "variants": [
+      "核心玩法"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "游戏机制与玩法设计",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "优化",
+    "variants": [
+      "优化好"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "性能与体验调优",
+    "irony": false,
+    "note": "中性名词，极性由修饰语决定"
+  },
+  {
+    "term": "皮肤",
+    "variants": [
+      "时装",
+      "皮肤好看"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "角色外观商品",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "联动",
+    "variants": [
+      "联动活动"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.4,
+    "meaning": "与外部 IP 合作活动",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "二创",
+    "variants": [
+      "二创作品"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "玩家二次创作",
+    "irony": false,
+    "note": "社区生态正向指标"
+  },
+  {
+    "term": "同人",
+    "variants": [
+      "同人图",
+      "同人作品"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.45,
+    "meaning": "粉丝自发创作",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "整活",
+    "variants": [
+      "整活大师",
+      "活整挺好"
+    ],
+    "category": "中性梗",
+    "polarity": 0.5,
+    "weight": 0.5,
+    "meaning": "做搞笑或出人意料的内容",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "抽爆",
+    "variants": [
+      "必须抽爆",
+      "抽爆！"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "表示要大量抽卡",
+    "irony": false,
+    "note": "抽卡场景下的高强度正面意愿表达"
+  },
+  {
+    "term": "氪爆",
+    "variants": [
+      "氪爆！"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "表示愿意大量付费",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "买爆",
+    "variants": [
+      "买爆！"
+    ],
+    "category": "强烈喜爱",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "表示要全部购买",
+    "irony": false,
+    "note": "多用于皮肤、周边、联动商品"
+  }
+]

@@ -1,0 +1,3052 @@
+[
+ {
+  "term": "好吃",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "好喝",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "美味",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "入味",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "爽口",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "鲜嫩",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "香",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "新鲜",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "热乎",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "够味",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "量足",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "分量足",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "量大",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "实在",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "实惠",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "划算",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "便宜",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "卫生",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "干净",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "口感好",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "味道好",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "味道不错",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "好吃不贵",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "良心",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "超值",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "满意",
+  "variants": [],
+  "category": "餐饮-正向",
+  "polarity": 1,
+  "weight": 0.8,
+  "meaning": "餐饮-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "难吃",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "难喝",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "腥",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "臭",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "馊",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "凉了",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "冷的",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "生的",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "糊了",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "太咸",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "太淡",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "没味",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "油腻",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "太油",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "量少",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "分量少",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "缺斤少两",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不新鲜",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "变质",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "异物",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "拉肚子",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "送慢了",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "太慢",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "等太久",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "超时",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "漏了",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "少送",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "送错",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "洒了",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "包装差",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "态度差",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "服务差",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "太贵",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "坑",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "踩雷",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "差评",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "投诉",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "退款",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "难以下咽",
+  "variants": [],
+  "category": "餐饮-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "餐饮-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "整洁",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "舒适",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "舒服",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "宽敞",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "安静",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "位置好",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "交通方便",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "便利",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "性价比高",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "热情",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "周到",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "贴心",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "设施新",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "房间大",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "床舒服",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "隔音好",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "五星",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "服务好",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "早餐好",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "值得",
+  "variants": [],
+  "category": "住宿-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "住宿-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "脏",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不干净",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "异味",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "烟味",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "吵",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "隔音差",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "房间小",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "老旧",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "破",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "设施差",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "漏水",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "堵",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "没热水",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "空调坏",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "冷漠",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不值",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "失望",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "后悔",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "太吵",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "潮湿",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "发霉",
+  "variants": [],
+  "category": "住宿-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "住宿-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "好用",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "实用",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "质量好",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "做工好",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "精致",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "漂亮",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "好看",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "正品",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "耐用",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "结实",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "包装好",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "物流快",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "发货快",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "客服好",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "售后好",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "值得买",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "推荐",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "惊喜",
+  "variants": [],
+  "category": "商品-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "商品-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "难用",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "质量差",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "做工差",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "粗糙",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "劣质",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "假货",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "次品",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "破损",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "坏了",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "裂了",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "掉色",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "缩水",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "色差",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "货不对板",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "图文不符",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "虚假宣传",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "夸大",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "骗人",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "退货",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "售后差",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "客服差",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "智商税",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不值这个价",
+  "variants": [],
+  "category": "商品-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "商品-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "有意思",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "有趣",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "精彩",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "惊艳",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "震撼",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "感动",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "泪目",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "爱了",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "收藏",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "三连",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "用心",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "高质量",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "干货",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "涨知识",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "学到了",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "流畅",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "好听",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "上头",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "宝藏",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "绝了",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "太棒了",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "优秀",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "完美",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "给力",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "靠谱",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "好听哭了",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "看哭了",
+  "variants": [],
+  "category": "内容-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "内容-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "无聊",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "枯燥",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "划水",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "敷衍",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "尴尬",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "尬",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "浪费时间",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "标题党",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "广告太多",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "恰饭",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "圈钱",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "抄袭",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "盗用",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "低创",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "没营养",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "听不清",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "卡顿",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "模糊",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "音质差",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "劝退",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "取关",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "举报",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "反感",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "讨厌",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "离谱",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "水视频",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "硬凑",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "降智",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "难看",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "难听",
+  "variants": [],
+  "category": "内容-负向",
+  "polarity": -1,
+  "weight": 0.8,
+  "meaning": "内容-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "很快",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "神速",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "及时",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "准时",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "送货上门",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "服务态度好",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "态度很好",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "效率高",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "专业",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "耐心",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "客气",
+  "variants": [],
+  "category": "服务-正向",
+  "polarity": 1,
+  "weight": 0.78,
+  "meaning": "服务-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "拖延",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "迟到",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "丢件",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "暴力运输",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "压坏",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "态度恶劣",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不耐烦",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "爱答不理",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "敷衍了事",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不专业",
+  "variants": [],
+  "category": "服务-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "服务-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不错",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "很好",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "挺好",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "非常好",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "太好了",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "喜欢",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.62,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "赞",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "棒",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "牛",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "强",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "厉害",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "优质",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "支持",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "nice",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "good",
+  "variants": [],
+  "category": "通用-正向",
+  "polarity": 1,
+  "weight": 0.72,
+  "meaning": "通用-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不行",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "差劲",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "糟糕",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "难受",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.62,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "闹心",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.62,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "糟心",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.62,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "气人",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.62,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "无语",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "恶心",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "烂",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "翻车",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "拉胯",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "拉跨",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "辣鸡",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "垃圾",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "没意思",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不咋地",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不怎么样",
+  "variants": [],
+  "category": "通用-负向",
+  "polarity": -1,
+  "weight": 0.78,
+  "meaning": "通用-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "还行",
+  "variants": [],
+  "category": "弱评价-中性偏正",
+  "polarity": 0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏正：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "还可以",
+  "variants": [],
+  "category": "弱评价-中性偏正",
+  "polarity": 0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏正：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "过得去",
+  "variants": [],
+  "category": "弱评价-中性偏正",
+  "polarity": 0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏正：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "说得过去",
+  "variants": [],
+  "category": "弱评价-中性偏正",
+  "polarity": 0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏正：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "凑合",
+  "variants": [],
+  "category": "弱评价-中性偏正",
+  "polarity": 0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏正：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "勉强",
+  "variants": [],
+  "category": "弱评价-中性偏正",
+  "polarity": 0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏正：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "马马虎虎",
+  "variants": [],
+  "category": "弱评价-中性偏正",
+  "polarity": 0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏正：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "中规中矩",
+  "variants": [],
+  "category": "弱评价-中性偏正",
+  "polarity": 0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏正：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "一般般",
+  "variants": [],
+  "category": "弱评价-中性偏正",
+  "polarity": 0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏正：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "一般",
+  "variants": [],
+  "category": "弱评价-中性偏负",
+  "polarity": -0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏负：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "普通",
+  "variants": [],
+  "category": "弱评价-中性偏负",
+  "polarity": -0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏负：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "平平",
+  "variants": [],
+  "category": "弱评价-中性偏负",
+  "polarity": -0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏负：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "没什么亮点",
+  "variants": [],
+  "category": "弱评价-中性偏负",
+  "polarity": -0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏负：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "没什么特别",
+  "variants": [],
+  "category": "弱评价-中性偏负",
+  "polarity": -0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏负：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "就那样",
+  "variants": [],
+  "category": "弱评价-中性偏负",
+  "polarity": -0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏负：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "那样吧",
+  "variants": [],
+  "category": "弱评价-中性偏负",
+  "polarity": -0.4,
+  "weight": 0.35,
+  "meaning": "弱评价-中性偏负：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "不推荐",
+  "variants": [],
+  "category": "弱评价-中性偏负",
+  "polarity": -0.4,
+  "weight": 0.62,
+  "meaning": "弱评价-中性偏负：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[喜欢]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[赞]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[支持]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[大笑]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[哈哈]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[呲牙]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[鼓掌]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[爱心]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[打call]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[星星眼]",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "😄",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "😍",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "👍",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "❤️",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "🎉",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "😂",
+  "variants": [],
+  "category": "表情-正向",
+  "polarity": 1,
+  "weight": 0.55,
+  "meaning": "表情-正向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[辣眼睛]",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[嫌弃]",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[无语]",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[翻白眼]",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[难过]",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[大哭]",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[流泪]",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[吐]",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "[衰]",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "😭",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "😡",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "👎",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "💔",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ },
+ {
+  "term": "🤮",
+  "variants": [],
+  "category": "表情-负向",
+  "polarity": -1,
+  "weight": 0.55,
+  "meaning": "表情-负向：评论区常见口语表达",
+  "irony": false,
+  "note": ""
+ }
+]

@@ -1,0 +1,5 @@
+# Runtime dependencies for the bclens web app.
+# The rule engine itself is standard-library only; these two are optional
+# quality upgrades that the engine uses automatically when present.
+jieba==0.42.1
+opencc-python-reimplemented==0.1.7

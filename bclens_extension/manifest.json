@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "BCLens 争议雷达",
+  "version": "0.1.0",
+  "description": "B 站视频页评论区争议预警：本地分析、只提示不自动操作，可一键折叠/恢复争议楼。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://www.bilibili.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.bilibili.com/video/*"
+      ],
+      "js": [
+        "src/scoring.js",
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "src/page_bridge.js",
+        "src/panel.css",
+        "data/trigger_lexicon.json"
+      ],
+      "matches": [
+        "https://www.bilibili.com/*"
+      ]
+    }
+  ]
+}

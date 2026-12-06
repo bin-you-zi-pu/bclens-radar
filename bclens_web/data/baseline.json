@@ -1,0 +1,56 @@
+{
+  "name": "热门评论区参考基线（4 个视频）",
+  "source": "bclens/data/hot_*.jsonl",
+  "updated": "2026-12-05",
+  "engine_version": "0.2.0",
+  "total": 4956,
+  "files": [
+    {
+      "file": "hot_BV1bwnF6eEYV.jsonl",
+      "comments": 413
+    },
+    {
+      "file": "hot_BV1NxnJ6SE4G.jsonl",
+      "comments": 2000
+    },
+    {
+      "file": "hot_BV1V1Jo6qEaP.jsonl",
+      "comments": 547
+    },
+    {
+      "file": "hot_BV1Xdnc6jEbL.jsonl",
+      "comments": 1996
+    }
+  ],
+  "note": "由项目内 4 个热门视频评论区语料生成，仅作历史参考；不同视频题材差异较大，对比时优先看相对变化。",
+  "metrics": {
+    "avg_score": 7.5,
+    "high_ratio": 0.0077,
+    "extreme_ratio": 0.0,
+    "low_ratio": 0.9302,
+    "irony_ratio": 0.0714,
+    "avg_irony": 0.0379,
+    "root_ratio": 0.2591,
+    "avg_likes": 28.5,
+    "circle_coverage": 0.0083,
+    "negative_share": 0.1612,
+    "neutral_share": 0.7181,
+    "positive_share": 0.1207,
+    "avg_sentiment": -0.0102,
+    "avg_intensity": 0.2448,
+    "avg_uncertainty": 0.4954,
+    "uncertain_share": 0.0133,
+    "reported_ratio": 0.046,
+    "cross_group_ratio": 0.0,
+    "total": 4956,
+    "max_score": 68,
+    "median_score": 3.0,
+    "circle_shares": {
+      "acg": 0.512,
+      "region": 0.2438,
+      "fandom": 0.1465,
+      "edu": 0.0733,
+      "gender": 0.0244
+    }
+  }
+}

@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="paper">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="bclens 评论情绪与对立体检：情绪分布与时间变化、阵营圈层对立结构、反讽与不确定性。">
+  <title>bclens 争议雷达 · 情绪与对立体检</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23f4f1ea'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23b3401f' stroke-opacity='.35'/%3E%3Ccircle cx='16' cy='16' r='5.5' fill='none' stroke='%23b3401f' stroke-opacity='.55'/%3E%3Ccircle cx='16' cy='16' r='2.4' fill='%23b3401f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/fonts/harmonyos/harmonyos.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <div class="page-decor" aria-hidden="true">
+    <span class="decor-grid"></span>
+    <span class="decor-contour"></span>
+  </div>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true"></div>
+      <div class="brand-copy">
+        <h1>争议雷达</h1>
+        <p>bclens · 评论区情绪与对立体检</p>
+      </div>
+    </div>
+
+    <div class="header-tools">
+      <nav class="mode-switch" aria-label="功能切换">
+        <button type="button" class="mode-btn active" data-view="audit">情绪与对立</button>
+        <button type="button" class="mode-btn" data-view="principle">原理</button>
+      </nav>
+
+      <div class="theme-switch" role="group" aria-label="主题切换">
+        <button type="button" class="theme-btn active" data-theme-choice="paper">纸白</button>
+        <button type="button" class="theme-btn" data-theme-choice="industrial">工业黄</button>
+      </div>
+
+      <div class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        本地运行 · 规则引擎
+      </div>
+    </div>
+  </header>
+
+  <div class="tech-rail" aria-hidden="true">
+    <span>[+00] /// EMOTION + OPPOSITION TELEMETRY</span>
+    <span class="rail-line"></span>
+    <span>LOCAL RULE ENGINE</span>
+  </div>
+
+  <main id="auditView" class="audit-layout">
+    <section class="panel audit-input-panel">
+      <div class="panel-head">
+        <div>
+          <span class="eyebrow">P1 · 情绪与对立</span>
+          <h2>看清评论区的<br>情绪和对立</h2>
+        </div>
+        <span class="hint">BV 号或 JSONL</span>
+      </div>
+
+      <div class="source-tabs" role="tablist" aria-label="数据来源">
+        <button type="button" class="source-tab active" data-source="bv" role="tab" aria-selected="true">BV 号</button>
+        <button type="button" class="source-tab" data-source="jsonl" role="tab" aria-selected="false">JSONL 文件</button>
+      </div>
+
+      <div id="bvPane" class="source-pane">
+        <label class="field-label" for="bvInput">BV 号 / 视频链接</label>
+        <input id="bvInput" class="text-input" type="text" spellcheck="false"
+          placeholder="例如 BV1xx411c7mD" autocomplete="off">
+        <p class="field-help">只抓取评论，不下载视频。遇到风控时请改用 JSONL。</p>
+
+        <div class="option-row">
+          <label class="field-label" for="pagesSelect">抓取页数</label>
+          <select id="pagesSelect" class="text-input select-input">
+            <option value="1" selected>1 页（最快）</option>
+            <option value="2">2 页</option>
+            <option value="3">3 页</option>
+            <option value="5">5 页</option>
+            <option value="10">10 页</option>
+            <option value="20">20 页</option>
+          </select>
+          <label class="field-label" for="maxCommentsSelect">最多评论</label>
+          <select id="maxCommentsSelect" class="text-input select-input">
+            <option value="500">500</option>
+            <option value="2000" selected>2000</option>
+            <option value="5000">5000</option>
+            <option value="10000">10000</option>
+          </select>
+          <label class="check-field">
+            <input id="includeReplies" type="checkbox" checked>
+            <span>展开楼中楼</span>
+          </label>
+        </div>
+      </div>
+
+      <div id="jsonlPane" class="source-pane hidden">
+        <label class="dropzone" for="jsonlInput" id="dropzone">
+          <span class="dropzone-icon" aria-hidden="true">↥</span>
+          <b>选择或拖入评论 JSONL</b>
+          <small>支持 B 站原始评论对象，也支持扁平落盘格式</small>
+          <input id="jsonlInput" type="file" accept=".jsonl,.json,application/jsonl,application/json">
+        </label>
+        <div class="file-meta-row">
+          <span id="fileMeta" class="file-meta">尚未选择文件</span>
+          <button type="button" id="sampleBtn" class="ghost-btn small">载入内置示例</button>
+        </div>
+        <p class="field-help">建议先导出或用现有脚本抓取 JSONL；单次最多分析 10000 条。</p>
+      </div>
+
+      <button type="button" id="auditBtn" class="primary-btn">
+        <span>开始体检</span>
+        <kbd>整片评论区</kbd>
+      </button>
+
+      <p class="privacy-note">
+        评论只在本次请求的内存中逐条判定；不写数据库、不回显整片原文。
+        历史基线只保存聚合指标。
+      </p>
+
+      <div class="rule-card">
+        <div class="rule-card-title">体检口径</div>
+        <p>逐条判定会参考父评论、同楼讨论和视频标题；如果一句话表面在夸、后面却跟着负面事实，会提示可能是反讽；引用别人的话时，会判断说话人是在赞同还是嘲讽。报告主视图是情绪分布、情绪时间线和哪两拨人在对立，争议分只作辅助参考。</p>
+      </div>
+    </section>
+
+    <section class="audit-output" aria-live="polite">
+      <div id="auditEmpty" class="panel audit-empty">
+        <h2>输入 BV 号，或<br>导入一份评论 JSONL</h2>
+        <p>体检会回答四个问题：负面情绪占多少、什么时候转向负面、哪些圈层在跟谁对立、哪些结论证据不足。</p>
+        <ul class="empty-points">
+          <li><b>情绪分布</b> 负面/中性/正面与强度</li>
+          <li><b>情绪时间线</b> 负面占比何时抬升</li>
+          <li><b>对立结构</b> 哪两拨人在互相回复</li>
+          <li><b>需复核</b> 证据不足的评论单独标注</li>
+        </ul>
+      </div>
+
+      <div id="auditLoading" class="panel audit-loading hidden">
+        <div class="spinner" aria-hidden="true"></div>
+        <h2>正在体检评论区</h2>
+        <p id="auditLoadingText">抓取评论并逐条判定，BV 抓取可能需要十几秒。</p>
+        <div class="loading-track" aria-hidden="true"><span class="loading-bar"></span></div>
+      </div>
+
+      <div id="auditResult" class="hidden">
+        <div class="audit-report-head">
+          <div>
+            <span class="eyebrow">评论区体检报告</span>
+            <h2 id="auditTitle">—</h2>
+            <p id="auditMeta" class="muted"></p>
+          </div>
+          <div class="head-actions">
+            <button type="button" id="exportBtn" class="ghost-btn small">导出 JSON</button>
+          </div>
+        </div>
+
+        <p id="auditSummary" class="audit-summary">—</p>
+
+        <div class="kpi-grid">
+          <div class="panel kpi-card kpi-card-primary">
+            <span class="kpi-label">负面占比</span>
+            <b id="kpiNeg">—</b>
+            <span id="kpiNegDelta" class="kpi-delta"></span>
+          </div>
+          <div class="panel kpi-card">
+            <span class="kpi-label">正面占比</span>
+            <b id="kpiPos">—</b>
+            <span id="kpiPosDelta" class="kpi-delta"></span>
+          </div>
+          <div class="panel kpi-card kpi-card-text">
+            <span class="kpi-label">主要对立</span>
+            <b id="kpiOpposition">—</b>
+            <span id="kpiOppositionNote" class="kpi-delta"></span>
+          </div>
+          <div class="panel kpi-card">
+            <span class="kpi-label">评论 / 参与者</span>
+            <b id="kpiVolume">—</b>
+            <span id="kpiVolumeDelta" class="kpi-delta"></span>
+          </div>
+        </div>
+
+        <section class="chart-panel">
+          <div class="block-head">
+            <div>
+              <h3>情绪时间线</h3>
+              <p class="panel-sub">堆叠柱是负面 / 中性 / 正面评论量，折线是负面占比</p>
+            </div>
+            <span id="timelineMeta" class="hint"></span>
+          </div>
+          <div id="timelineChart" class="timeline-chart"></div>
+          <div class="chart-legend">
+            <span><i class="legend-swatch neg"></i>负面</span>
+            <span><i class="legend-swatch neu"></i>中性</span>
+            <span><i class="legend-swatch pos"></i>正面</span>
+            <span><i class="legend-swatch line"></i>负面占比</span>
+            <span><i class="legend-swatch high"></i>反讽占比</span>
+          </div>
+        </section>
+
+        <div class="audit-grid">
+          <section class="panel">
+            <div class="block-head">
+              <div>
+                <h3>情绪分布</h3>
+                <p class="panel-sub">负面/中性/正面、强度分布与需要人工复核的比例</p>
+              </div>
+            </div>
+            <div id="emotionBody"></div>
+          </section>
+
+          <section class="panel">
+            <div class="block-head">
+              <div>
+                <h3>阵营 / 圈层规模</h3>
+                <p class="panel-sub" id="circleMeta">只统计能识别圈层的评论</p>
+              </div>
+            </div>
+            <div id="circleBars" class="circle-bars"></div>
+            <div id="circleTerms" class="circle-terms"></div>
+          </section>
+        </div>
+
+        <section class="panel opposition-panel">
+          <div class="block-head">
+            <div>
+              <h3>对立结构</h3>
+              <p class="panel-sub" id="oppositionMeta">谁在回复谁，哪两拨人对立最集中</p>
+            </div>
+            <span class="hint">谁在跟谁对立</span>
+          </div>
+          <div id="oppositionBody"></div>
+        </section>
+
+        <div class="audit-grid">
+          <section class="panel">
+            <div class="block-head">
+              <div>
+                <h3>反讽画像</h3>
+                <p class="panel-sub">字面中性/褒义，实际在嘲讽</p>
+              </div>
+            </div>
+            <div id="ironyBody"></div>
+          </section>
+
+          <section class="panel">
+            <div class="block-head">
+              <div>
+                <h3>历史基线对比</h3>
+                <p class="panel-sub" id="baselineMeta">聚合指标对比，不比较单条评论</p>
+              </div>
+            </div>
+            <div id="baselineBody"></div>
+          </section>
+        </div>
+
+        <section class="panel">
+          <div class="block-head">
+            <div>
+              <h3>高负面 / 需复核样本</h3>
+              <p class="panel-sub">优先展示最负面、最不确定的评论，便于人工复核</p>
+            </div>
+          </div>
+          <div id="sampleList" class="sample-list"></div>
+        </section>
+
+        <details class="panel audit-notes">
+          <summary>争议楼排行（辅助参考）</summary>
+          <p class="panel-sub">争议分只作辅助线索；主报告更关注情绪分布与对立结构。</p>
+          <div id="threadList" class="thread-list"></div>
+        </details>
+
+        <details class="panel audit-notes">
+          <summary>告警与数据说明</summary>
+          <div id="auditNotes"></div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <main id="principleView" class="principle-layout hidden">
+    <section class="panel principle-hero" data-index="+P0">
+      <span class="eyebrow">原理 · 方法链路</span>
+      <h2>情绪与对立，是怎么算出来的</h2>
+      <p>这一页给愿意深挖的人看。主页面只放结论和少数关键数字；这里说明每一步用了什么证据、怎么打分、哪里会出错。全程纯规则、不训练模型、不调用外部服务，评论不落库。</p>
+    </section>
+
+    <section class="panel principle-card" data-index="+P1">
+      <h3>一条评论的判定链路</h3>
+      <ol class="principle-steps">
+        <li><b>读字面情绪。</b>规则引擎给出字面极性、强度、反讽词和冲突词；词库负责已固化的黑话与句式。</li>
+        <li><b>补上下文。</b>参考父评论、根评论、同楼讨论和视频标题；上下文只影响反讽先验和不确定性，不直接改词库命中。</li>
+        <li><b>找“表面夸奖、实际否定”。</b>褒奖词和负面事实同句或同段出现时，提高反讽先验；有亲测/截图等真诚标记时下调。</li>
+        <li><b>处理引用和转述。</b>保留被引用内容的极性，再看引号外是“笑死/你信吗”还是“我信了/确实”，决定说话人是在嘲讽、赞同还是反对。</li>
+        <li><b>给出不确定。</b>证据越弱、字面与立场冲突越大，不确定性越高；高不确定评论单独标注，避免硬判。</li>
+        <li><b>聚合。</b>按时间统计负面/中性/正面；按“回复方圈层 → 根评论圈层”统计对立矩阵；再抽取跨圈层高频词对。</li>
+      </ol>
+    </section>
+
+    <div class="principle-grid">
+      <section class="panel principle-card" data-index="+P2">
+        <h3>反讽先验</h3>
+        <p class="formula">反讽 = max(词表反讽, 褒奖×负面事实, 引用嘲讽)</p>
+        <ul>
+          <li>褒奖与负面事实<b>同句</b>：+0.40；<b>跨句</b>：+0.20。</li>
+          <li>出现亲测、实测、截图等真诚标记：整体 ×0.35。</li>
+          <li>引用后引号外出现“笑死 / 你信吗 / 典”：+0.35。</li>
+        </ul>
+      </section>
+
+      <section class="panel principle-card" data-index="+P3">
+        <h3>上下文冲突</h3>
+        <p class="formula">上下文分 = 父/根评论负面 + 同楼负面密集 + 标题负面主题</p>
+        <ul>
+          <li>父评论或根评论偏负面，本条突然褒奖：+0.20。</li>
+          <li>同楼至少 2 条上下文偏负面，本条褒奖：+0.10。</li>
+          <li>视频标题本身是翻车/道歉/避雷等负面主题，本条褒奖：+0.10。</li>
+          <li>上下文分进入争议分，但不会单独把评论判成负面。</li>
+        </ul>
+      </section>
+
+      <section class="panel principle-card" data-index="+P4">
+        <h3>立场与标签</h3>
+        <p class="formula">立场 = 字面极性 + 反讽/引用/上下文修正</p>
+        <ul>
+          <li>立场 ≤ −0.08：负面；≥ +0.08：正面；其余中性。</li>
+          <li>高反讽但字面中性：立场向负面轻推，避免“反讽分高、标签仍是中性”。</li>
+          <li>引用赞同只弱继承被引用极性，并保留较高不确定性。</li>
+        </ul>
+      </section>
+
+      <section class="panel principle-card" data-index="+P5">
+        <h3>不确定性与对立矩阵</h3>
+        <p class="formula">不确定性 = 基础值 − 证据强度 + 冲突项</p>
+        <ul>
+          <li>信号越多、引擎置信越高，不确定性越低；低置信阈值设为 0.60。</li>
+          <li>对立矩阵只统计双方都能识别圈层的回复：<b>回复方 → 根评论方</b>。</li>
+          <li>同圈层互撕与跨圈层对立分开计数；词对来自同条评论共现或回复-根评论组合。</li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="panel principle-card" data-index="+P6">
+      <h3>口径与边界</h3>
+      <ul>
+        <li>争议指数仍是辅助参考：它综合语义负面、反讽、身份标签、反问和攻击行为，但主报告优先看情绪分布与对立结构。</li>
+        <li>圈层只统计性别/婚恋、饭圈、二次元/游戏、地域、学历/职业五类；“其他/通用”不进入圈层占比分母。</li>
+        <li>反讽本身有边界争议；系统输出不确定性而不是硬判，低置信样本建议人工复核。</li>
+        <li>历史基线只保存聚合指标，不保存评论原文；不同题材视频的绝对值差异较大，优先看方向。</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="source-note">数据来源：评论时间桶、立场判定、圈层标签、回复边、baseline.json 与高负面样本；全部由本地规则引擎聚合，评论不落库。</p>
+    <span>bclens 争议雷达 · 评论区体检</span>
+    <span>纯规则 · 可解释 · 评论不落库</span>
+    <span>字体 HarmonyOS Sans © Huawei Device Co., Ltd.</span>
+  </footer>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

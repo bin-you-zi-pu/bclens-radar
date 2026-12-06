@@ -1,0 +1,58 @@
+# VCS / IDE / caches
+.git
+.gitignore
+.trae
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/.pytest_cache
+
+# Secrets and local environment files
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Generated deployment archives
+bclens-deploy.tar.gz
+*.tar.gz
+*.tgz
+
+# Large local build artifacts that the web runtime does not need
+bclens/dist
+bclens/portable
+bclens/build
+bclens/packaging
+bclens/data
+bclens/models
+bclens/_archive
+bclens/_logs
+bclens/输出
+bclens/tests
+bclens/docs
+bclens/examples
+bclens/tools
+bclens/torchinductor_27257
+bclens/jieba.cache
+bclens/_*
+bclens/*.json
+bclens/*.jsonl
+bclens/*.html
+bclens/*.txt
+bclens/*.log
+bclens/*.md
+bclens/*.spec
+bclens/*.py
+
+# The web app is rule-based; the 390 MB BERT weights are not loaded.
+bclens/bclens/ml
+bclens/bclens/nlp/data/_backup
+
+# Local-only data and workspace folders
+bclens_web/data/cnmeme_sync
+bclens_web/__pycache__
+bclens_extension
+scripts
+会话记录
+词典
+调研报告

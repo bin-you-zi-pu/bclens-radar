@@ -1,0 +1,262 @@
+[
+  {
+    "term": "诋毁",
+    "variants": ["诋毁别人", "恶意诋毁"],
+    "category": "态度-否定",
+    "polarity": -1,
+    "weight": 0.7,
+    "meaning": "恶意贬低、造谣中伤",
+    "irony": false,
+    "note": "指对方的攻击行为，本身是负面的"
+  },
+  {
+    "term": "消费不起",
+    "variants": ["买不起", "氪不起", "抽不起"],
+    "category": "情感-负向",
+    "polarity": -0.7,
+    "weight": 0.65,
+    "meaning": "对价格或付费门槛的不满与自嘲",
+    "irony": false,
+    "note": "常配合笑脸 emoji 使用，实际是不满而非真笑"
+  },
+  {
+    "term": "滑坡",
+    "variants": ["滑坡谬误", "别滑坡", "又在滑坡"],
+    "category": "态度-否定",
+    "polarity": -0.7,
+    "weight": 0.65,
+    "meaning": "指对方把问题极端化推导（滑坡谬误）",
+    "irony": false,
+    "note": "社区争论中的高频指责词；地理意义的「滑坡」不算"
+  },
+  {
+    "term": "越看越好看",
+    "variants": ["越看越香", "越看越喜欢"],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "反复观看后好感增强",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "审美在线",
+    "variants": ["审美可以", "美术在线", "审美没崩"],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "夸美术与设计水准高",
+    "irony": false,
+    "note": "反义形式是「审美下线」"
+  },
+  {
+    "term": "深得我心",
+    "variants": [],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "非常合自己心意",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "霸凌",
+    "variants": ["霸凌者", "网络霸凌"],
+    "category": "情感-负向",
+    "polarity": -0.9,
+    "weight": 0.75,
+    "meaning": "欺压、围攻他人",
+    "irony": false,
+    "note": "「最不霸凌」这类否定形式要交给否定规则处理"
+  },
+  {
+    "term": "攻击性",
+    "variants": ["有攻击性", "攻击性强"],
+    "category": "情感-负向",
+    "polarity": -0.5,
+    "weight": 0.5,
+    "meaning": "带有敌意与攻击倾向",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "纯良",
+    "variants": ["最纯良"],
+    "category": "评价-正向",
+    "polarity": 0.6,
+    "weight": 0.5,
+    "meaning": "单纯善良",
+    "irony": false,
+    "note": "在「最纯良最不霸凌」这类排比里常为反讽，由反讽构式负责翻转"
+  },
+  {
+    "term": "难以撼动",
+    "variants": ["无法撼动", "撼动不了"],
+    "category": "评价-正向",
+    "polarity": 0.7,
+    "weight": 0.6,
+    "meaning": "形容地位或水准极其稳固",
+    "irony": false,
+    "note": "多用于强烈拥护某作品"
+  },
+  {
+    "term": "净化",
+    "variants": ["净化一下", "净化弹幕"],
+    "category": "中性梗",
+    "polarity": 0,
+    "weight": 0.3,
+    "meaning": "清理不良内容或言论",
+    "irony": false,
+    "note": "语境决定褒贬，本身中性"
+  },
+  {
+    "term": "不错",
+    "variants": ["挺不错", "还不错", "很不错"],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "肯定、认可",
+    "irony": false,
+    "note": "原本只在 NEGATION_EXCEPTIONS 里出现，但词条本身缺失，导致这个最常用的肯定词永远不命中"
+  },
+  {
+    "term": "很棒",
+    "variants": ["非常棒", "太棒了", "真棒", "超级棒", "很棒的"],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "高度赞赏",
+    "irony": false,
+    "note": "「棒」是单字不收，故以「很棒」「太棒了」等复合形式收录"
+  },
+  {
+    "term": "给力",
+    "variants": ["太给力", "很给力"],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "表现强劲、令人满意",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "顶",
+    "variants": ["顶一个", "顶上去", "帮顶"],
+    "category": "声援支持",
+    "polarity": 0.8,
+    "weight": 0.5,
+    "meaning": "支持、推高",
+    "irony": false,
+    "note": "单字，靠变体与上下文区分「顶」的其他义项"
+  },
+  {
+    "term": "用心",
+    "variants": ["很用心", "挺用心", "用心了"],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "投入了诚意与精力",
+    "irony": false,
+    "note": ""
+  },
+  {
+    "term": "惊艳",
+    "variants": ["太惊艳", "很惊艳", "惊艳到"],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.8,
+    "meaning": "超出预期的美或好",
+    "irony": false,
+    "note": "强正面，与「用心」区分开强度"
+  },
+  {
+    "term": "很好",
+    "variants": ["真好", "太好了", "非常好", "挺好的", "蛮好"],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.6,
+    "meaning": "肯定评价",
+    "irony": false,
+    "note": "「好」是单字不收，导致「画质很好」这类最常见的好评零命中，故以复合形式补齐"
+  },
+  {
+    "term": "太差了",
+    "variants": ["很差", "太差", "差劲", "差多了", "差远了"],
+    "category": "评价-负向",
+    "polarity": -1,
+    "weight": 0.7,
+    "meaning": "负面评价",
+    "irony": false,
+    "note": "「差」单字不收，以复合形式收录"
+  },
+  {
+    "term": "太贵",
+    "variants": ["有点贵", "贵了", "好贵", "太贵了", "定价太贵"],
+    "category": "情感-负向",
+    "polarity": -0.8,
+    "weight": 0.6,
+    "meaning": "对价格不满",
+    "irony": false,
+    "note": "单字「贵」不收，避免「宝贵」「贵族」误伤"
+  },
+  {
+    "term": "值",
+    "variants": ["值了", "真值", "很值", "挺值", "值这个价"],
+    "category": "评价-正向",
+    "polarity": 1,
+    "weight": 0.65,
+    "meaning": "性价比高、值得",
+    "irony": false,
+    "note": "单字，靠变体限定搭配，避免「数值」「价值」误匹配"
+  },
+  {
+    "term": "落泪",
+    "variants": ["流泪", "掉眼泪", "看落泪"],
+    "category": "共情破防",
+    "polarity": 0.6,
+    "weight": 0.7,
+    "meaning": "被作品打动而流泪",
+    "irony": false,
+    "note": "观众反应词；配合第一人称时由引擎再加成"
+  },
+  {
+    "term": "动人",
+    "variants": ["很动人", "真动人", "太动人", "感人", "很感人", "太感人"],
+    "category": "共情破防",
+    "polarity": 1,
+    "weight": 0.75,
+    "meaning": "触动人心",
+    "irony": false,
+    "note": "对作品的正面评价，缺这个词导致「这段短片真的很动人」零命中"
+  },
+  {
+    "term": "无感",
+    "variants": ["没什么感觉", "没感觉", "不太感冒"],
+    "category": "情感-负向",
+    "polarity": -0.5,
+    "weight": 0.5,
+    "meaning": "提不起兴趣",
+    "irony": false,
+    "note": "弱负面；「我对X无感但都哭了」这类句子靠转折与共情词定最终态度"
+  },
+  {
+    "term": "触动",
+    "variants": ["有触动", "很触动", "触动到", "被触动", "很有触动", "真很有触动"],
+    "category": "共情破防",
+    "polarity": 1,
+    "weight": 0.7,
+    "meaning": "内心被打动",
+    "irony": false,
+    "note": "观众反应词，与「动人」「感动」同类"
+  },
+  {
+    "term": "不太好",
+    "variants": ["不太好用", "体验不太好", "不太好说", "不算太好"],
+    "category": "评价-负向",
+    "polarity": -0.8,
+    "weight": 0.6,
+    "meaning": "委婉的负面评价",
+    "irony": false,
+    "note": "「好」是单字不收，导致「体验不太好」零命中；以固定搭配形式收录"
+  }
+]

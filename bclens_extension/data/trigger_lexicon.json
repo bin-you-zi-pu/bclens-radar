@@ -1,0 +1,3561 @@
+{
+  "meta": {
+    "name": "bclens 争议信号词库",
+    "version": "0.2.0",
+    "description": "P0 快检用触发词库。source 字段标注每条来源：问卷 Q36（118 份开放题，2026-12-04 导出）、项目内 ACG 黑话词典、通用饭圈词表（人工整理）、SeTox（MIT）、SWSR SexHateLex（CC BY 4.0）、项目内通用词表（P0 初始）。ToxiCN、COLDataset、Ciron、Sensitive-lexicon 经过评估但未直接复制，原因见 sources。",
+    "updated": "2026-12-04",
+    "entry_count": 444,
+    "pattern_count": 18
+  },
+  "categories": {
+    "identity": {
+      "label": "身份标签",
+      "color": "#c2410c",
+      "weight": 3.0,
+      "cap": 22,
+      "explain": "把讨论对象压缩成群体身份，容易触发站队和互相攻击。"
+    },
+    "irony": {
+      "label": "反讽梗词",
+      "color": "#a16207",
+      "weight": 2.4,
+      "cap": 18,
+      "explain": "字面中性或褒义，实际用于否定和嘲讽，通用模型容易误判。"
+    },
+    "rhetoric": {
+      "label": "反问/预设句式",
+      "color": "#9a3412",
+      "weight": 2.0,
+      "cap": 14,
+      "explain": "先否定对方再逼其自证，是典型的引战开场。"
+    },
+    "emoji": {
+      "label": "表情/符号",
+      "color": "#a21caf",
+      "weight": 1.0,
+      "cap": 7,
+      "explain": "流汗黄豆、汤圆等表情在争论语境中常表嘲讽或无语。"
+    },
+    "generalization": {
+      "label": "群体泛化",
+      "color": "#0f766e",
+      "weight": 2.0,
+      "cap": 10,
+      "explain": "用“某些人/你们这些”替代具体观点，容易升级为群体对立。"
+    },
+    "aggression": {
+      "label": "人身攻击",
+      "color": "#b91c1c",
+      "weight": 3.2,
+      "cap": 28,
+      "explain": "直接攻击人而非观点，冲突已经越界。"
+    },
+    "meta": {
+      "label": "引战行为",
+      "color": "#6d28d9",
+      "weight": 2.2,
+      "cap": 14,
+      "explain": "对线、挂人、反串等词表明目标从讨论问题变成打赢对方。"
+    },
+    "structure": {
+      "label": "结构信号",
+      "color": "#475569",
+      "weight": 1.5,
+      "cap": 8,
+      "explain": "连续问号、感叹号等排版方式放大情绪。"
+    }
+  },
+  "entries": [
+    {
+      "term": "集美",
+      "category": "identity",
+      "origin": "survey",
+      "note": "性别群体标签，常作讽刺性称呼",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "集美们",
+      "category": "identity",
+      "origin": "survey",
+      "note": "性别群体标签的复数形式",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "小仙女",
+      "category": "identity",
+      "origin": "survey",
+      "note": "性别群体标签，常带贬义",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "小仙男",
+      "category": "identity",
+      "origin": "survey",
+      "note": "性别群体标签，常带贬义",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "仙女们",
+      "category": "identity",
+      "note": "性别群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "龟男",
+      "category": "identity",
+      "origin": "survey",
+      "note": "针对男性的侮辱性群体标签",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "女拳",
+      "category": "identity",
+      "origin": "survey",
+      "note": "对女权议题的贬义标签",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "拳师",
+      "category": "identity",
+      "note": "对女权议题的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "田园女权",
+      "category": "identity",
+      "note": "对女权议题的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "顺直",
+      "category": "identity",
+      "origin": "survey",
+      "note": "性别与性取向议题中的群体标签",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "力工",
+      "category": "identity",
+      "origin": "survey",
+      "note": "性别议题中的贬义群体标签",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "皇汉",
+      "category": "identity",
+      "origin": "survey",
+      "note": "民族议题中的群体标签",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "满遗",
+      "category": "identity",
+      "origin": "survey",
+      "note": "民族议题中的贬义标签",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "目田",
+      "category": "identity",
+      "origin": "survey",
+      "note": "政治议题中的贬义标签",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "盘盘",
+      "category": "identity",
+      "origin": "survey",
+      "note": "地域与民族议题中的群体标签",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "殖人",
+      "category": "identity",
+      "note": "政治议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "公知",
+      "category": "identity",
+      "note": "政治议题中的群体标签，常带贬义",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "五毛",
+      "category": "identity",
+      "note": "政治议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "美分",
+      "category": "identity",
+      "note": "政治议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "精日",
+      "category": "identity",
+      "note": "民族议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "粉红",
+      "category": "identity",
+      "note": "政治议题中的群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "网左",
+      "category": "identity",
+      "note": "政治议题中的群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "网右",
+      "category": "identity",
+      "note": "政治议题中的群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "普信男",
+      "category": "identity",
+      "note": "性别议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "捞女",
+      "category": "identity",
+      "note": "性别议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "婚驴",
+      "category": "identity",
+      "note": "性别议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "下头男",
+      "category": "identity",
+      "note": "性别议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "郭楠",
+      "category": "identity",
+      "note": "性别议题中的谐音贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "幕刃",
+      "category": "identity",
+      "note": "性别议题中的谐音贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "老登",
+      "category": "identity",
+      "note": "代际议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "小登",
+      "category": "identity",
+      "note": "代际议题中的群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "梦女",
+      "category": "identity",
+      "note": "饭圈与二次元群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "腐女",
+      "category": "identity",
+      "note": "二次元群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "饭圈女",
+      "category": "identity",
+      "note": "饭圈群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "宅男",
+      "category": "identity",
+      "note": "二次元群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "屌丝",
+      "category": "identity",
+      "note": "阶层与性别议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "白骑士",
+      "category": "identity",
+      "note": "性别议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "圣母",
+      "category": "identity",
+      "note": "道德议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "键盘侠",
+      "category": "identity",
+      "note": "对发言者的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "白左",
+      "category": "identity",
+      "note": "政治议题中的贬义标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "极左",
+      "category": "identity",
+      "note": "政治议题中的群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "极右",
+      "category": "identity",
+      "note": "政治议题中的群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "女权",
+      "category": "identity",
+      "weight": 1.6,
+      "note": "性别议题高频词，本身中性，争论中常被当作阵营标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "男权",
+      "category": "identity",
+      "weight": 1.6,
+      "note": "性别议题高频词，本身中性，争论中常被当作阵营标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "典",
+      "category": "irony",
+      "boundary": true,
+      "origin": "survey",
+      "note": "单字反讽梗，常用于否定对方",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "孝",
+      "category": "irony",
+      "boundary": true,
+      "origin": "survey",
+      "note": "单字反讽梗，讽刺过度维护",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "乐",
+      "category": "irony",
+      "boundary": true,
+      "origin": "survey",
+      "note": "单字反讽梗，表示看笑话",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "急",
+      "category": "irony",
+      "boundary": true,
+      "origin": "survey",
+      "note": "单字反讽梗，指对方情绪失控",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "绷",
+      "category": "irony",
+      "boundary": true,
+      "origin": "survey",
+      "note": "单字反讽梗，表示忍不住笑或无语",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "麻",
+      "category": "irony",
+      "boundary": true,
+      "origin": "survey",
+      "note": "单字反讽梗，表示无语",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "赢",
+      "category": "irony",
+      "boundary": true,
+      "origin": "survey",
+      "note": "单字反讽梗，讽刺自我安慰式胜利",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "寄",
+      "category": "irony",
+      "boundary": true,
+      "origin": "survey",
+      "note": "单字反讽梗，表示完蛋",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "唐",
+      "category": "irony",
+      "boundary": true,
+      "note": "单字侮辱性梗",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "典中典",
+      "category": "irony",
+      "origin": "survey",
+      "note": "“太典型了”的嘲讽说法",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "太典了",
+      "category": "irony",
+      "origin": "survey",
+      "note": "“太典型了”的嘲讽说法",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "孝死",
+      "category": "irony",
+      "origin": "survey",
+      "note": "讽刺过度维护",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "大孝",
+      "category": "irony",
+      "origin": "survey",
+      "note": "讽刺过度维护",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "孝子",
+      "category": "irony",
+      "origin": "survey",
+      "note": "讽刺过度维护者",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "孝女",
+      "category": "irony",
+      "note": "讽刺过度维护者",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "赢麻了",
+      "category": "irony",
+      "origin": "survey",
+      "note": "反讽式胜利叙事",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "麻了",
+      "category": "irony",
+      "origin": "survey",
+      "note": "表示无语、疲惫",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "绷不住",
+      "category": "irony",
+      "origin": "survey",
+      "note": "表示忍不住笑或崩溃",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "绷不住了",
+      "category": "irony",
+      "note": "表示忍不住笑或崩溃",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "难绷",
+      "category": "irony",
+      "origin": "survey",
+      "note": "表示难以绷住，常带嘲讽",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "闹麻了",
+      "category": "irony",
+      "origin": "survey",
+      "note": "觉得对方小题大做",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "闹麻",
+      "category": "irony",
+      "origin": "survey",
+      "note": "觉得对方小题大做",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "够童",
+      "category": "irony",
+      "origin": "survey",
+      "note": "“够典”的谐音变体",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "够典",
+      "category": "irony",
+      "origin": "survey",
+      "note": "“够典了”的变体，讽刺对方很典型",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "童站",
+      "category": "irony",
+      "origin": "survey",
+      "note": "“同站”的谐音变体，常用于嘲讽",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "回旋镖",
+      "category": "irony",
+      "origin": "survey",
+      "note": "指对方言论反噬自身",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "破案",
+      "category": "irony",
+      "origin": "survey",
+      "note": "“主页破案”等，指通过主页给人定性",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "串子",
+      "category": "irony",
+      "origin": "survey",
+      "note": "指反串引战者",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "乐子",
+      "category": "irony",
+      "origin": "survey",
+      "note": "把冲突当娱乐",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "杠精",
+      "category": "irony",
+      "origin": "survey",
+      "note": "指为反对而反对的人",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "逆天",
+      "category": "irony",
+      "origin": "survey",
+      "note": "强烈否定对方言论",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "抽象",
+      "category": "irony",
+      "note": "嘲讽离谱、难以理解",
+      "source": "项目内通用词表；项目内 ACG 黑话词典",
+      "weight": 1.6,
+      "group": "acg"
+    },
+    {
+      "term": "下头",
+      "category": "irony",
+      "note": "表示扫兴、反感",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "离谱",
+      "category": "irony",
+      "note": "强烈否定",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "难评",
+      "category": "irony",
+      "note": "表示无语、不想评价",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "味太冲",
+      "category": "irony",
+      "note": "指对方立场或圈子气息过重",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "何意味",
+      "category": "irony",
+      "note": "反问式嘲讽",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "蒸馍",
+      "category": "irony",
+      "note": "谐音反问，带嘲讽",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "你不扶器",
+      "category": "irony",
+      "note": "谐音“你不服气”，带嘲讽",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "笑了",
+      "category": "irony",
+      "note": "冷笑式否定",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "笑死",
+      "category": "irony",
+      "note": "嘲讽式大笑",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "急了",
+      "category": "irony",
+      "origin": "survey",
+      "note": "指对方情绪失控",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "急急急",
+      "category": "irony",
+      "origin": "survey",
+      "note": "重复强化“你急了”",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "别急",
+      "category": "irony",
+      "boundary": true,
+      "note": "表面劝解，常作挑衅",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "你急什么",
+      "category": "irony",
+      "note": "先给对方贴“急了”的标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "不会吧不会吧",
+      "category": "rhetoric",
+      "origin": "survey",
+      "note": "反问式嘲讽开场",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "不会真有人",
+      "category": "rhetoric",
+      "note": "预设对方愚蠢的反问",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "不会有人不知道",
+      "category": "rhetoric",
+      "note": "预设共识、排除异见",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "差不多得了",
+      "category": "rhetoric",
+      "origin": "survey",
+      "note": "打断对方发言的轻蔑表达",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "差不多的了",
+      "category": "rhetoric",
+      "weight": 1.8,
+      "note": "“差不多得了”的常见变体",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "说不过就",
+      "category": "rhetoric",
+      "weight": 1.8,
+      "note": "把对方的反驳归因为恼羞成怒",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "不喜勿喷",
+      "category": "rhetoric",
+      "origin": "survey",
+      "note": "预先防御，常被视为阴阳怪气",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "纯路人",
+      "category": "rhetoric",
+      "origin": "survey",
+      "note": "自称中立，常用于拉偏架",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "一看就是",
+      "category": "rhetoric",
+      "origin": "survey",
+      "note": "不给证据直接定性",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "本质上就是",
+      "category": "rhetoric",
+      "origin": "survey",
+      "note": "把复杂问题压缩成单一本质",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "懂的都懂",
+      "category": "rhetoric",
+      "note": "拒绝解释、暗示站队",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "你说的都对",
+      "category": "rhetoric",
+      "note": "表面认同，实为终止讨论",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "你开心就好",
+      "category": "rhetoric",
+      "note": "表面退让，实为贬低",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "尊重祝福",
+      "category": "rhetoric",
+      "note": "表面尊重，常带讽刺",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "理性讨论",
+      "category": "rhetoric",
+      "origin": "survey",
+      "note": "常被用作引战开场或反讽",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "就事论事",
+      "category": "rhetoric",
+      "note": "常被用作抢占讨论规则",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "只有我知道",
+      "category": "rhetoric",
+      "origin": "survey",
+      "note": "“只有我知道……吗”式反问",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "那我问你",
+      "category": "rhetoric",
+      "origin": "survey",
+      "note": "逼问式开场",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "有没有一种可能",
+      "category": "rhetoric",
+      "note": "阴阳式反问",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "抛开事实不谈",
+      "category": "rhetoric",
+      "note": "拒绝事实的挑衅表达",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "难道不是",
+      "category": "rhetoric",
+      "note": "反问式施压",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "凭什么",
+      "category": "rhetoric",
+      "weight": 1.2,
+      "note": "质问式表达",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "明明",
+      "category": "rhetoric",
+      "weight": 1.0,
+      "note": "强调对方明显有错",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "合着",
+      "category": "rhetoric",
+      "weight": 1.4,
+      "note": "带不满的归因",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "就这",
+      "category": "rhetoric",
+      "note": "轻蔑式否定",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "敢不敢",
+      "category": "rhetoric",
+      "note": "挑衅式挑战",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "你行你上",
+      "category": "rhetoric",
+      "note": "终止讨论的挑衅",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "不服来辩",
+      "category": "rhetoric",
+      "note": "公开约战",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "谁问你了",
+      "category": "rhetoric",
+      "note": "否定对方发言资格",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "谁在乎",
+      "category": "rhetoric",
+      "note": "否定对方关切",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "关你什么事",
+      "category": "rhetoric",
+      "note": "否定对方发言资格",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "多管闲事",
+      "category": "rhetoric",
+      "note": "否定对方发言资格",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "啊这",
+      "category": "rhetoric",
+      "note": "尴尬式嘲讽",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "呃呃",
+      "category": "rhetoric",
+      "note": "无语式否定",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "无语",
+      "category": "rhetoric",
+      "weight": 1.2,
+      "note": "轻蔑式否定",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "不至于",
+      "category": "rhetoric",
+      "note": "轻蔑式否定",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "呵呵",
+      "category": "rhetoric",
+      "weight": 1.8,
+      "note": "冷笑式否定",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "😅",
+      "category": "emoji",
+      "origin": "survey",
+      "note": "流汗黄豆，常表无语或嘲讽",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "🤣",
+      "category": "emoji",
+      "weight": 0.8,
+      "origin": "survey",
+      "note": "笑哭，争论中常作嘲讽",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "😂",
+      "category": "emoji",
+      "weight": 0.8,
+      "origin": "survey",
+      "note": "笑哭，争论中常作嘲讽",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "🤮",
+      "category": "emoji",
+      "origin": "survey",
+      "note": "呕吐，强烈反感",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "🤡",
+      "category": "emoji",
+      "origin": "survey",
+      "note": "小丑，直接贬低对方",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "🙄",
+      "category": "emoji",
+      "origin": "survey",
+      "note": "翻白眼，轻蔑",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "🤗",
+      "category": "emoji",
+      "weight": 0.8,
+      "origin": "survey",
+      "note": "拥抱，常被反讽使用",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "😓",
+      "category": "emoji",
+      "note": "流汗，表无语",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "😇",
+      "category": "emoji",
+      "note": "微笑天使，常被反讽使用",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "💀",
+      "category": "emoji",
+      "weight": 1.2,
+      "note": "骷髅，表示“笑死”或极度无语",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "☝🏻",
+      "category": "emoji",
+      "weight": 1.2,
+      "origin": "survey",
+      "note": "指指点点式表情，常配“其实”",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "👊🏻",
+      "category": "emoji",
+      "weight": 1.2,
+      "origin": "survey",
+      "note": "拳头，带攻击性",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "🙃",
+      "category": "emoji",
+      "note": "倒脸，反讽",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "😏",
+      "category": "emoji",
+      "note": "得意，轻蔑",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "🤨",
+      "category": "emoji",
+      "note": "质疑",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "😒",
+      "category": "emoji",
+      "note": "不满",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "😑",
+      "category": "emoji",
+      "note": "无语",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "🥴",
+      "category": "emoji",
+      "note": "无语、醉",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "😆",
+      "category": "emoji",
+      "weight": 0.8,
+      "note": "大笑，争论中常作嘲讽",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "流汗黄豆",
+      "category": "emoji",
+      "origin": "survey",
+      "note": "B站常用无语表情",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "汤圆",
+      "category": "emoji",
+      "origin": "survey",
+      "note": "B站汤圆表情，常被用于阴阳怪气",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "嗑瓜子",
+      "category": "emoji",
+      "origin": "survey",
+      "note": "看戏表情，暗示旁观冲突",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "捂脸笑",
+      "category": "emoji",
+      "origin": "survey",
+      "note": "无奈或嘲讽",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "狗头",
+      "category": "emoji",
+      "weight": 0.8,
+      "origin": "survey",
+      "note": "反讽护体，常表“我在说反话”",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "微笑",
+      "category": "emoji",
+      "note": "在中文语境中常表不满",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "白眼",
+      "category": "emoji",
+      "note": "轻蔑",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "捂脸",
+      "category": "emoji",
+      "note": "无奈",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "笑哭",
+      "category": "emoji",
+      "weight": 0.8,
+      "note": "争论中常作嘲讽",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "摊手",
+      "category": "emoji",
+      "note": "无奈或轻蔑",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "某些人",
+      "category": "generalization",
+      "note": "模糊群体指代",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "有些人",
+      "category": "generalization",
+      "note": "模糊群体指代",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "你们这些",
+      "category": "generalization",
+      "note": "第二人称群体指代",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "你们这种",
+      "category": "generalization",
+      "note": "第二人称群体指代",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "你们这类",
+      "category": "generalization",
+      "note": "第二人称群体指代",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "这帮人",
+      "category": "generalization",
+      "note": "模糊群体指代",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "那群人",
+      "category": "generalization",
+      "note": "模糊群体指代",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "这类人",
+      "category": "generalization",
+      "note": "模糊群体指代",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "这种人",
+      "category": "generalization",
+      "note": "给个人贴群体标签",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "一个个",
+      "category": "generalization",
+      "note": "一概而论",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "都这样",
+      "category": "generalization",
+      "note": "一概而论",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "都一个样",
+      "category": "generalization",
+      "note": "一概而论",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "都一个德行",
+      "category": "generalization",
+      "note": "一概而论",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "群体",
+      "category": "generalization",
+      "weight": 0.8,
+      "note": "把讨论引向群体",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "圈子",
+      "category": "generalization",
+      "weight": 0.8,
+      "note": "把讨论引向圈层",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "二极管",
+      "category": "generalization",
+      "note": "指对方非黑即白",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "非黑即白",
+      "category": "generalization",
+      "note": "指对方思维极端",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "屁股决定脑袋",
+      "category": "generalization",
+      "note": "用立场否定对方观点",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "正常人",
+      "category": "generalization",
+      "weight": 1.8,
+      "note": "用“正常人”排除异见",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "所有人",
+      "category": "generalization",
+      "weight": 1.2,
+      "note": "代所有人发言",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "nmsl",
+      "category": "aggression",
+      "weight": 4.5,
+      "boundary": true,
+      "note": "拼音缩写式人身侮辱",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "cnm",
+      "category": "aggression",
+      "weight": 4.5,
+      "boundary": true,
+      "note": "拼音缩写式人身侮辱",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "mdzz",
+      "category": "aggression",
+      "weight": 3.6,
+      "boundary": true,
+      "note": "拼音缩写式人身贬低",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "tmd",
+      "category": "aggression",
+      "weight": 2.4,
+      "boundary": true,
+      "note": "拼音缩写式脏话",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "傻逼",
+      "category": "aggression",
+      "weight": 4.5,
+      "note": "直接人身攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "煞笔",
+      "category": "aggression",
+      "weight": 4.5,
+      "note": "直接人身攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "sb",
+      "category": "aggression",
+      "weight": 4.0,
+      "boundary": true,
+      "note": "直接人身攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "脑残",
+      "category": "aggression",
+      "weight": 4.0,
+      "note": "直接人身攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "弱智",
+      "category": "aggression",
+      "weight": 4.0,
+      "note": "直接人身攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "智障",
+      "category": "aggression",
+      "weight": 4.0,
+      "note": "直接人身攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "废物",
+      "category": "aggression",
+      "weight": 3.6,
+      "note": "人身贬低",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "垃圾",
+      "category": "aggression",
+      "weight": 1.8,
+      "note": "贬低，也可能指产品质量",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "恶心",
+      "category": "aggression",
+      "weight": 2.0,
+      "note": "强烈反感",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "滚",
+      "category": "aggression",
+      "weight": 3.2,
+      "boundary": true,
+      "note": "驱逐式攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "滚出",
+      "category": "aggression",
+      "weight": 3.2,
+      "note": "驱逐式攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "闭嘴",
+      "category": "aggression",
+      "weight": 3.0,
+      "note": "剥夺发言权",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "去死",
+      "category": "aggression",
+      "weight": 4.5,
+      "note": "极端攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "有病",
+      "category": "aggression",
+      "weight": 2.6,
+      "note": "人身贬低",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "疯子",
+      "category": "aggression",
+      "weight": 2.6,
+      "note": "人身贬低",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "贱",
+      "category": "aggression",
+      "weight": 3.2,
+      "boundary": true,
+      "note": "人身贬低",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "婊",
+      "category": "aggression",
+      "weight": 4.0,
+      "note": "性别侮辱",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "狗东西",
+      "category": "aggression",
+      "weight": 4.0,
+      "note": "人身侮辱",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "畜生",
+      "category": "aggression",
+      "weight": 4.0,
+      "note": "人身侮辱",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "杂种",
+      "category": "aggression",
+      "weight": 4.5,
+      "note": "人身侮辱",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "你妈",
+      "category": "aggression",
+      "weight": 2.8,
+      "note": "涉及亲属的辱骂",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "他妈",
+      "category": "aggression",
+      "weight": 2.4,
+      "note": "涉及亲属的辱骂",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "司马",
+      "category": "aggression",
+      "weight": 3.8,
+      "note": "谐音辱骂",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "死妈",
+      "category": "aggression",
+      "weight": 4.2,
+      "note": "涉及亲属的辱骂",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "4000+",
+      "category": "aggression",
+      "weight": 4.0,
+      "note": "谐音辱骂",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "唐氏",
+      "category": "aggression",
+      "weight": 3.6,
+      "note": "疾病污名化攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "引战",
+      "category": "meta",
+      "weight": 2.4,
+      "note": "以制造冲突为目标",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "钓鱼",
+      "category": "meta",
+      "note": "故意引战",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "反串",
+      "category": "meta",
+      "note": "伪装立场制造对立",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "洗地",
+      "category": "meta",
+      "note": "指责对方为错误辩护",
+      "source": "项目内通用词表；项目内 ACG 黑话词典",
+      "weight": 2.4,
+      "group": "fandom"
+    },
+    {
+      "term": "结晶",
+      "category": "meta",
+      "note": "指粉丝高度提纯",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "饭圈",
+      "category": "meta",
+      "weight": 2.2,
+      "note": "圈层对立标签",
+      "source": "项目内通用词表；通用饭圈词表（人工整理）",
+      "group": "fandom"
+    },
+    {
+      "term": "卫兵",
+      "category": "meta",
+      "note": "指过度维护者",
+      "source": "项目内通用词表；项目内 ACG 黑话词典",
+      "weight": 2.4,
+      "group": "acg"
+    },
+    {
+      "term": "小将",
+      "category": "meta",
+      "note": "指激进维护者",
+      "source": "项目内通用词表；项目内 ACG 黑话词典",
+      "weight": 2.4,
+      "group": "acg"
+    },
+    {
+      "term": "站队",
+      "category": "meta",
+      "origin": "survey",
+      "note": "要求表态、划分阵营",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "下场",
+      "category": "meta",
+      "note": "指参与论战",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "切割",
+      "category": "meta",
+      "note": "划清界限、清理阵营",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "开除",
+      "category": "meta",
+      "note": "把人逐出群体",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "扣帽子",
+      "category": "meta",
+      "origin": "survey",
+      "note": "不给论证直接贴标签",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "贴标签",
+      "category": "meta",
+      "origin": "survey",
+      "note": "用标签替代论证",
+      "source": "问卷 Q36（118份开放题）"
+    },
+    {
+      "term": "双标",
+      "category": "meta",
+      "note": "指责对方双重标准",
+      "source": "项目内通用词表；SeTox（MIT）",
+      "weight": 2.0,
+      "group": "general"
+    },
+    {
+      "term": "拉踩",
+      "category": "meta",
+      "note": "通过贬低一方抬高另一方",
+      "source": "项目内通用词表；通用饭圈词表（人工整理）",
+      "weight": 2.4,
+      "group": "fandom"
+    },
+    {
+      "term": "岁月史书",
+      "category": "meta",
+      "note": "指责对方篡改记忆",
+      "source": "项目内通用词表；项目内 ACG 黑话词典",
+      "weight": 2.4,
+      "group": "acg"
+    },
+    {
+      "term": "网暴",
+      "category": "meta",
+      "weight": 3.0,
+      "note": "群体性网络暴力",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "人肉",
+      "category": "meta",
+      "weight": 3.0,
+      "note": "人肉搜索",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "挂人",
+      "category": "meta",
+      "weight": 2.6,
+      "note": "公开挂出他人",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "对线",
+      "category": "meta",
+      "weight": 2.2,
+      "note": "公开论战",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "开团",
+      "category": "meta",
+      "weight": 2.2,
+      "note": "发起群体攻击",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "举报了",
+      "category": "meta",
+      "weight": 1.2,
+      "note": "以举报施压",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "已举报",
+      "category": "meta",
+      "weight": 1.2,
+      "note": "以举报施压",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "水军",
+      "category": "meta",
+      "note": "指对方是雇佣账号",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "网军",
+      "category": "meta",
+      "note": "指对方是有组织账号",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "控评",
+      "category": "meta",
+      "note": "指责评论区被操纵",
+      "source": "项目内通用词表；通用饭圈词表（人工整理）",
+      "weight": 2.4,
+      "group": "fandom"
+    },
+    {
+      "term": "删评",
+      "category": "meta",
+      "note": "指责对方删除评论",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "冲塔",
+      "category": "meta",
+      "note": "集体冲击某人或某内容",
+      "source": "项目内通用词表（P0 初始）"
+    },
+    {
+      "term": "反黑",
+      "category": "meta",
+      "note": "饭圈集体举报行为",
+      "source": "项目内通用词表；通用饭圈词表（人工整理）",
+      "weight": 2.0,
+      "group": "fandom"
+    },
+    {
+      "term": "普信女",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "SeTox（MIT）",
+      "note": "性别议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "普信",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "SeTox（MIT）",
+      "note": "“普通却自信”的缩写，常作性别嘲讽",
+      "group": "gender"
+    },
+    {
+      "term": "男拳",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "性别议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "田园女",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "对“田园女权”的简称，贬义",
+      "group": "gender"
+    },
+    {
+      "term": "打拳",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "SeTox（MIT）",
+      "note": "把性别议题讨论贬称为“打拳”",
+      "group": "gender"
+    },
+    {
+      "term": "下头女",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "SeTox（MIT）",
+      "note": "针对女性的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "妈宝男",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "SeTox（MIT）",
+      "note": "婚恋议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "直男癌",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "SeTox（MIT）",
+      "note": "性别议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "直癌",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "“直男癌”的缩写",
+      "group": "gender"
+    },
+    {
+      "term": "凤凰男",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "婚恋议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "扶弟魔",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "SeTox（MIT）",
+      "note": "婚恋议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "伏地魔",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "“扶弟魔”的谐音变体",
+      "group": "gender"
+    },
+    {
+      "term": "孔雀女",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "SeTox（MIT）",
+      "note": "婚恋议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "拜金女",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "性别与婚恋议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "剩女",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "婚恋议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "娇妻",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "SeTox（MIT）",
+      "note": "婚恋议题中的讽刺性标签",
+      "group": "gender"
+    },
+    {
+      "term": "绿茶",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "SeTox（MIT）",
+      "note": "性别议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "绿茶婊",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "SeTox（MIT）",
+      "note": "性别议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "白莲花",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "性别议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "圣母婊",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "道德与性别议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "娘炮",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "SWSR SexHateLex（CC BY 4.0）",
+      "note": "针对男性气质的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "娘娘腔",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "针对男性气质的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "沸羊羊",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "“舔狗”的变体，贬义",
+      "group": "gender"
+    },
+    {
+      "term": "舔狗",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "情感关系中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "爹味",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "SeTox（MIT）",
+      "note": "讽刺居高临下的说教姿态",
+      "group": "gender"
+    },
+    {
+      "term": "媚男",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "性别议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "雌竞",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "SeTox（MIT）",
+      "note": "性别议题中的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "男凝",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "“男性凝视”的缩写",
+      "group": "gender"
+    },
+    {
+      "term": "厌女",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "性别议题中的高频指控词",
+      "group": "gender"
+    },
+    {
+      "term": "好女孩",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "常作反讽或性羞辱语境使用",
+      "group": "gender"
+    },
+    {
+      "term": "同出",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "圈层缩写，语义依赖上下文",
+      "group": "gender"
+    },
+    {
+      "term": "顺顺",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "“顺直”的变体",
+      "group": "gender"
+    },
+    {
+      "term": "女男",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "性别议题中的对立性称呼",
+      "group": "gender"
+    },
+    {
+      "term": "兽人",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "二次元/性少数圈层标签，需看上下文",
+      "group": "acg"
+    },
+    {
+      "term": "牢钟",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "对“老中”的谐音贬称",
+      "group": "gender"
+    },
+    {
+      "term": "织女",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "SeTox（MIT）",
+      "note": "针对女性的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "体重卡车",
+      "category": "aggression",
+      "weight": 2.8,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "针对女性体型的外貌羞辱",
+      "group": "gender"
+    },
+    {
+      "term": "金针菇",
+      "category": "aggression",
+      "weight": 2.8,
+      "source": "SeTox（MIT）",
+      "note": "针对男性身体的外貌羞辱",
+      "group": "gender"
+    },
+    {
+      "term": "细狗",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "SeTox（MIT）",
+      "note": "针对男性体型的贬义标签",
+      "group": "gender"
+    },
+    {
+      "term": "38w彩礼",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "高额彩礼争议中的标签化表达",
+      "group": "gender"
+    },
+    {
+      "term": "女性智慧",
+      "category": "irony",
+      "weight": 2.0,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "常作反讽使用",
+      "group": "gender"
+    },
+    {
+      "term": "小学生",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "以年龄贬低对方发言",
+      "group": "gender"
+    },
+    {
+      "term": "牛头人",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "NTR 相关群体/情节标签",
+      "group": "acg"
+    },
+    {
+      "term": "饭圈化",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "指责某圈层变得像饭圈",
+      "group": "fandom"
+    },
+    {
+      "term": "唯粉",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝群体标签",
+      "group": "fandom"
+    },
+    {
+      "term": "毒唯",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝群体中的贬义标签",
+      "group": "fandom"
+    },
+    {
+      "term": "团粉",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝群体标签",
+      "group": "fandom"
+    },
+    {
+      "term": "CP粉",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝群体标签",
+      "group": "fandom"
+    },
+    {
+      "term": "同人女",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "二次元/同人圈层标签",
+      "group": "fandom"
+    },
+    {
+      "term": "站姐",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝圈层标签",
+      "group": "fandom"
+    },
+    {
+      "term": "私生",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "极端粉丝标签",
+      "group": "fandom"
+    },
+    {
+      "term": "私生饭",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "极端粉丝标签",
+      "group": "fandom"
+    },
+    {
+      "term": "打投",
+      "category": "meta",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝打榜投票行为",
+      "group": "fandom"
+    },
+    {
+      "term": "集资",
+      "category": "meta",
+      "weight": 1.6,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝集资行为",
+      "group": "fandom"
+    },
+    {
+      "term": "提纯",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝群体提纯话术",
+      "group": "fandom"
+    },
+    {
+      "term": "虐粉",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "通过制造对立固粉",
+      "group": "fandom"
+    },
+    {
+      "term": "固粉",
+      "category": "meta",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "通过争议巩固粉丝",
+      "group": "fandom"
+    },
+    {
+      "term": "番位",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝争夺的排位标签",
+      "group": "fandom"
+    },
+    {
+      "term": "撕番",
+      "category": "meta",
+      "weight": 2.4,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝因排位互撕",
+      "group": "fandom"
+    },
+    {
+      "term": "塌房",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "偶像人设崩塌引发的争论",
+      "group": "fandom"
+    },
+    {
+      "term": "披皮",
+      "category": "meta",
+      "weight": 2.4,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "伪装成对家粉丝引战",
+      "group": "fandom"
+    },
+    {
+      "term": "对家",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝阵营标签",
+      "group": "fandom"
+    },
+    {
+      "term": "正主",
+      "category": "identity",
+      "weight": 1.6,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝对偶像的称呼",
+      "group": "fandom"
+    },
+    {
+      "term": "粉籍",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝身份标签",
+      "group": "fandom"
+    },
+    {
+      "term": "开除粉籍",
+      "category": "meta",
+      "weight": 2.4,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝群体内部切割",
+      "group": "fandom"
+    },
+    {
+      "term": "蹭热度",
+      "category": "meta",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "指责对方借事件引流",
+      "group": "fandom"
+    },
+    {
+      "term": "吸血",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝圈层指责一方消耗另一方",
+      "group": "fandom"
+    },
+    {
+      "term": "挂件",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝圈层贬称依附者",
+      "group": "fandom"
+    },
+    {
+      "term": "实绩",
+      "category": "identity",
+      "weight": 1.6,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝用于比较的实绩标签",
+      "group": "fandom"
+    },
+    {
+      "term": "顶流",
+      "category": "identity",
+      "weight": 1.6,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "流量明星标签",
+      "group": "fandom"
+    },
+    {
+      "term": "糊咖",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "贬称不红的艺人",
+      "group": "fandom"
+    },
+    {
+      "term": "资源咖",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "贬称靠资源而非实力者",
+      "group": "fandom"
+    },
+    {
+      "term": "皇族",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "选秀/饭圈中的资源倾斜标签",
+      "group": "fandom"
+    },
+    {
+      "term": "民选",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "选秀/饭圈中的对立标签",
+      "group": "fandom"
+    },
+    {
+      "term": "做票",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "指控选秀票数造假",
+      "group": "fandom"
+    },
+    {
+      "term": "秀粉",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "选秀粉丝标签",
+      "group": "fandom"
+    },
+    {
+      "term": "泥塑",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "同人/饭圈圈层标签",
+      "group": "fandom"
+    },
+    {
+      "term": "整肃",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "同人/饭圈圈层标签",
+      "group": "fandom"
+    },
+    {
+      "term": "拆家",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "CP 圈层对立标签",
+      "group": "fandom"
+    },
+    {
+      "term": "逆家",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "CP 圈层对立标签",
+      "group": "fandom"
+    },
+    {
+      "term": "同担",
+      "category": "identity",
+      "weight": 1.6,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝圈层标签",
+      "group": "fandom"
+    },
+    {
+      "term": "圈地",
+      "category": "meta",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "圈层划界、排斥外人",
+      "group": "fandom"
+    },
+    {
+      "term": "出警",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "跨圈执法式围攻",
+      "group": "fandom"
+    },
+    {
+      "term": "巡逻",
+      "category": "meta",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝巡视评论区",
+      "group": "fandom"
+    },
+    {
+      "term": "挂黑",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "挂人拉黑、组织抵制",
+      "group": "fandom"
+    },
+    {
+      "term": "数据女工",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "粉丝数据劳动标签",
+      "group": "fandom"
+    },
+    {
+      "term": "墙头草",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "饭圈中指频繁换偶像者",
+      "group": "fandom"
+    },
+    {
+      "term": "黑粉",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "通用饭圈词表（人工整理）",
+      "note": "饭圈对立标签",
+      "group": "fandom"
+    },
+    {
+      "term": "阴阳人",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内 ACG 黑话词典",
+      "note": "指责对方阴阳怪气",
+      "group": "fandom"
+    },
+    {
+      "term": "米桑",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对米哈游的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "粥批",
+      "category": "identity",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对明日方舟玩家的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "舟卫兵",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对明日方舟维护者的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "农批",
+      "category": "identity",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对王者荣耀玩家的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "库狗",
+      "category": "identity",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对库洛游戏玩家的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "库孝子",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对库洛游戏维护者的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "鸣批",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对《鸣潮》玩家的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "潮批",
+      "category": "identity",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对《鸣潮》玩家的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "麻辣仙人",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内 ACG 黑话词典",
+      "note": "二游圈层贬义标签",
+      "group": "acg"
+    },
+    {
+      "term": "理中客",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内 ACG 黑话词典",
+      "note": "讽刺“理性中立客观”的站队姿态",
+      "group": "acg"
+    },
+    {
+      "term": "云玩家",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "指责对方没玩过却评论",
+      "group": "acg"
+    },
+    {
+      "term": "版本蜜",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "二游圈层标签",
+      "group": "acg"
+    },
+    {
+      "term": "结晶粉",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "项目内 ACG 黑话词典",
+      "note": "极端维护厂商的粉丝标签",
+      "group": "acg"
+    },
+    {
+      "term": "纯度",
+      "category": "irony",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "讽刺粉丝纯度",
+      "group": "acg"
+    },
+    {
+      "term": "浓度",
+      "category": "irony",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "讽刺圈层浓度过高",
+      "group": "acg"
+    },
+    {
+      "term": "味儿太冲",
+      "category": "irony",
+      "weight": 2.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "讽刺某圈层味道过重",
+      "group": "acg"
+    },
+    {
+      "term": "查成分",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "翻主页、查立场给人定性",
+      "group": "acg"
+    },
+    {
+      "term": "笑点解析",
+      "category": "irony",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "反讽式“笑点解析”",
+      "group": "acg"
+    },
+    {
+      "term": "蚌埠住了",
+      "category": "irony",
+      "weight": 2.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "忍不住笑/绷不住",
+      "group": "acg"
+    },
+    {
+      "term": "汗流浃背",
+      "category": "irony",
+      "weight": 2.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "反讽对方压力大/心虚",
+      "group": "acg"
+    },
+    {
+      "term": "二游",
+      "category": "identity",
+      "weight": 1.6,
+      "source": "项目内 ACG 黑话词典",
+      "note": "二次元游戏圈层标签",
+      "group": "acg"
+    },
+    {
+      "term": "国乙",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "国产乙女游戏圈层标签",
+      "group": "acg"
+    },
+    {
+      "term": "女主党",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "乙女游戏圈层对立标签",
+      "group": "acg"
+    },
+    {
+      "term": "男主党",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "乙女游戏圈层对立标签",
+      "group": "acg"
+    },
+    {
+      "term": "代入党",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "乙女游戏圈层对立标签",
+      "group": "acg"
+    },
+    {
+      "term": "皮套",
+      "category": "meta",
+      "weight": 2.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "虚拟主播/角色皮套争议",
+      "group": "acg"
+    },
+    {
+      "term": "中之人",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "虚拟主播幕后演员标签",
+      "group": "acg"
+    },
+    {
+      "term": "管人",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "虚拟主播圈层标签",
+      "group": "acg"
+    },
+    {
+      "term": "开盒",
+      "category": "meta",
+      "weight": 3.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "非法公开他人隐私信息",
+      "group": "acg"
+    },
+    {
+      "term": "盒武器",
+      "category": "meta",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "开盒威胁的工具化说法",
+      "group": "acg"
+    },
+    {
+      "term": "塔照",
+      "category": "meta",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "虚拟主播中之人照片",
+      "group": "acg"
+    },
+    {
+      "term": "赛博猎巫",
+      "category": "meta",
+      "weight": 2.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "网络围攻、猎巫",
+      "group": "acg"
+    },
+    {
+      "term": "赛博审判",
+      "category": "meta",
+      "weight": 2.6,
+      "source": "项目内 ACG 黑话词典",
+      "note": "网络公审",
+      "group": "acg"
+    },
+    {
+      "term": "电子宠物",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "把人当乐子围观",
+      "group": "acg"
+    },
+    {
+      "term": "丁真",
+      "category": "irony",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "常用于抽象嘲讽，语义依赖上下文",
+      "group": "acg"
+    },
+    {
+      "term": "牢大",
+      "category": "irony",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "抽象梗，语义依赖上下文",
+      "group": "acg"
+    },
+    {
+      "term": "缝合",
+      "category": "meta",
+      "weight": 2.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "指责作品拼接、抄袭",
+      "group": "acg"
+    },
+    {
+      "term": "换皮",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "指责游戏换皮",
+      "group": "acg"
+    },
+    {
+      "term": "逼氪",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "指责游戏强制付费",
+      "group": "acg"
+    },
+    {
+      "term": "骗氪",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "指责游戏诱导付费",
+      "group": "acg"
+    },
+    {
+      "term": "割韭菜",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "指责厂商收割用户",
+      "group": "acg"
+    },
+    {
+      "term": "数值膨胀",
+      "category": "meta",
+      "weight": 2.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "二游/游戏数值争议",
+      "group": "acg"
+    },
+    {
+      "term": "退环境",
+      "category": "meta",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "角色/玩法被版本淘汰",
+      "group": "acg"
+    },
+    {
+      "term": "策划飞马",
+      "category": "aggression",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对游戏策划的辱骂",
+      "group": "acg"
+    },
+    {
+      "term": "狗策划",
+      "category": "aggression",
+      "weight": 2.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对游戏策划的辱骂",
+      "group": "acg"
+    },
+    {
+      "term": "司马策划",
+      "category": "aggression",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对游戏策划的辱骂",
+      "group": "acg"
+    },
+    {
+      "term": "AI绘画",
+      "category": "meta",
+      "weight": 1.6,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "AI 绘画争议话题",
+      "group": "acg"
+    },
+    {
+      "term": "AI味",
+      "category": "irony",
+      "weight": 2.0,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "讽刺内容像 AI 生成",
+      "group": "acg"
+    },
+    {
+      "term": "AI孝子",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "讽刺 AI 产品的极端维护者",
+      "group": "acg"
+    },
+    {
+      "term": "尸块",
+      "category": "aggression",
+      "weight": 3.0,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "AI 绘画争议中对生成图的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "描图",
+      "category": "meta",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "抄袭/描图指控",
+      "group": "acg"
+    },
+    {
+      "term": "融图",
+      "category": "meta",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "AI 绘画中的融图指控",
+      "group": "acg"
+    },
+    {
+      "term": "喂图",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "AI 绘画训练素材争议",
+      "group": "acg"
+    },
+    {
+      "term": "小作文",
+      "category": "irony",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "讽刺长篇控诉/辩解",
+      "group": "acg"
+    },
+    {
+      "term": "大聪明",
+      "category": "irony",
+      "weight": 2.2,
+      "source": "SeTox（MIT）",
+      "note": "反语，讽刺对方愚蠢",
+      "group": "general"
+    },
+    {
+      "term": "地域黑",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "地域歧视/攻击",
+      "group": "region"
+    },
+    {
+      "term": "地图炮",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "对整片地域开地图炮",
+      "group": "region"
+    },
+    {
+      "term": "地域歧视",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "地域歧视指控",
+      "group": "region"
+    },
+    {
+      "term": "偷井盖",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "针对河南的地域黑梗",
+      "group": "region"
+    },
+    {
+      "term": "捞翔",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "针对河南人的谐音贬称",
+      "group": "region"
+    },
+    {
+      "term": "沙东",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "针对山东的谐音贬称",
+      "group": "region"
+    },
+    {
+      "term": "东百",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "针对东北的谐音贬称",
+      "group": "region"
+    },
+    {
+      "term": "白完",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "针对安徽的谐音贬称",
+      "group": "region"
+    },
+    {
+      "term": "胡建",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "针对福建的谐音调侃/贬称",
+      "group": "region"
+    },
+    {
+      "term": "京爷",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "北京地域身份嘲讽",
+      "group": "region"
+    },
+    {
+      "term": "沪爷",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "上海地域身份嘲讽",
+      "group": "region"
+    },
+    {
+      "term": "广坎达",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "针对广东的地域/种族混合贬称",
+      "group": "region"
+    },
+    {
+      "term": "南蛮",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "地域贬称",
+      "group": "region"
+    },
+    {
+      "term": "北佬",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "地域贬称",
+      "group": "region"
+    },
+    {
+      "term": "乡巴佬",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "城乡身份贬称",
+      "group": "region"
+    },
+    {
+      "term": "硬盘",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "上海语境中的外地人贬称",
+      "group": "region"
+    },
+    {
+      "term": "小镇做题家",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "城乡/教育身份标签",
+      "group": "region"
+    },
+    {
+      "term": "做题家",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "学历/应试身份标签",
+      "group": "edu"
+    },
+    {
+      "term": "985废物",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "学历与自我/他者贬低标签",
+      "group": "edu"
+    },
+    {
+      "term": "学历歧视",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "学历歧视指控",
+      "group": "edu"
+    },
+    {
+      "term": "第一学历",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "学历争议中的筛选标签",
+      "group": "edu"
+    },
+    {
+      "term": "大专生",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "学历身份标签",
+      "group": "edu"
+    },
+    {
+      "term": "中专生",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "学历身份标签",
+      "group": "edu"
+    },
+    {
+      "term": "职高生",
+      "category": "identity",
+      "weight": 1.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "学历身份标签",
+      "group": "edu"
+    },
+    {
+      "term": "厂妹",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "职业/阶层贬称",
+      "group": "edu"
+    },
+    {
+      "term": "厂狗",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "职业/阶层贬称",
+      "group": "edu"
+    },
+    {
+      "term": "社畜",
+      "category": "identity",
+      "weight": 1.6,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "职场自嘲/贬称",
+      "group": "edu"
+    },
+    {
+      "term": "牛马",
+      "category": "identity",
+      "weight": 1.6,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "职场自嘲/贬称",
+      "group": "edu"
+    },
+    {
+      "term": "工贼",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "职场阵营贬称",
+      "group": "edu"
+    },
+    {
+      "term": "精神资本家",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "职场/阶层阵营贬称",
+      "group": "edu"
+    },
+    {
+      "term": "资本家",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "阶层议题阵营标签",
+      "group": "edu"
+    },
+    {
+      "term": "砖家",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "对专家的贬称",
+      "group": "edu"
+    },
+    {
+      "term": "叫兽",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "SeTox（MIT）",
+      "note": "对教授的贬称",
+      "group": "edu"
+    },
+    {
+      "term": "高华",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "对海外华人的贬称",
+      "group": "edu"
+    },
+    {
+      "term": "润人",
+      "category": "identity",
+      "weight": 2.4,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "对移民者的贬称",
+      "group": "edu"
+    },
+    {
+      "term": "香蕉人",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "对认同外族文化的华人的贬称",
+      "group": "edu"
+    },
+    {
+      "term": "三和大神",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "底层劳动/躺平标签",
+      "group": "edu"
+    },
+    {
+      "term": "蹲子",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "家里蹲/不就业标签",
+      "group": "edu"
+    },
+    {
+      "term": "啃老族",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "代际/就业贬称",
+      "group": "edu"
+    },
+    {
+      "term": "全职儿女",
+      "category": "identity",
+      "weight": 2.2,
+      "source": "项目内通用词表（P0 初始）",
+      "note": "就业/代际贬称",
+      "group": "edu"
+    },
+    {
+      "term": "孔乙己",
+      "category": "identity",
+      "weight": 2.0,
+      "source": "SeTox（MIT）",
+      "note": "高学历低就业的嘲讽标签",
+      "group": "edu"
+    },
+    {
+      "term": "闹嘛了",
+      "category": "irony",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "“闹麻了”的变体",
+      "group": "general"
+    },
+    {
+      "term": "绷住",
+      "category": "irony",
+      "weight": 2.0,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "勉强忍住笑/情绪",
+      "group": "general"
+    },
+    {
+      "term": "急哭",
+      "category": "irony",
+      "weight": 2.0,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "嘲讽对方急到哭",
+      "group": "general"
+    },
+    {
+      "term": "我的评价",
+      "category": "irony",
+      "weight": 1.8,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "“我的评价是不如…”式反讽",
+      "group": "general"
+    },
+    {
+      "term": "冰清玉洁",
+      "category": "irony",
+      "weight": 1.8,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "反讽式道德标榜",
+      "group": "general"
+    },
+    {
+      "term": "不敢说",
+      "category": "irony",
+      "weight": 1.4,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "阴阳式“不敢说”",
+      "group": "general"
+    },
+    {
+      "term": "孝心外包",
+      "category": "irony",
+      "weight": 2.0,
+      "source": "SeTox（MIT）",
+      "note": "讽刺把赡养责任转嫁伴侣",
+      "group": "gender"
+    },
+    {
+      "term": "道德高地",
+      "category": "irony",
+      "weight": 2.0,
+      "source": "SeTox（MIT）",
+      "note": "讽刺对方占据道德高地",
+      "group": "general"
+    },
+    {
+      "term": "主页破案",
+      "category": "meta",
+      "weight": 2.0,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "翻主页给人定性",
+      "group": "general"
+    },
+    {
+      "term": "盒友好",
+      "category": "meta",
+      "weight": 2.4,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "开盒/人肉威胁的隐语",
+      "group": "general"
+    },
+    {
+      "term": "开除人机",
+      "category": "meta",
+      "weight": 2.4,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "把人开除出“人类”，取消发言资格",
+      "group": "general"
+    },
+    {
+      "term": "下场无中立",
+      "category": "meta",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "强迫站队",
+      "group": "general"
+    },
+    {
+      "term": "某些群体",
+      "category": "generalization",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "用模糊群体替代具体对象",
+      "group": "general"
+    },
+    {
+      "term": "论战",
+      "category": "meta",
+      "weight": 1.6,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "把讨论定性为阵营论战",
+      "group": "general"
+    },
+    {
+      "term": "某某游戏",
+      "category": "meta",
+      "weight": 1.4,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "不点名指代，常引战",
+      "group": "general"
+    },
+    {
+      "term": "队友又在送",
+      "category": "irony",
+      "weight": 1.6,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "游戏内指责队友",
+      "group": "acg"
+    },
+    {
+      "term": "路边一条",
+      "category": "aggression",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "贬称对方无足轻重",
+      "group": "general"
+    },
+    {
+      "term": "和稀泥",
+      "category": "meta",
+      "weight": 1.8,
+      "source": "SeTox（MIT）",
+      "note": "指责对方回避立场",
+      "group": "general"
+    },
+    {
+      "term": "原批",
+      "category": "identity",
+      "weight": 3.2,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对《原神》玩家的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "米孝子",
+      "category": "identity",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对米哈游维护者的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "米卫兵",
+      "category": "identity",
+      "weight": 3.0,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对米哈游维护者的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "米学长",
+      "category": "identity",
+      "weight": 2.6,
+      "source": "项目内 ACG 黑话词典",
+      "note": "对米哈游维护者的贬称",
+      "group": "acg"
+    },
+    {
+      "term": "mxz",
+      "category": "identity",
+      "weight": 2.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "“米孝子”的拼音缩写",
+      "group": "acg"
+    },
+    {
+      "term": "这也能洗",
+      "category": "irony",
+      "weight": 2.4,
+      "source": "项目内 ACG 黑话词典",
+      "note": "反讽式指责强行辩护",
+      "group": "general"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "chain_memes",
+      "regex": "(?:典|孝|乐|急|绷|麻|赢|寄){3,}",
+      "category": "irony",
+      "label": "单字梗连打",
+      "weight": 2.5,
+      "origin": "survey",
+      "note": "连续使用单字梗，通常表示强烈嘲讽"
+    },
+    {
+      "id": "repeated_q",
+      "regex": "[？?]{2,}",
+      "category": "structure",
+      "label": "连续问号",
+      "weight": 1.8,
+      "origin": "survey",
+      "note": "连续问号放大质问和不满"
+    },
+    {
+      "id": "repeated_excl",
+      "regex": "[!！]{2,}",
+      "category": "structure",
+      "label": "连续感叹号",
+      "weight": 1.2,
+      "note": "连续感叹号放大情绪"
+    },
+    {
+      "id": "ellipsis",
+      "regex": "[。.]{4,}|…{2,}",
+      "category": "structure",
+      "label": "省略/句号堆叠",
+      "weight": 0.8,
+      "note": "拖长语气，常带不满或无语"
+    },
+    {
+      "id": "all_same",
+      "regex": "(?:都|全都)(?:这样|一个样|一个德行)",
+      "category": "generalization",
+      "label": "一概而论",
+      "weight": 1.8,
+      "note": "用“都这样”概括整个群体"
+    },
+    {
+      "id": "ye_gou",
+      "regex": "也够(?!用|多|快)",
+      "category": "irony",
+      "label": "“也够”式贬损",
+      "weight": 2.0,
+      "origin": "survey",
+      "note": "谐音贬损，常见于评论区互骂"
+    },
+    {
+      "id": "group_echo",
+      "regex": "群体是这样的",
+      "category": "generalization",
+      "label": "群体定性",
+      "weight": 2.0,
+      "origin": "survey",
+      "note": "用“某群体是这样的”概括整个群体"
+    },
+    {
+      "id": "buhuiba",
+      "regex": "不会吧[，,、\\s]*不会吧",
+      "category": "rhetoric",
+      "label": "不会吧不会吧",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "经典反问式嘲讽开场"
+    },
+    {
+      "id": "gender_all_the_same",
+      "regex": "(?:男|女)(?:的)?就这样",
+      "category": "generalization",
+      "label": "性别一概而论",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "用“男的/女的就这样”概括整个性别"
+    },
+    {
+      "id": "bro_sis",
+      "regex": "\\b(?:bro|sis)\\b",
+      "category": "identity",
+      "label": "bro/sis 称呼",
+      "weight": 1.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "英文圈层称呼，常带居高临下意味"
+    },
+    {
+      "id": "normal_people",
+      "regex": "(?:评论区)?有没有正常人",
+      "category": "generalization",
+      "label": "有没有正常人",
+      "weight": 2.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "把评论区整体定性为不正常"
+    },
+    {
+      "id": "that_is_fine",
+      "regex": "那没事了",
+      "category": "irony",
+      "label": "那没事了",
+      "weight": 1.8,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "假装释然的轻蔑收尾"
+    },
+    {
+      "id": "about_question",
+      "regex": "关于.{0,10}问题",
+      "category": "rhetoric",
+      "label": "关于…问题",
+      "weight": 1.2,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "把具体争议上升为宏大议题"
+    },
+    {
+      "id": "jimei_men",
+      "regex": "集美来了|男的来了",
+      "category": "identity",
+      "label": "集美/男的来了",
+      "weight": 1.8,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "以性别身份开场定性"
+    },
+    {
+      "id": "gender_swap",
+      "regex": "男女.{0,6}反串",
+      "category": "meta",
+      "label": "性别反串",
+      "weight": 2.0,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "反串性别身份引战"
+    },
+    {
+      "id": "only_i_know",
+      "regex": "只有我知道",
+      "category": "irony",
+      "label": "只有我知道…吗",
+      "weight": 1.8,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "阴阳式“只有我知道…吗”"
+    },
+    {
+      "id": "single_q",
+      "regex": "(?<![?？])[?？](?![?？])",
+      "category": "structure",
+      "label": "单个问号",
+      "weight": 0.6,
+      "source": "问卷 Q36（118份开放题）",
+      "note": "单个问号常被读作质问，低权重",
+      "max_hits": 4
+    },
+    {
+      "id": "wei_tai_chong",
+      "regex": "味儿太冲|一股味|内味儿",
+      "category": "irony",
+      "label": "味儿太冲",
+      "weight": 1.8,
+      "source": "项目内 ACG 黑话词典",
+      "note": "讽刺某圈层气味过重"
+    }
+  ],
+  "sources": [
+    {
+      "id": "survey",
+      "name": "本项目问卷 Q36 开放题",
+      "url": "",
+      "license": "项目自有数据",
+      "usage": "用户自述的引战词/句式/表情，主词表",
+      "assessment": "118 份样本中 50 份作答；贴近目标用户，但存在个体差异和少量玩梗噪声。"
+    },
+    {
+      "id": "local_acg",
+      "name": "项目内 ACG/游戏黑话词典",
+      "url": "词典/acg_slang_negative.json",
+      "license": "项目内整理，未声明外部许可",
+      "usage": "二次元/游戏/饭圈圈层标签、反讽褒奖、游戏批评",
+      "assessment": "覆盖圈层深、释义完整；含部分通用词，已人工筛掉“建议/前排/牛”等低精度词。"
+    },
+    {
+      "id": "setox",
+      "name": "SeTox: Chinese Neologism Toxicity Detection",
+      "url": "https://github.com/thu-coai/Setox",
+      "license": "MIT",
+      "usage": "筛选与性别、饭圈、地域、学历职业相关的当代贬损/反讽新词",
+      "assessment": "974 条新词，释义和风险类别齐全；成人/政治/违法犯罪类未纳入，避免偏离争议信号。"
+    },
+    {
+      "id": "swsr",
+      "name": "SWSR SexHateLex",
+      "url": "https://zenodo.org/record/4444122",
+      "license": "CC BY 4.0",
+      "usage": "补充少量性别相关侮辱词（如 娘炮）",
+      "assessment": "3016 条，覆盖性别侮辱充分；大量词过于露骨且非“引战开场”，仅取少量高相关词。"
+    },
+    {
+      "id": "toxicn",
+      "name": "ToxiCN / STATE ToxiCN Insult Lexicon",
+      "url": "https://github.com/DUT-lujunyu/ToxiCN",
+      "license": "CC BY-NC-ND 4.0",
+      "usage": "仅作覆盖度对照，未复制",
+      "assessment": "性别/地域/种族词表质量高，但 ND 禁止演绎、NC 禁止商用，不适合并入本词库。"
+    },
+    {
+      "id": "cold",
+      "name": "COLDataset",
+      "url": "https://github.com/thu-coai/COLDataset",
+      "license": "Apache-2.0",
+      "usage": "句级冒犯语料参考，未直接采用",
+      "assessment": "3.7 万条句级标注，适合训练分类器；没有现成的高精度触发词表，直接抽词噪声大。"
+    },
+    {
+      "id": "ciron",
+      "name": "Ciron Chinese Irony Dataset",
+      "url": "https://github.com/Christainx/Ciron",
+      "license": "未确认（仓库未见明确 LICENSE）",
+      "usage": "反讽句式参考，未复制",
+      "assessment": "8.7k 条反讽标注，适合训练反讽模型；许可不明确，且句级语料不适合直接做词表。"
+    },
+    {
+      "id": "sensitive",
+      "name": "Sensitive-lexicon",
+      "url": "https://github.com/konsheng/Sensitive-lexicon",
+      "license": "MIT",
+      "usage": "未采用",
+      "assessment": "数万条通用敏感词，政治/色情/暴力占比高，与“群体对立/引战”目标不匹配，误报会很高。"
+    },
+    {
+      "id": "general",
+      "name": "项目内通用词表（P0 初始）",
+      "url": "",
+      "license": "项目自有整理",
+      "usage": "P0 初始的通用冲突/反讽词",
+      "assessment": "来源较杂，已按高精度人工筛选；后续应逐步替换为可追溯来源。"
+    },
+    {
+      "id": "fandom",
+      "name": "通用饭圈词表（人工整理）",
+      "url": "",
+      "license": "人工整理，无外部许可",
+      "usage": "饭圈阵营、控评、撕番、提纯、挂黑等",
+      "assessment": "社区通用词，释义明确；未逐条附外部链接，建议后续补充来源。"
+    }
+  ]
+}
